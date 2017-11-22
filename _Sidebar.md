@@ -1,3 +1,5 @@
+### [[Home | Home]]
+
 ### [[Network|Network]]
 * [[Network computers|Computers]]
 * [[Adding a new computer|Network#setting-up-a-new-computer]]
