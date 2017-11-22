@@ -1,4 +1,4 @@
-## Nodes
+# Nodes
 
 *zebra* - located at colo, this is where `fhome` lives and is connected directly to `tdrive`
 
@@ -16,17 +16,17 @@ store data on it
 
 users home directories. dont store data in fhome because there isnt much space! store data in tdrive!
 
-## Setting up a new computer
+# Setting up a new computer
 
 1. Assign the desired hostname to the computer
 2. Plug the computer into a ethernet port on our internal network (one of the 8 ports in LKS). *finch* assigns it an IP in the subnet.
 3. Copy the script `activate-netlogin.sh` from *zebra* (located at `home/ubuntu/activate-netlogin.sh`) onto the new computer and run it.
 
-## Setting up a new user
+# Setting up a new user
 
 1. ??
 
-## Troubleshooting
+# Troubleshooting
 
 ### Login loop after rebooting or /auto/fhome not accessible
 
