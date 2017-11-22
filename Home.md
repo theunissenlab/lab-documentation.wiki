@@ -1,3 +1,3 @@
-Welcome to the lab-documentation wiki!
+Welcome to the Lab wiki.
 
-Test
+Check out the items in the sidebar --->
