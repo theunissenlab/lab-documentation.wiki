@@ -6,7 +6,7 @@ Setting up VPN access requires a couple things:
 
 * setting up the vpn configuration on your laptop or home pc
 
-The first step requires you to have access to ubuntu@zebra. If you don't have access, ask someone who does (Frederic, Kevin, Bill, Julie) to follow the instructions in the "Generating keys" section. When that is done, you should have configuration files in a form that looks like "USERNAME_keys.tar.gz", and can go onto the section "Setting up vpn configuration".
+The first step requires you to have access to ubuntu@zebra. If you don't have access, ask someone who does (Frederic, Kevin, Bill, Julie) to follow the instructions in the [["Generating keys"|Connecting-to-the-lab-VPN#generating-keys]] section. When that is done, you should have configuration files in a form that looks like "USERNAME_keys.tar.gz", and can go onto the section [["Setting up vpn configuration"|Connecting-to-the-lab-VPN#setting-up-vpn-configuration]].
 
 ## Generating keys
 
