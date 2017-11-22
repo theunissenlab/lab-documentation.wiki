@@ -6,7 +6,7 @@
 
 *finch* - located in LKS, runs dhcp (assigns ip addresses to mac addresses), dns (maps domain names to ip addresses), IPsec (creates virtual link between *finch* and *zebra*)
 
-*sirius, strfinator, goats, ...* - individual computers
+*sirius, strfinator, goats, ...* - individual workstations
 
 *chubbyninja, pumpkin* - located in 125 NAF, these are not connected to the rest of the network
 
@@ -18,7 +18,7 @@ store data on it
 
 ### What is fhome?
 
-users home directories. dont store data in fhome because there isnt much space! store data in tdrive!
+users home directories, physically stored on **zebra** hard drive. dont store data in fhome because there isnt much space! store data in tdrive!
 
 # Setting up a new computer
 
