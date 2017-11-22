@@ -1,6 +1,6 @@
 ### Network
 * Summary
-* Network computers
+* [[Network computers|Computers]]
 * Adding a new computer
 * Setting up and connecting to VPN
 * Connecting from savio
