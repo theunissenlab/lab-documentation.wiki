@@ -43,9 +43,11 @@ At this point, you should have a set of files in the form of `USERNAME_keys.tar.
 
 * From the dropdown, select "Import a saved VPN configuration". If this option is not available, something went wrong with step one.
 
-* Locate the `config.ovpn` file that was generated along with your keys in the `USERNAME_keys` directory. If you put it in the .ssh folder, you might need to right-click and "show hidden files".
+* Locate the `config.ovpn` file that was generated along with your keys in the `USERNAME_keys` directory. If you put it in the .ssh folder, you might need to right-click and "show hidden files". Rename the VPN settings if you like, for example "FETLAB VPN", and save.
 
 * Connect to the VPN by going to the network menu dropdown, going to "VPN Connections", and selecting your VPN configuration.
+
+* You can activate/deactivate the VPN connection from the command line using `nmcli con [up|down] id VPN_NAME`
 
 * Hope that it works
 
