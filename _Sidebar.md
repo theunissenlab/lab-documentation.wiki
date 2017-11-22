@@ -1,6 +1,6 @@
 ### [[Network|Network]]
 * [[Network computers|Computers]]
-* [[Adding a new computer|Computers#Adding a new computer]]
+* [[Adding a new computer|Network#Setting up a new computer]]
 * Setting up and connecting to VPN
 * Connecting from savio
 * Computers in NAF
