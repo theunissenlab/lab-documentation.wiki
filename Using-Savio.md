@@ -8,7 +8,7 @@ BLah blah blah
 
 summarize it?
 
-# Accessing the FET network from savio
+# Accessing the lab network from savio
 
 1. Create a rsa key from the savio in `/global/home/users/username/.ssh` with `ssh-keygen -t rsa -f id_rsa_savio`
 
