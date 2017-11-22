@@ -29,7 +29,7 @@ Send these keys over to the user, who will use them to set up their VPN access.
 
 At this point, you should have a set of files in the form of `USERNAME_keys.tar.gz`. First, copy this to the directory you want to keep them in (I keep them in my `~/.ssh/` directory), and unzip the file.
 
-#### On Maca
+#### On Mac
 
 * Download and install [TunnelBlick](https://tunnelblick.net/).
 
