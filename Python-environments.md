@@ -8,10 +8,36 @@ Python 2 and Python 3 come pre-installed on new versions of Ubuntu and Mac, and 
 
 ## Creating an environment
 
+### anaconda
+
+`conda create ENV_NAME`
+
+### virtualenv
+
+* In the root directory of each project you work on, type `virtualenv env --python [python|python3]` to create a new environment in `env/`
+
+* Activate the environment by running `source env/bin/activate`. This modifies your PATH to point to the virtualenv packages. **Do this every time you need to install any packages or run any code, including starting a jupyter notebook**.
+
 ## Installing packages
+
+### anaconda
+
+`conda install PKG`
+
+### virtualenv
+
+`pip install PKG`
+
+Packages installed with pip with a virtualenv activated are installed in `env/` and cannot be seen outside the env. Similarly, packages installed with pip outside the virtualenv cannot be seen inside the virtualenv.
+
+To start with a blank slate, just delete the `env/` directory and create a new environment.
 
 ## Defining project dependencies in requirements.txt
 
+Dependencies can be defined in a "requirements" file usually called `requirements.txt`. Typically, it lists pypi packages with version numbers in the form `PKG==VERSION`. It can also include references to git repositories and commit hashes to install from a repository.
+
+Install from a requirements file:
+
+`pip install -r requirements.txt`
+
 ## Style guide
-
-
