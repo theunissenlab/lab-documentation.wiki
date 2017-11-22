@@ -8,7 +8,7 @@
 
 1. Get a user account on the lab network (currently only Frederic knows how to do this?), and [[set up your VPN access|Connecting-to-the-lab-VPN]] for your own convenience.
 
-1. [Get access to animal facility in NAF](https://www.olac.berkeley.edu/sites/default/files/forms/general_access_form.pdf)
+1. [Get access to animal facility in NAF](https://www.olac.berkeley.edu/sites/default/files/forms/general_access_form.pdf). This scavenger hunt may take a few weeks so start early.
 
 1. Ask Frederic or Julie for access to the lab's google calendar to stay up to date on the latest news.
 
