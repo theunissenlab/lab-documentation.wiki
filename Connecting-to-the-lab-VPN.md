@@ -10,7 +10,7 @@ The first step requires you to have access to ubuntu@zebra. If you don't have ac
 
 ## Generating keys
 
-Connect to *zebra* as user "ubuntu" (`ssh ubuntu@169.229.219.171`). Once connected, use the following helper script to generate keys for a user 
+Connect to *zebra* as user "ubuntu" (`ssh ubuntu@169.229.219.171`). Once connected, go to the `easy-rsa` directory and run the `makeuser` helper script to generate keys for a user 
 
 ```
 $ cd easy-rsa
