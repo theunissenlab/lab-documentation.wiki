@@ -2,33 +2,35 @@
 
 [ network diagram will go here ]
 
-*zebra* - located at colo, this is where `fhome` lives and is connected directly to `tdrive`
+*zebra* - Physically located at the data center, this is where `fhome` lives and is connected directly to `tdrive` and virtually connected to *finch* with IPsec. Is also the VPN gateway.
 
-*finch* - located in LKS, runs dhcp (assigns ip addresses to mac addresses), dns (maps domain names to ip addresses), IPsec (creates virtual link between *finch* and *zebra*)
+*finch* - Physically located in LKS, runs dhcp (assigns ip addresses to mac addresses), dns (maps domain names to ip addresses, computers on the network look up ip's using *finch*).
 
-*sirius, strfinator, goats, ...* - individual workstations
+*sirius, strfinator, goats, ...* - Individual workstations located on various desks in LKS.
 
-*chubbyninja, pumpkin* - located in 125 NAF, these are not connected to the rest of the network
+*chubbyninja, pumpkin* - Located in 125 NAF, these are not connected to the rest of the network.
 
 [[ See more details here | Computers ]]
 
-### What is tdrive?
+### What is `tdrive`?
 
-store data on it
+We store data on it. It is virtually mounted at `/auto/tdrive/` on individual workstations (through `autofs` and `ldap`). 
 
-### What is fhome?
+### What is `fhome`?
 
-users home directories, physically stored on **zebra** hard drive. dont store data in fhome because there isnt much space! store data in tdrive!
+Users home directories, physically stored on **zebra** and virtually mounted on individual workstations at `/auto/fhome/`. Don't store data in `fhome` because there isn't much space! Store data in `tdrive` instead!
 
 # Setting up a new computer
 
 1. Assign the desired hostname to the computer
-2. Plug the computer into a ethernet port on our internal network (one of the 8 ports in LKS). *finch* assigns it an IP in the subnet.
+2. Plug the computer into a ethernet port on our internal network (one of the 8 ports in LKS). *finch* assigns it an IP address.
 3. Copy the script `activate-netlogin.sh` from *zebra* (located at `home/ubuntu/activate-netlogin.sh`) onto the new computer and run it.
 
 # Setting up a new user
 
 1. ??
+2. Ask frederic
+3. ??
 
 # Troubleshooting
 
