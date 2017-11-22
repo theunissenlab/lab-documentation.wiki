@@ -16,4 +16,4 @@
 
 1. Setting up software... python/matlab/anaconda?
 
-1. Other lab related documentation can be found in [[google drive|Google-Drive]]
+1. Other lab related documentation can be found in [[google drive|Google-Drive]]. Will need to be given access to these as well I'm assuming.
