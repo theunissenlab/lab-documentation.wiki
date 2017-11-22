@@ -14,4 +14,4 @@
 
 1. Get added to lab email list.
 
-1. Setting up software... python/matlab?
+1. Setting up software... python/matlab/anaconda?
