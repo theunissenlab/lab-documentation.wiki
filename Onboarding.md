@@ -15,3 +15,5 @@
 1. Get added to lab email list.
 
 1. Setting up software... python/matlab/anaconda?
+
+1. Other lab related documentation can be found in [[google drive|Google-Drive]]
