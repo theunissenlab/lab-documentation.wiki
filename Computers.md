@@ -1,4 +1,4 @@
-# Main network
+# Computers on the network
 
 ## zebra (10.0.1.1)
 
@@ -56,7 +56,7 @@ Connect by `ssh USERNAME@HOSTNAME` while on the network or VPN.
 
 # Computers in NAF
 
-The two computers in NAF are **pumpkin** and **chubbyninja**. They are connected to the router in 123E and are physically located in 125.
+The two computers in NAF are **pumpkin** and **chubbyninja** and are not connected in the same private network as the rest of our computers. They are connected to the router in 123E and are physically located in 125.
 
 #### Connect
 
