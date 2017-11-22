@@ -1,5 +1,7 @@
 # Nodes
 
+[[ See more details here | Computers ]]
+
 *zebra* - located at colo, this is where `fhome` lives and is connected directly to `tdrive`
 
 *finch* - located in LKS, runs dhcp (assigns ip addresses to mac addresses), dns (maps domain names to ip addresses), IPsec (creates virtual link between *finch* and *zebra*)
