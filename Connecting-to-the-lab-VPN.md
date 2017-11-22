@@ -53,4 +53,4 @@ At this point, you should have a set of files in the form of `USERNAME_keys.tar.
 
 Once connected to the VPN, nodes can be accessed by their hostnames (e.g. **zebra**, **goats**, **strfinator**, ...) since they will be using **finch** as their DNS server.
 
-It seems that your own computer will be assigned an ip in the range `10.10.1.x`
+It seems that your own computer will be assigned an ip in the range `10.10.1.x`, check for it with `ifconfig`
