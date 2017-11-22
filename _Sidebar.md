@@ -1,4 +1,7 @@
 ### [[Home | Home]]
+
+## Pages
+
 ### [[ Onboarding | Onboarding]]
 ### [[Network|Network]]
 * [[Network computers|Computers]]
