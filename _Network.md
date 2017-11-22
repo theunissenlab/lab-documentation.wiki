@@ -1,6 +1,0 @@
-Summary
-Network computers
-Adding a new computer
-Setting up and connecting to VPN
-Connecting from savio
-Computers in NAF
