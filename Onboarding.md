@@ -12,7 +12,7 @@
 
 1. Ask Frederic or Julie for access to the lab's google calendar to stay up to date on the latest news.
 
-1. Get added to lab email list.
+1. Get added to lab email list, also to stay up to date on the latest news.
 
 1. Setting up software... python/matlab/anaconda?
 
