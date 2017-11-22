@@ -4,9 +4,13 @@ The two preferred ways to manage Python packages are with [anaconda (miniconda)]
 
 ## Setup
 
+Python 2 and Python 3 come pre-installed on new versions of Ubuntu and Mac, and should already be on your workstations. If you choose to use anaconda or anaconda3 (Python 3 version), it will modify your bashrc so that you use a different installation of Python that comes with anaconda, rather than your default system version.
+
 ## Creating an environment
 
 ## Installing packages
+
+## Defining project dependencies in requirements.txt
 
 ## Style guide
 
