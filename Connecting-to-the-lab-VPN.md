@@ -21,7 +21,7 @@ The `makeuser` script generates a password protected key. It will first ask you 
 
 The newly generated key (as well as previously generated keys) can be found in `/home/ubuntu/keys` as a file `USERNAME_keys.tar.gz`. Copy the new keys from zebra to your local computer using ssh:
 
-```scp ubuntu@zebra:/keys/<USERNAME>_keys.tar.gz .```
+```scp ubuntu@zebra:/home/ubuntu/keys/<USERNAME>_keys.tar.gz .```
 
 Send these keys over to the user, who will use them to set up their VPN access.
 
