@@ -1,4 +1,6 @@
-# Nodes
+# Network summary
+
+[ network diagram will go here ]
 
 *zebra* - located at colo, this is where `fhome` lives and is connected directly to `tdrive`
 
