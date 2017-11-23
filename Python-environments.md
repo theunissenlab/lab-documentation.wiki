@@ -52,8 +52,12 @@ The print statement `print "hello"` has been replaced with the print function `p
 
 The division operator `/` will do floating point division by default. What used to be `7 / 2 == 3` will now be `7 / 2 == 3.5`. In Python 3, integer (floor) division can be explicitly done with the `//` operator, i.e. `7 // 2 == 3`. Maintain 2 and 3 compatibility by replacing any instance of integer division with `//` and adding `from __future__ import division`.
 
-### Dictionary items
+### dictionary items
 
 The old `dict.items()` would return a list of tuples of (key, value) pairs. In python 3, it will return a `dict_items` iterable. Iteration as `for key, value in d.items()` will still work, but other things may break...?
+
+### xrange
+
+xrange used to be a iterator version of range. Now, range is an iterator by default and xrange no longer exists. Just replace all usages of xrange with range.
 
 # Style guide
