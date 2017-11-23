@@ -8,6 +8,8 @@ Located in colo. Hosts home directories and is connected by ethernet to the inte
 
 Can only be accessed with key login (cannot log in with password), need public key to be added to authorized_keys. Connect as ubuntu user, through `ssh ubuntu@zebra` or `ssh ubuntu@169.229.219.171` when not on the network.
 
+From the outside this will be: fet.neuro.berkeley.edu at 169.229.146.178
+
 #### Runs
 
 * IPsec (`strongSwan`): virtual connection between **zebra** and **finch**
