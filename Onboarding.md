@@ -4,7 +4,7 @@
 
 1. Get added to [Slack](theunissenlab.slack.com). Maybe ask Frederic or Julie? Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
 
-1. Request [key card access to LKS](http://neuroscience.berkeley.edu/wp-content/uploads/2016/07/LKSC-Access-Request-Form.pdf) (Anyone remember exactly what rooms to request?). Fill out the form and bring it to the first floor to the building manager (Kris?).
+1. Request [key card access to LKS](http://neuroscience.berkeley.edu/wp-content/uploads/2016/07/LKSC-Access-Request-Form.pdf). Ask for access to Room 265, bays 19 and 20. Fill out the form and bring it to the first floor to the building manager (Kris).
 
 1. Get a user account and password on the lab network (currently only Frederic knows how to do this?), and [[set up your VPN access|Connecting-to-the-lab-VPN]] for your own convenience.
 
