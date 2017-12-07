@@ -41,6 +41,8 @@ allow-guest=false
 
 * htop
 
+* git
+
 * anaconda (if you use it)
 
 # Setting up a new user
