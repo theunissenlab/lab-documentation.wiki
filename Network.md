@@ -6,7 +6,7 @@
 
 *finch* - Physically located in LKS, runs dhcp (assigns ip addresses to mac addresses), dns (maps domain names to ip addresses, computers on the network look up ip's using *finch*).
 
-*sirius, strfinator, goats, ...* - Individual workstations located on various desks in LKS.
+*sirius, strfinator, goats, corvus, aquila, ...* - Individual workstations located on various desks in LKS.
 
 *chubbyninja, pumpkin* - Located in 125 NAF, these are not connected to the rest of the network.
 
