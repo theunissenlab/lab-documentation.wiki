@@ -33,6 +33,16 @@ greeter-show-manual-login=true
 allow-guest=false
 ```
 
+#### Software that you should probably install on all workstations
+
+* ssh
+
+* screen
+
+* htop
+
+* anaconda (if you use it)
+
 # Setting up a new user
 
 1. ??
