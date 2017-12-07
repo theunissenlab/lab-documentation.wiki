@@ -25,6 +25,13 @@ Users home directories, physically stored on **zebra** and virtually mounted on 
 1. Assign the desired hostname to the computer
 2. Plug the computer into a ethernet port on our internal network (one of the 8 ports in LKS). *finch* assigns it an IP address.
 3. Copy the script `activate-netlogin.sh` from *zebra* (located at `home/ubuntu/activate-netlogin.sh`) onto the new computer and run it.
+4. Set up ssh by installing it with `sudo apt-get install ssh` and start it by `sudo service sshd start`
+5. Write this to the file `/etc/lightdm/lightdm.conf.d/50-manual-login.conf`:
+```
+[Seat:*]
+greeter-show-manual-login=true
+allow-guest=false
+```
 
 # Setting up a new user
 
