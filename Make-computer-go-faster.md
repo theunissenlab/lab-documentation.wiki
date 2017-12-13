@@ -6,26 +6,22 @@ One way to improve your performance is to take advantage of multithreading. The 
 
 ## GPU
 
-Some of our computers are equipped with nice GPUs.
-
-### Installing CUDA
-
-TODO
+Not sure the best packages/software to interface with our GPUs yet but here are some options.
 
 ### Python
-
-Several options for taking advantage of the GPU through python
 
 #### tensorflow-gpu
 
 #### gnumpy
 
-From inside your project directory (and virtualenv if you are using it)
+This has a similar interface to numpy I think. It requires a library called cudamat which is not on pypi so you need to clone and install it. From inside your project directory (and virtualenv if you are using it)
 ```
 git clone https://github.com/cudamat/cudamat.git
 pip install ./cudamat
 pip install gnumpy
 ```
+
+Example:
 ```
 $ python
 >>> import numpy as np
