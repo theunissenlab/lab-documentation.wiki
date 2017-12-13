@@ -2,15 +2,19 @@
 
 [ network diagram will go here ]
 
-*zebra* - Physically located at the data center, this is where `fhome` lives and is connected directly to `tdrive` and virtually connected to *finch* with IPsec. Is also the VPN gateway.
-
-*finch* - Physically located in LKS, runs dhcp (assigns ip addresses to mac addresses), dns (maps domain names to ip addresses, computers on the network look up ip's using *finch*).
-
-*sirius, strfinator, goats, corvus, aquila, ...* - Individual workstations located on various desks in LKS.
-
-*chubbyninja, pumpkin* - Located in 125 NAF, these are not connected to the rest of the network.
-
-[[ See more details here | Computers ]]
+| **hostname**  | **ws**  | **location**  | **description** |
+|---|---|---|---|
+| zebra  |   | data center  | Where `fhome` lives and is connected directly to `tdrive`; virtually connected to *finch* with IPsec. Is also the VPN gateway.  |
+| finch  |   | LKS  | Runs dhcp (assigns ip addresses to mac addresses), dns (maps domain names to ip addresses, computers on the network look up ip's using *finch*).  |
+| tdrive  |   | data center  | Data storage (13TB?) |
+| aquila  | x  | LKS  | GPU  |
+| corvus  | x  | LKS  | GPU  |
+| --  | x  | LKS |   |
+| goats  | x  | LKS  |   |
+| sirius  | x  | LKS  |   |
+| strfinator  | x  | LKS  |   |
+| chubbyninja  | x  | 125 NAF  | not connected to the rest of the network  |
+| pumpkin  | x  | 125 NAF  | not connected to the rest of the network  |
 
 ### What is `tdrive`?
 
