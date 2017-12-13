@@ -1,5 +1,4 @@
 # Computers on the network
-# Network summary
 
 | **hostname**  | **ws**  | **location**  | **description** |
 |---|---|---|---|
