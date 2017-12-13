@@ -8,17 +8,17 @@ One way to improve your performance is to take advantage of multithreading. The 
 
 Some of our computers are equipped with nice GPUs.
 
-#### Installing CUDA
+### Installing CUDA
 
 TODO
 
-#### Python
+### Python
 
 Several options for taking advantage of the GPU through python
 
-* tensorflow-gpu
+#### tensorflow-gpu
 
-* gnumpy
+#### gnumpy
 
 From inside your project directory (and virtualenv if you are using it)
 ```
@@ -39,5 +39,5 @@ $ python
 
 [http://www.cs.toronto.edu/~tijmen/gnumpyDoc.html](http://www.cs.toronto.edu/~tijmen/gnumpyDoc.html)
 
-* pycuda
+#### pycuda
 
