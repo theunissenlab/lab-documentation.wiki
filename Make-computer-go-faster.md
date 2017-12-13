@@ -14,7 +14,7 @@ TODO
 
 #### Python
 
-Several options for taking advantage of the GPU thorugh python
+Several options for taking advantage of the GPU through python
 
 * tensorflow-gpu
 
@@ -25,6 +25,16 @@ From inside your project directory (and virtualenv if you are using it)
 git clone https://github.com/cudamat/cudamat.git
 pip install ./cudamat
 pip install gnumpy
+```
+```
+$ python
+>>> import numpy as np
+>>> imporg gnumpy as gpu
+>>> a = np.random.random(size=(100000, 100000))
+>>> b = np.random.random(size=(100000, 100000))
+>>> a_gpu = gpu.garray(a)
+>>> b_gpu = gpu.garray(b)
+>>> result = a_gpu.dot(b_gpu).as_numpy_array()
 ```
 
 [http://www.cs.toronto.edu/~tijmen/gnumpyDoc.html](http://www.cs.toronto.edu/~tijmen/gnumpyDoc.html)
