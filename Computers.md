@@ -5,11 +5,11 @@
 | zebra  |   | data center  | Where `fhome` lives and is connected directly to `tdrive`; virtually connected to *finch* with IPsec. Is also the VPN gateway.  |
 | finch  |   | LKS  | Runs dhcp (assigns ip addresses to mac addresses), dns (maps domain names to ip addresses, computers on the network look up ip's using *finch*).  |
 | tdrive  |   | data center  | Data storage (13TB?) |
-| aquila  | x  | LKS  | 64GB RAM, GPU  |
-| corvus  | x  | LKS  | 64GB RAM, GPU  |
+| aquila  | x  | LKS  | 64GB RAM, GPU, Frederic's desk  |
+| corvus  | x  | LKS  | 64GB RAM, GPU, Kevin's desk |
 | --  | x  | LKS | motherboard RMA'd  |
 | goats  | x  | LKS  | 32GB RAM  |
-| sirius  | x  | LKS  |   |
+| sirius  | x  | LKS  | Bill's desk |
 | strfinator  | x  | LKS  |   |
 | chubbyninja  | x  | 125 NAF  | not connected to the rest of the network  |
 | pumpkin  | x  | 125 NAF  | not connected to the rest of the network  |
