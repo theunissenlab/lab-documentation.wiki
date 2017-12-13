@@ -12,6 +12,10 @@ Not sure the best packages/software to interface with our GPUs yet but here are 
 
 #### tensorflow-gpu
 
+step 1: pip install tensorflow-gpu
+
+step 2: learn tensorflow
+
 #### gnumpy
 
 This has a similar interface to numpy I think. It requires a library called cudamat which is not on pypi so you need to clone and install it. From inside your project directory (and virtualenv if you are using it)
@@ -37,3 +41,4 @@ $ python
 
 #### pycuda
 
+low level?
