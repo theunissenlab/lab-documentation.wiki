@@ -1,21 +1,3 @@
-# Network summary
-
-[ network diagram will go here ]
-
-| **hostname**  | **ws**  | **location**  | **description** |
-|---|---|---|---|
-| zebra  |   | data center  | Where `fhome` lives and is connected directly to `tdrive`; virtually connected to *finch* with IPsec. Is also the VPN gateway.  |
-| finch  |   | LKS  | Runs dhcp (assigns ip addresses to mac addresses), dns (maps domain names to ip addresses, computers on the network look up ip's using *finch*).  |
-| tdrive  |   | data center  | Data storage (13TB?) |
-| aquila  | x  | LKS  | 64GB RAM, GPU  |
-| corvus  | x  | LKS  | 64GB RAM, GPU  |
-| --  | x  | LKS | motherboard RMA'd  |
-| goats  | x  | LKS  | 32GB RAM  |
-| sirius  | x  | LKS  |   |
-| strfinator  | x  | LKS  |   |
-| chubbyninja  | x  | 125 NAF  | not connected to the rest of the network  |
-| pumpkin  | x  | 125 NAF  | not connected to the rest of the network  |
-
 ### What is `tdrive`?
 
 We store data on it. It is virtually mounted at `/auto/tdrive/` on individual workstations (through `autofs` and `ldap`). 
