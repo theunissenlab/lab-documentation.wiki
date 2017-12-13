@@ -29,7 +29,7 @@ Example:
 ```
 $ python
 >>> import numpy as np
->>> imporg gnumpy as gpu
+>>> import gnumpy as gpu
 >>> a = np.random.random(size=(100000, 100000))
 >>> b = np.random.random(size=(100000, 100000))
 >>> a_gpu = gpu.garray(a)
