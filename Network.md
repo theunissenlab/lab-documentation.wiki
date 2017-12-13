@@ -1,3 +1,7 @@
+# Network summary
+
+[ network diagram will go here ]
+
 ### What is `tdrive`?
 
 We store data on it. It is virtually mounted at `/auto/tdrive/` on individual workstations (through `autofs` and `ldap`). 
