@@ -57,7 +57,7 @@ allow-guest=false
 
 * Press Ctrl-Alt-F1 (or enter a shell). As the "ubuntu" user run the command `sudo service autofs restart`. This resolves a timing bug between when fhome is mounted and when the network becomes accessible.
 
-* You should be able to see fhome and tdrive now. (Check with `ls /auto/fhome` and `ls /auto/tdrive`). If not, you may need to rerun the `activate-netlogin.sh` script from above, in particular the line `pam-auth-update`.
+* You should be able to see fhome and tdrive now. (Check with `ls /auto/fhome` and `ls /auto/tdrive`). If not, you may need to rerun the `activate-netlogin.sh` script from above, in particular the line `pam-auth-update`. Then do `sudo service autofs restart` again.
 
 ### Reset LDAP user password
 
