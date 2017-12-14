@@ -1,6 +1,6 @@
 ### Printer is on the network (Dell C1760)
 
-Its hostname is DELLA17EC9 so its settings page can be accessed at[http://DELLA17EC9](http://DELLA17EC9) while you're on the network. 
+Its hostname is DELLA17EC9 so its settings page can be accessed at [http://DELLA17EC9](http://DELLA17EC9) while you're on the network. 
 
 #### How to add the printer on Mac
 
