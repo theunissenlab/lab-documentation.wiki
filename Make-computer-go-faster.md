@@ -16,6 +16,26 @@ step 1: pip install tensorflow-gpu
 
 step 2: learn tensorflow
 
+#### theano
+
+Here are some ancient notes I wrote on getting theano to work
+
+* Have scikit-cuda installed
+
+* Create a file ~/.theanorc
+
+```
+[nvcc]
+flags=-D_FORCE_INLINES
+ 
+[cuda]
+root=/usr/local/cuda-8.0/
+ 
+[global]
+device = cuda
+floatX = float32
+```
+
 #### gnumpy
 
 This has a similar interface to numpy I think. It requires a library called cudamat which is not on pypi so you need to clone and install it. From inside your project directory (and virtualenv if you are using it)
