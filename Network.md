@@ -35,6 +35,10 @@ allow-guest=false
 
 * anaconda (if you use it)
 
+* cuda, cudnn if GPU
+
+* python-tk
+
 # Setting up a new user
 
 1. ??
