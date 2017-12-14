@@ -8,4 +8,6 @@ Its hostname is DELLA17EC9 so its settings page can be accessed at [http://DELLA
 
 #### How to add the printer on Ubuntu
 
-* hmmm
+* Settings > Printers > Add
+
+* It should pop up. if not you can go to LPD and search for the host name "DELLA17EC9"
