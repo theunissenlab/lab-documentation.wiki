@@ -11,6 +11,8 @@
 | goats  | x  | LKS  | 32GB RAM  |
 | sirius  | x  | LKS  | 8GB RAM |
 | strfinator  | x  | LKS  | Bill's desk  |
+| quaint-produce  | x  | LKS  |   |
+| ?  | x  | LKS  |   |
 | della17ec9  |   | LKS  | is a printer. settings [here](http://della17ec9/). connect by USB or by network  |
 | chubbyninja  | x  | 125 NAF  | not connected to the rest of the network  |
 | pumpkin  | x  | 125 NAF  | not connected to the rest of the network  |
