@@ -14,7 +14,7 @@ Its hostname is DELLA17EC9 so its settings page can be accessed at [http://DELLA
 
 * Install this thingy: `sudo apt-get install libcupsimage2:i386`
 
-* Install xerox driver: `sudo dpkg -i xerox-phaser-6000-6010_1.0-1_i386.deb`
+* Install xerox driver out of the thing you downloaded 2 steps ago: `sudo dpkg -i xerox-phaser-6000-6010_1.0-1_i386.deb`
 
 * Settings > Printers > Add
 
