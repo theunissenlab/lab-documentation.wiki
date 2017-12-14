@@ -8,6 +8,8 @@
 * [[Setting up and connecting to VPN|Connecting-to-the-lab-VPN]]
 * [[Connecting from savio|Using-Savio#accessing-the-lab-network-from-savio]]
 * [[Computers in NAF| Computers#computers-in-naf]]
+* [[Printer| Printer]]
+
 ### [[Using the Cluster (Savio)|Using-Savio]]
 ### [[Reimbursements|Reimbursements]]
 ### [[Contacts|Contacts]]
