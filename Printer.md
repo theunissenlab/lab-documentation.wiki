@@ -8,6 +8,14 @@ Its hostname is DELLA17EC9 so its settings page can be accessed at [http://DELLA
 
 #### How to add the printer on Ubuntu
 
+* Its annoying
+
+* Download [this Phaser 6000 xerox driver](http://www.support.xerox.com/support/phaser-6000/downloads/engb.html?operatingSystem=linux)
+
+* Install this thingy: `sudo apt-get install libcupsimage2:i386`
+
+* Install xerox driver: `sudo dpkg -i xerox-phaser-6000-6010_1.0-1_i386.deb`
+
 * Settings > Printers > Add
 
-* It should pop up. if not you can go to LPD and search for the host name "DELLA17EC9". If it wants you to choose a driver go Dell > C1765
+* It should pop up. if not you can go to LPD and search for the host name "DELLA17EC9". from driver database select Xerox Phaser 6000B
