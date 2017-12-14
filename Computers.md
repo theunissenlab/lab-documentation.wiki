@@ -9,8 +9,8 @@
 | corvus  | x  | LKS  | 64GB RAM, GPU, Kevin's desk |
 | --  | x  | LKS | motherboard RMA'd  |
 | goats  | x  | LKS  | 32GB RAM  |
-| sirius  | x  | LKS  | Bill's desk |
-| strfinator  | x  | LKS  |   |
+| sirius  | x  | LKS  |  |
+| strfinator  | x  | LKS  | Bill's desk  |
 | chubbyninja  | x  | 125 NAF  | not connected to the rest of the network  |
 | pumpkin  | x  | 125 NAF  | not connected to the rest of the network  |
 
