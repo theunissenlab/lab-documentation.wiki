@@ -39,6 +39,15 @@ allow-guest=false
 
 * python-tk
 
+* nvidia driver (if theres a graphics card)
+
+```
+sudo apt purge nvidia-*
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt update
+sudo apt install nvidia-381
+```
+
 # Setting up a new user
 
 1. ??
