@@ -7,7 +7,7 @@
 | tdrive  |   | data center  | Data storage (13TB?) |
 | aquila  | x  | LKS  | 64GB RAM, GPU, Frederic's desk  |
 | corvus  | x  | LKS  | 64GB RAM, GPU, Kevin's desk |
-| --  | x  | LKS | motherboard RMA'd  |
+| tucana  | x  | LKS | 64GB RAM, GPU, Bill's desk  |
 | goats  | x  | LKS  | 32GB RAM  |
 | sirius  | x  | LKS  | 8GB RAM |
 | strfinator  | x  | LKS  | Bill's desk  |
