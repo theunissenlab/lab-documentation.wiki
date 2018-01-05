@@ -10,7 +10,7 @@
 | tucana  | x  | LKS | 64GB RAM, GPU, Bill's desk  |
 | goats  | x  | LKS  | 32GB RAM  |
 | sirius  | x  | LKS  | 8GB RAM |
-| strfinator  | x  | LKS  | Bill's desk  |
+| strfinator  | x  | LKS  |   |
 | quaint-produce  | x  | LKS  |   |
 | ?  | x  | LKS  |   |
 | della17ec9  |   | LKS  | is a printer. settings [here](http://della17ec9/). connect by USB or by network  |
