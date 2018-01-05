@@ -35,11 +35,13 @@ allow-guest=false
 
 * anaconda (if you use it)
 
-* cuda, cudnn if GPU
+* cuda, cudnn if GPU (see below)
+
+* nvidia driver (if theres a graphics card)
 
 * python-tk
 
-* nvidia driver (if theres a graphics card)
+#### Nvidia driver, cuda, cudnn
 
 ```
 sudo apt purge nvidia-*
@@ -47,6 +49,17 @@ sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
 sudo apt install nvidia-381
 ```
+
+* Add `LD_LIBRARY_PATH` and `CUDA_HOME` to path (set in bashrc)
+
+```
+export CUDA_HOME=/usr/local/cuda
+export LD_LIBRARY_PATH=$CUDA_HOME/lib64:$LD_LIBRARY_PATH
+export PATH=$CUDA_HOME:$PATH
+```
+* Install cuda and cudnn. This involves running a cuda install script and then adding cudnn files to /usr/local/cuda/lib64 and /usr/local/cuda/include
+
+* Install a working version of libgpuarray (http://deeplearning.net/software/libgpuarray/installation.html). I had to build it from source (clone and build) but you might be able to just use conda
 
 # Setting up a new user
 
