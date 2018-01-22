@@ -8,7 +8,7 @@ We store data on it. It is virtually mounted at `/auto/tdrive/` on individual wo
 
 ### What is `fhome`?
 
-Users home directories, physically stored on **zebra** and virtually mounted on individual workstations at `/auto/fhome/`. Don't store data in `fhome` because there isn't much space! Store data in `tdrive` instead!
+Users home directories, physically stored on **nashome** and virtually mounted on individual workstations at `/auto/fhome/`. Don't store data in `fhome` because there isn't much space! Store data in `tdrive` instead!
 
 # Setting up a new computer
 
@@ -63,9 +63,32 @@ export PATH=$CUDA_HOME:$PATH
 
 # Setting up a new user
 
-1. ??
-2. Ask frederic
-3. ??
+* New users are added by modify the ldap entries on our ldap server _zebra_ as ubuntu (super user).
+1. Add the new user. Here `newuser` is going to be the user name and _theunissen_ is the group:
+
+`sudo ldapadduser newuser theunissen`
+
+2. Modify the user ldap entry so that home points to the correct place:
+
+`sudo ldapmodifyuser newuser`
+   `changetype: modify`
+   `replace: homeDirectory`
+   `homeDirectory: /auto/fhome/newuser`
+
+3. Use the previous command to get the uid and gid (702 for theunissen) to set the home directory correctly.
+4. Login into _nashome_ as root to make the new home directory and change its owner and group:
+
+`ssh root@nashome` (ask frederic for password)
+`cd /raid/data/_NAS_NFS_Exports_/homes/fethome`
+`mkdir newuser`
+`chown uid newuser` (uis is a number you got from ldap in 2 above)
+`chgrp gid newuser` (gid is a number you got from ldap in 2 above - probably 702)
+
+5. Change the user password. Logout from _nashome_ and log in as ubuntu user on _zebra_:
+
+`sudo ldapsetpasswd newuser`
+
+6. Login from one of the desktops to see if it all works.  You will also want to check that .bashrc file from one of the older users (e.g. /auto/fhome/fet/.bashrc) and take what you like from there and edit to make it your own. 
 
 # Troubleshooting
 
@@ -75,6 +98,3 @@ export PATH=$CUDA_HOME:$PATH
 
 * You should be able to see fhome and tdrive now. (Check with `ls /auto/fhome` and `ls /auto/tdrive`). If not, you may need to rerun the `activate-netlogin.sh` script from above, in particular the line `pam-auth-update`. Then do `sudo service autofs restart` again.
 
-### Reset LDAP user password
-
-* From ubuntu user on *zebra*, run `sudo ldapsetpasswd USERNAME`
