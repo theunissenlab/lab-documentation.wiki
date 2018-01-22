@@ -71,9 +71,9 @@ New users are added by modifying the ldap entries on our ldap server _zebra_ as 
 2. Modify the user ldap entry so that home points to the correct place:
 
 `sudo ldapmodifyuser newuser`
-   `changetype: modify`
-   `replace: homeDirectory`
-   `homeDirectory: /auto/fhome/newuser`
+``changetype: modify``
+``replace: homeDirectory``
+``homeDirectory: /auto/fhome/newuser``
 
 3. Use the previous command to get the uid and gid (702 for theunissen) to set the home directory correctly.
 4. Login into _nashome_ as root to make the new home directory and change its owner and group:
