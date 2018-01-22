@@ -62,8 +62,8 @@ export PATH=$CUDA_HOME:$PATH
 * Install a working version of libgpuarray (http://deeplearning.net/software/libgpuarray/installation.html). I had to build it from source (clone and build) but you might be able to just use conda
 
 # Setting up a new user
+New users are added by modifying the ldap entries on our ldap server _zebra_ as ubuntu (super user).
 
-* New users are added by modify the ldap entries on our ldap server _zebra_ as ubuntu (super user).
 1. Add the new user. Here `newuser` is going to be the user name and _theunissen_ is the group:
 
 `sudo ldapadduser newuser theunissen`
