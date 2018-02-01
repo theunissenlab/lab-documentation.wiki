@@ -8,6 +8,14 @@ One way to improve your performance is to take advantage of multithreading. The 
 
 Not sure the best packages/software to interface with our GPUs yet but here are some options.
 
+Add these lines to your .bashrc or .bash_profile or whatever
+
+```
+export CUDA_HOME=/usr/local/cuda
+export LD_LIBRARY_PATH=$CUDA_HOME/lib64:$LD_LIBRARY_PATH
+export PATH=$CUDA_HOME/bin:$PATH
+```
+
 ### Python
 
 #### tensorflow-gpu
