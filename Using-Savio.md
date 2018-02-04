@@ -43,6 +43,6 @@ Host TheunissenLab
 
 3. Copy the public key onto the FET cluster into `/auto/fhome/USERNAME_ON_FET_CLUSTER/.ssh/` directory
 
-# Using the Savio GPU cluster
+# Using Theano on the Savio GPU cluster
 
 TODO
