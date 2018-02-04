@@ -6,7 +6,7 @@ Savio is one of three Berkeley Research Computing (BRC) high performance computi
 
 http://research-it.berkeley.edu/services/high-performance-computing/getting-account
 
-1. Fill out [this account request form](https://docs.google.com/a/berkeley.edu/forms/d/e/1FAIpQLSc0ad8RZuetjRH8CaenEjzVWGtpXvhpphofI543h_biugERYQ/viewform)
+1. Fill out [this account request form](https://docs.google.com/a/berkeley.edu/forms/d/e/1FAIpQLSc0ad8RZuetjRH8CaenEjzVWGtpXvhpphofI543h_biugERYQ/viewform).
 Choose "Savio" as the cluster you'd like to access.
 (The Theunissen lab has two projects, "ac_birdpow" and "fc_birdpow". I chose "fc_birdpow" and will come back to update this once I figure out whether that was the right choice or not...)
 
