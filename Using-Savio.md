@@ -1,12 +1,30 @@
-Savio is a high performance computing (HPC) cluster provided by the university.
+Savio is one of three Berkeley Research Computing (BRC) high performance computing (HPC) clusters provided by the university. 
 
-# Connecting to savio
+# Getting a user account
 
-BLah blah blah
+(and associated "once only" steps)
+
+http://research-it.berkeley.edu/services/high-performance-computing/getting-account
+
+1. Fill out [this account request form](https://docs.google.com/a/berkeley.edu/forms/d/e/1FAIpQLSc0ad8RZuetjRH8CaenEjzVWGtpXvhpphofI543h_biugERYQ/viewform)
+Choose "Savio" as the cluster you'd like to access.
+(The Theunissen lab has two projects, "ac_birdpow" and "fc_birdpow". I chose "fc_birdpow" and will come back to update this once I figure out whether that was the right choice or not...)
+
+2. You should get an email requesting you to fill out [this access agreement form](http://research-it.berkeley.edu/services/high-performance-computing/user-access-agreement-form)
+
+http://research-it.berkeley.edu/services/high-performance-computing/logging-savio
+
+3. Once your account is active, fill out [this form](https://docs.google.com/a/berkeley.edu/forms/d/e/1FAIpQLScvGCdvrPULuXJpH5vTfCe2TwXodn76hVblQxHqUxOskUXXug/viewform) to link your CalNet (or Facebook/Google/LinkedIn) account to your BRC HPC account.
+
+4. Download the Google Authenticator app on your phone (this will be used to create one-time passwords for logging into Savio)
+
+# Connecting to Savio
 
 [tutorial intro here](https://github.com/ucberkeley/savio-training-intro-2017/blob/master/intro.md)
 
-summarize it?
+1. Open the Google Authenticator app on your phone
+
+2. Connect via SSH to `hpc.brc.berkeley.edu`. You will be prompted for your PIN, and a one-time password which will be displayed in the Google Authenticator app 
 
 # Accessing the lab network from savio
 
@@ -24,3 +42,7 @@ Host TheunissenLab
 ```
 
 3. Copy the public key onto the FET cluster into `/auto/fhome/USERNAME_ON_FET_CLUSTER/.ssh/` directory
+
+# Using the Savio GPU cluster
+
+TODO
