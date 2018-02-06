@@ -65,6 +65,7 @@ View the job queue: `squeue` or `squeue --user <username>`
 
 * See example job scripts at [Running your jobs](http://research-it.berkeley.edu/services/high-performance-computing/running-your-jobs)
 * If you use the `--array` option in your job script, your code can figure out its instance's array index (and thus what work to perform) by reading the `SLURM_ARRAY_TASK_ID` environment variable (eg. in Python: `import os; os.environ['SLURM_ARRAY_TASK_ID']`)
+* To use pip: `module load python/2.7` (or 3.5 or 3.6)
 
 # Using Theano on the Savio GPU cluster
 
