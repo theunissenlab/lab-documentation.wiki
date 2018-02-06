@@ -55,7 +55,7 @@ Host TheunissenLab
 
 # Using Savio
 
-See [Running your jobs](http://research-it.berkeley.edu/services/high-performance-computing/running-your-jobs)
+See [Running your jobs](http://research-it.berkeley.edu/services/high-performance-computing/running-your-jobs) and [Accessing and installing software](http://research-it.berkeley.edu/services/high-performance-computing/accessing-and-installing-software)
 
 Start interactive session: `srun --pty -A fc_birdpow -p savio2 -t 00:00:30 bash -i`
 
