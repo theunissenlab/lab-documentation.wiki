@@ -24,7 +24,7 @@ http://research-it.berkeley.edu/services/high-performance-computing/logging-savi
 
 1. Open the Google Authenticator app on your phone
 
-2. Connect via SSH to `hpc.brc.berkeley.edu`. You will be prompted for your PIN, and a one-time password which will be displayed in the Google Authenticator app 
+2. Connect via SSH to hpc.brc.berkeley.edu: `ssh <username>@hpc.brc.berkeley.edu`. You will be prompted for your PIN, and a one-time password which will be displayed in the Google Authenticator app 
 
 # Accessing the lab network from savio
 
@@ -46,3 +46,7 @@ Host TheunissenLab
 # Using Theano on the Savio GPU cluster
 
 TODO
+
+Include the following line in your job script: `#SBATCH --partition=savio2_gpu`
+
+[This page](http://deeplearning.net/software/theano/tutorial/using_gpu.html#testing-theano-with-gpu) has a simple script to verify that you are using the GPU (and not the CPU)
