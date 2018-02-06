@@ -1,5 +1,7 @@
 Savio is one of three Berkeley Research Computing (BRC) high performance computing (HPC) clusters provided by the university. 
 
+[Tutorial intro here](https://github.com/ucberkeley/savio-training-intro-2017/blob/master/intro.md)
+
 # Getting a user account
 
 (and associated "once only" steps)
@@ -19,8 +21,6 @@ http://research-it.berkeley.edu/services/high-performance-computing/logging-savi
 4. Download the Google Authenticator app on your phone (this will be used to create one-time passwords for logging into Savio)
 
 # Connecting to Savio
-
-[tutorial intro here](https://github.com/ucberkeley/savio-training-intro-2017/blob/master/intro.md)
 
 1. Open the Google Authenticator app on your phone
 
