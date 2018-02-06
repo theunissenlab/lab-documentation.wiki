@@ -24,7 +24,15 @@ Choose "Savio" as the cluster you'd like to access.
 
 1. Open the Google Authenticator app on your phone
 
-2. Connect via SSH to hpc.brc.berkeley.edu: `ssh <username>@hpc.brc.berkeley.edu`. The password you should enter is the PIN you chose when you made the token, followed immediately by the 6-digit one-time password displayed in the app. For example, if your PIN is 1234 and the code in the app is 888 888, you should enter "1234888888" at the password prompt.
+2. The login nodes are hpc.brc.berkeley.edu: `ssh <username>@hpc.brc.berkeley.edu`. The password you should enter is the PIN you chose when you made the token, followed immediately by the 6-digit one-time password displayed in the app. For example, if your PIN is 1234 and the code in the app is 888 888, you should enter "1234888888" at the password prompt.
+
+# Transferring data to Savio
+
+The data transfer node is dtn.brc.berkeley.edu. From a lab machine,
+
+`scp <local file> <username>@dtn.brc.berkeley.edu:/global/home/users/<username>`
+
+(same login procedure)
 
 # Accessing the lab network from savio
 
@@ -43,10 +51,26 @@ Host TheunissenLab
 
 3. Copy the public key onto the FET cluster into `/auto/fhome/USERNAME_ON_FET_CLUSTER/.ssh/` directory
 
+# Using Savio
+
+See [Running your jobs](http://research-it.berkeley.edu/services/high-performance-computing/running-your-jobs)
+
+Start interactive session: `srun --pty -A fc_birdpow -p savio2 -t 00:00:30 bash -i`
+
+Submit job: `sbatch myjob.sh`
+
+View the job queue: `squeue` or `squeue --user <username>`
+
+* See example job scripts at [Running your jobs](http://research-it.berkeley.edu/services/high-performance-computing/running-your-jobs)
+* If you use the `--array` option in your job script, your code can figure out its instance's array index (and thus what work to perform) by reading the `SLURM_ARRAY_TASK_ID` environment variable (eg. in Python: `import os; os.environ['SLURM_ARRAY_TASK_ID']`)
+
 # Using Theano on the Savio GPU cluster
 
 TODO
 
-Include the following line in your job script: `#SBATCH --partition=savio2_gpu`
+Include the following lines in your job script:
+
+* `#SBATCH --partition=savio2_gpu`
+* `#SBATCH --gres=gpu:<n>` where `<n>` is an integer number of GPUs to request (you need 2 CPUs per GPU requested, or you will get `error: Unable to allocate resources: Invalid generic resource (gres) specification`. So set `--ntasks` and `--cpus-per-task` appropriately)
 
 [This page](http://deeplearning.net/software/theano/tutorial/using_gpu.html#testing-theano-with-gpu) has a simple script to verify that you are using the GPU (and not the CPU)
