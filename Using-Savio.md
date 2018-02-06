@@ -26,7 +26,7 @@ Choose "Savio" as the cluster you'd like to access.
 
 1. Open the Google Authenticator app on your phone
 
-2. The login nodes are hpc.brc.berkeley.edu: `ssh <username>@hpc.brc.berkeley.edu`. The password you should enter is the PIN you chose when you made the token, followed immediately by the 6-digit one-time password displayed in the app. For example, if your PIN is 1234 and the code in the app is 888 888, you should enter "1234888888" at the password prompt.
+2. The login nodes are hpc.brc.berkeley.edu: `ssh <username>@hpc.brc.berkeley.edu`. At the password prompt, enter the PIN you chose when you made the token, followed immediately by the 6-digit one-time password displayed in the app. For example, if your PIN is 1234 and the code in the app is 888 888, you should enter "1234888888".
 
 # Transferring data to Savio
 
