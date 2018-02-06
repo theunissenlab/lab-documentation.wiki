@@ -6,25 +6,25 @@ Savio is one of three Berkeley Research Computing (BRC) high performance computi
 
 (and associated "once only" steps)
 
-http://research-it.berkeley.edu/services/high-performance-computing/getting-account
+See [Getting an account](http://research-it.berkeley.edu/services/high-performance-computing/getting-account) and [logging into BRC clusters](http://research-it.berkeley.edu/services/high-performance-computing/logging-savio)
 
 1. Fill out [this account request form](https://docs.google.com/a/berkeley.edu/forms/d/e/1FAIpQLSc0ad8RZuetjRH8CaenEjzVWGtpXvhpphofI543h_biugERYQ/viewform).
 Choose "Savio" as the cluster you'd like to access.
-(The Theunissen lab has two projects, "ac_birdpow" and "fc_birdpow". I chose "fc_birdpow" and will come back to update this once I figure out whether that was the right choice or not...)
+(The Theunissen lab has two projects, "ac_birdpow" and "fc_birdpow". "fc_birdpow" worked for me, but we may have additional compute allowance on the other account) - this step requires manual approval and will take 1-2 days
 
 2. You should get an email requesting you to fill out [this access agreement form](http://research-it.berkeley.edu/services/high-performance-computing/user-access-agreement-form)
 
-http://research-it.berkeley.edu/services/high-performance-computing/logging-savio
-
 3. Once your account is active, fill out [this form](https://docs.google.com/a/berkeley.edu/forms/d/e/1FAIpQLScvGCdvrPULuXJpH5vTfCe2TwXodn76hVblQxHqUxOskUXXug/viewform) to link your CalNet (or Facebook/Google/LinkedIn) account to your BRC HPC account.
 
-4. Download the Google Authenticator app on your phone (this will be used to create one-time passwords for logging into Savio)
+4. After a few minutes, you should get an email with instructions to complete the linking. In the meantime, download and open the Google Authenticator app on your phone (this will be used to create one-time passwords for logging into Savio)
+
+5. Once your account is linked, go to the ["Non-LBL Token Management page"](https://identity.lbl.gov/otptokens/hpccluster) on another device (not the one running Google Authenticator), add a token, and scan the barcode from the Authenticator app. Remember the PIN you chose when you made the token.
 
 # Connecting to Savio
 
 1. Open the Google Authenticator app on your phone
 
-2. Connect via SSH to hpc.brc.berkeley.edu: `ssh <username>@hpc.brc.berkeley.edu`. You will be prompted for your PIN, and a one-time password which will be displayed in the Google Authenticator app 
+2. Connect via SSH to hpc.brc.berkeley.edu: `ssh <username>@hpc.brc.berkeley.edu`. The password you should enter is the PIN you chose when you made the token, followed immediately by the 6-digit one-time password displayed in the app. For example, if your PIN is 1234 and the code in the app is 888 888, you should enter "1234888888" at the password prompt.
 
 # Accessing the lab network from savio
 
