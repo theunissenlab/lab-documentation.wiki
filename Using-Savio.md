@@ -1,6 +1,6 @@
 Savio is one of three Berkeley Research Computing (BRC) high performance computing (HPC) clusters provided by the university. 
 
-Note the Theunissen lab has two projects, "ac_birdpow" and "fc_birdpow" (these 2 project names, also known in the BRC docs as "account names" should be interchangeable everywhere). "fc_birdpow" is out of allowance as of 2/3/2018.
+Note the Theunissen lab has two projects, "fc_birdpow" (free allowance, depleted until May/June 2018) and "ac_birdpow" (paid allowance, about 100000 [Service Units](http://research-it.berkeley.edu/services/high-performance-computing/service-units-savio) left as of 2/2018). These 2 project names, also known in the BRC docs as "account names" should be interchangeable everywhere.
 
 [Tutorial intro here](https://github.com/ucberkeley/savio-training-intro-2017/blob/master/intro.md)
 
