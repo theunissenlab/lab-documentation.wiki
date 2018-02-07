@@ -1,5 +1,7 @@
 Savio is one of three Berkeley Research Computing (BRC) high performance computing (HPC) clusters provided by the university. 
 
+Note the Theunissen lab has two projects, "ac_birdpow" and "fc_birdpow" (these 2 project names, also known in the BRC docs as "account names" should be interchangeable everywhere). "fc_birdpow" is out of allowance as of 2/3/2018.
+
 [Tutorial intro here](https://github.com/ucberkeley/savio-training-intro-2017/blob/master/intro.md)
 
 # Getting a user account
@@ -9,8 +11,7 @@ Savio is one of three Berkeley Research Computing (BRC) high performance computi
 See [Getting an account](http://research-it.berkeley.edu/services/high-performance-computing/getting-account) and [logging into BRC clusters](http://research-it.berkeley.edu/services/high-performance-computing/logging-savio)
 
 1. Fill out [this account request form](https://docs.google.com/a/berkeley.edu/forms/d/e/1FAIpQLSc0ad8RZuetjRH8CaenEjzVWGtpXvhpphofI543h_biugERYQ/viewform).
-Choose "Savio" as the cluster you'd like to access.
-(The Theunissen lab has two projects, "ac_birdpow" and "fc_birdpow". "fc_birdpow" is out of allowance as of 2/3/2018) - this step requires manual approval and will take 1-2 days
+Choose "Savio" as the cluster you'd like to access. This step requires manual approval and will take 1-2 days.
 
 2. You should get an email requesting you to fill out [this access agreement form](http://research-it.berkeley.edu/services/high-performance-computing/user-access-agreement-form)
 
@@ -62,6 +63,13 @@ Start interactive session: `srun --pty -A fc_birdpow -p savio2 -t 00:00:30 bash 
 Submit job: `sbatch myjob.sh`
 
 View the job queue: `squeue` or `squeue --user <username>`
+
+View your permissions: `sacctmgr -p show associations user=<username>`
+
+Check project usage allowance: `check_usage.sh -a fc_birdpow`
+(If the project is out of allowance, it will say "0 jobs, 0 hours; allowance exceeded" - to see the actual usage, specify the most recent June 1st as the start date with `-s`: `check_usage.sh -s 2017-06-01 -a fc_birdpow`)
+
+### Random notes
 
 * See example job scripts at [Running your jobs](http://research-it.berkeley.edu/services/high-performance-computing/running-your-jobs)
 * If you use the `--array` option in your job script, your code can figure out its instance's array index (and thus what work to perform) by reading the `SLURM_ARRAY_TASK_ID` environment variable (eg. in Python: `import os; os.environ['SLURM_ARRAY_TASK_ID']`)
