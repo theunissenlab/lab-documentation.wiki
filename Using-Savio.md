@@ -80,8 +80,8 @@ Check project usage allowance: `check_usage.sh -a fc_birdpow` or `check_usage.sh
 (Not working yet)
 
 ```
-module load python/2.7 # installs pip; other versions also available
-module load cuda/8.0  # other versions also available
+module load python/2.7         # installs pip; other versions also available
+module load cuda/9.0           # other versions also available
 pip install scikit-cuda --user
 ```
 
@@ -92,10 +92,10 @@ In `~/.theanorc`:
 flags=-D_FORCE_INLINES
  
 [cuda]
-root=/usr/local/cuda-8.0/
+root=/global/software/sl-7.x86_64/modules/langs/cuda/9.0/
  
 [global]
-device = cuda
+device = gpu
 floatX = float32
 ```
 
