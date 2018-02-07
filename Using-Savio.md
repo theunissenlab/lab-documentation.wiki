@@ -66,7 +66,7 @@ View the job queue: `squeue` or `squeue --user <username>`
 
 View your permissions: `sacctmgr -p show associations user=<username>`
 
-Check project usage allowance: `check_usage.sh -a fc_birdpow`
+Check project usage allowance: `check_usage.sh -a fc_birdpow` or `check_usage.sh -u <username>`
 (If the project is out of allowance, it will say "0 jobs, 0 hours; allowance exceeded" - to see the actual usage, specify the most recent June 1st as the start date with `-s`: `check_usage.sh -s 2017-06-01 -a fc_birdpow`)
 
 ### Random notes
