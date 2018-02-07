@@ -77,7 +77,27 @@ Check project usage allowance: `check_usage.sh -a fc_birdpow` or `check_usage.sh
 
 # Using Theano on the Savio GPU cluster
 
-TODO
+(Not working yet)
+
+```
+module load python/2.7 # installs pip; other versions also available
+module load cuda/8.0  # other versions also available
+pip install scikit-cuda --user
+```
+
+In `~/.theanorc`:
+
+```
+[nvcc]
+flags=-D_FORCE_INLINES
+ 
+[cuda]
+root=/usr/local/cuda-8.0/
+ 
+[global]
+device = cuda
+floatX = float32
+```
 
 Include the following lines in your job script:
 
