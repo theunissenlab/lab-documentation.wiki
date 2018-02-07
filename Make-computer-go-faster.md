@@ -20,7 +20,7 @@ export PATH=$CUDA_HOME/bin:$PATH
 
 #### tensorflow-gpu
 
-step 1: pip install tensorflow-gpu
+step 1: pip install tensorflow-gpu==1.4 (1.5 requires higher version of CUDA and cudnn than we are using)
 
 step 2: learn tensorflow
 
