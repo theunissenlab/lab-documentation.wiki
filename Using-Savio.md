@@ -10,7 +10,7 @@ See [Getting an account](http://research-it.berkeley.edu/services/high-performan
 
 1. Fill out [this account request form](https://docs.google.com/a/berkeley.edu/forms/d/e/1FAIpQLSc0ad8RZuetjRH8CaenEjzVWGtpXvhpphofI543h_biugERYQ/viewform).
 Choose "Savio" as the cluster you'd like to access.
-(The Theunissen lab has two projects, "ac_birdpow" and "fc_birdpow". "fc_birdpow" worked for me, but we may have additional compute allowance on the other account) - this step requires manual approval and will take 1-2 days
+(The Theunissen lab has two projects, "ac_birdpow" and "fc_birdpow". "fc_birdpow" is out of allowance as of 2/3/2018) - this step requires manual approval and will take 1-2 days
 
 2. You should get an email requesting you to fill out [this access agreement form](http://research-it.berkeley.edu/services/high-performance-computing/user-access-agreement-form)
 
