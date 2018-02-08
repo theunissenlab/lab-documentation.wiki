@@ -1,8 +1,8 @@
 Savio is one of three Berkeley Research Computing (BRC) high performance computing (HPC) clusters provided by the university. 
 
-Note the Theunissen lab has two projects, "fc_birdpow" (free allowance, depleted until May/June 2018) and "ac_birdpow" (paid allowance, about 100000 [Service Units](http://research-it.berkeley.edu/services/high-performance-computing/service-units-savio) left as of 2/2018). These 2 project names, also known in the BRC docs as "account names" should be interchangeable everywhere.
+[Tutorial intro from BRC here](https://github.com/ucberkeley/savio-training-intro-2017/blob/master/intro.md)
 
-[Tutorial intro here](https://github.com/ucberkeley/savio-training-intro-2017/blob/master/intro.md)
+Note the Theunissen lab has two projects, "fc_birdpow" (free allowance, depleted until May/June 2018) and "ac_birdpow" (paid allowance, about 100000 [Service Units](http://research-it.berkeley.edu/services/high-performance-computing/service-units-savio) left as of 2/2018). These 2 project names, also known in the BRC docs as "account names" should be interchangeable everywhere they're used on this page
 
 # Getting a user account
 
@@ -60,18 +60,18 @@ See [Running your jobs](http://research-it.berkeley.edu/services/high-performanc
 
 Start interactive session: `srun --pty -A fc_birdpow -p savio2 -t 00:00:30 bash -i`
 
-Submit job: `sbatch myjob.sh`
+Submit job: `sbatch myjob.sh` (See example job scripts at [Running your jobs](http://research-it.berkeley.edu/services/high-performance-computing/running-your-jobs))
 
 View the job queue: `squeue` or `squeue --user <username>`
 
 View your permissions: `sacctmgr -p show associations user=<username>`
 
-Check project usage allowance: `check_usage.sh -a fc_birdpow` or `check_usage.sh -u <username>`
-(If the project is out of allowance, it will say "0 jobs, 0 hours; allowance exceeded" - to see the actual usage, specify the most recent June 1st as the start date with `-s`: `check_usage.sh -s 2017-06-01 -a fc_birdpow`)
+Check project usage allowance: `check_usage.sh -a fc_birdpow` (If the project is out of allowance, it will say "0 jobs, 0 hours; allowance exceeded" - to see the actual usage, specify the most recent June 1st as the start date with `-s`: `check_usage.sh -s 2017-06-01 -a fc_birdpow`) [Service Units defined here](http://research-it.berkeley.edu/services/high-performance-computing/service-units-savio)
+
+Check your own usage: `check_usage.sh -u <username>`
 
 ### Random notes
 
-* See example job scripts at [Running your jobs](http://research-it.berkeley.edu/services/high-performance-computing/running-your-jobs)
 * If you use the `--array` option in your job script, your code can figure out its instance's array index (and thus what work to perform) by reading the `SLURM_ARRAY_TASK_ID` environment variable (eg. in Python: `import os; os.environ['SLURM_ARRAY_TASK_ID']`)
 * To use pip: `module load python/2.7` (or 3.5 or 3.6)
 
@@ -84,6 +84,8 @@ module load python/2.7         # installs pip; other versions also available
 module load cuda/7.5           # other versions also available, but I could not get them to work
 pip install scikit-cuda --user
 ```
+
+FWIW, I installed everything **_except_** Theano into a clean Conda env
 
 In `~/.theanorc`:
 
@@ -106,11 +108,10 @@ Include the following lines in your job script:
 
 ### Random notes
 
+* [This page](http://deeplearning.net/software/theano/tutorial/using_gpu.html#testing-theano-with-gpu) has a simple script to verify that you are using the GPU (and not the CPU). It runs fast (few seconds), so doesn't hurt to run at the beginning of every job
 * To see GPU information: `nvidia-smi`
 * To use (eg.) 4 GPUs in a job array, consider removing `device = gpu` from ~/.theanorc and instead adding the following to your job script (or find a better way to do this):
 ```
 i=$(python -c "$SLURM_ARRAY_TASK_ID % 4")
 export THEANO_FLAGS="$THEANO_FLAGS,device=gpu${i}"
 ```
-
-[This page](http://deeplearning.net/software/theano/tutorial/using_gpu.html#testing-theano-with-gpu) has a simple script to verify that you are using the GPU (and not the CPU)
