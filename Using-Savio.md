@@ -104,6 +104,13 @@ Include the following lines in your job script:
 * `#SBATCH --partition=savio2_gpu`
 * `#SBATCH --gres=gpu:<n>` where `<n>` is an integer number of GPUs to request (you need 2 CPUs per GPU requested, or you will get `error: Unable to allocate resources: Invalid generic resource (gres) specification`. So set `--ntasks` and `--cpus-per-task` appropriately)
 
-To see GPU information: `nvidia-smi`
+### Random notes
+
+* To see GPU information: `nvidia-smi`
+* To use (eg.) 4 GPUs in a job array, consider removing `device = gpu` from ~/.theanorc and instead adding the following to your job script (or find a better way to do this):
+```
+i=$(python -c "$SLURM_ARRAY_TASK_ID % 4")
+export THEANO_FLAGS="$THEANO_FLAGS,device=gpu${i}"
+```
 
 [This page](http://deeplearning.net/software/theano/tutorial/using_gpu.html#testing-theano-with-gpu) has a simple script to verify that you are using the GPU (and not the CPU)
