@@ -21,7 +21,7 @@ Choose "Savio" as the cluster you'd like to access. This step requires manual ap
 
 5. Download and open the Google Authenticator app on your phone (this will be used to create one-time passwords for logging into Savio)
 
-6. Once your account is linked, go to the ["Non-LBL Token Management page"](https://identity.lbl.gov/otptokens/hpccluster) on another device (not the one running Google Authenticator), add a token, and scan the barcode in the Authenticator app. Remember the PIN you chose when you made the token.
+6. Once your account is linked, go to the ["Non-LBL Token Management page"](https://identity.lbl.gov/otptokens/hpccluster) on another device (not the one running Google Authenticator), add a token, and scan the barcode from the Authenticator app. Remember the PIN you chose when you made the token.
 
 # Connecting to Savio
 
@@ -31,11 +31,15 @@ Choose "Savio" as the cluster you'd like to access. This step requires manual ap
 
 # Transferring data to Savio
 
-The data transfer node is dtn.brc.berkeley.edu. From a lab machine,
+The data transfer node is dtn.brc.berkeley.edu. From a lab machine, to transfer to your home directory:
 
 `scp <local file> <username>@dtn.brc.berkeley.edu:/global/home/users/<username>`
 
-(same login procedure)
+To transfer to your scratch directory:
+
+`scp <local file> <username>@dtn.brc.berkeley.edu:/global/scratch/<username>`
+
+(same login procedure as described above)
 
 # Accessing the lab network from savio
 
@@ -110,7 +114,7 @@ Include the following lines in your job script:
 
 * [This page](http://deeplearning.net/software/theano/tutorial/using_gpu.html#testing-theano-with-gpu) has a simple script to verify that you are using the GPU (and not the CPU). It runs fast (few seconds), so doesn't hurt to run at the beginning of every job
 * To see GPU information: `nvidia-smi`
-* To use (eg.) 4 GPUs in a job array, consider removing `device = gpu` from ~/.theanorc and instead adding the following to your job script (or find a better way to do this):
+* To use (eg.) 4 GPUs in a job array, consider removing `device = gpu` (which defaults to the first GPU Theano can find) from ~/.theanorc and instead adding the following to your job script (or find a better way to do this):
 ```
 i=$(python -c "$SLURM_ARRAY_TASK_ID % 4")
 export THEANO_FLAGS="$THEANO_FLAGS,device=gpu${i}"
