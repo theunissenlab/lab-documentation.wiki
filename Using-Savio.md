@@ -77,11 +77,11 @@ Check project usage allowance: `check_usage.sh -a fc_birdpow` or `check_usage.sh
 
 # Using Theano on the Savio GPU cluster
 
-(Not working yet)
+Theano 0.9.0 is installed by default on Savio nodes. I was not able to get any other version of Theano to work with the GPUs.
 
 ```
 module load python/2.7         # installs pip; other versions also available
-module load cuda/9.0           # other versions also available
+module load cuda/7.5           # other versions also available, but I could not get them to work
 pip install scikit-cuda --user
 ```
 
@@ -90,9 +90,9 @@ In `~/.theanorc`:
 ```
 [nvcc]
 flags=-D_FORCE_INLINES
- 
+
 [cuda]
-root=/global/software/sl-7.x86_64/modules/langs/cuda/9.0/
+root=/global/software/sl-7.x86_64/modules/langs/cuda/7.5/
  
 [global]
 device = gpu
