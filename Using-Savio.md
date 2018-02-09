@@ -68,6 +68,8 @@ Submit job: `sbatch myjob.sh` (See example job scripts at [Running your jobs](ht
 
 View the job queue: `squeue` or `squeue --user <username>`
 
+Delete job #123: `scancel 123`
+
 View your permissions: `sacctmgr -p show associations user=<username>`
 
 Check project usage allowance: `check_usage.sh -a fc_birdpow` (If the project is out of allowance, it will say "0 jobs, 0 hours; allowance exceeded" - to see the actual usage, specify the most recent June 1st as the start date with `-s`: `check_usage.sh -s 2017-06-01 -a fc_birdpow`) [Service Units defined here](http://research-it.berkeley.edu/services/high-performance-computing/service-units-savio)
