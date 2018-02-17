@@ -2,9 +2,10 @@
 
 | **hostname**  | **ws**  | **location**  | **description** |
 |---|---|---|---|
-| zebra  |   | data center  | Where `fhome` lives and is connected directly to `tdrive`; virtually connected to *finch* with IPsec. Is also the VPN gateway.  |
+| zebra  |   | data center  | Connected directly to `tdrive`; virtually connected to *finch* with IPsec. Is also the VPN gateway.  |
 | finch  |   | LKS  | Runs dhcp (assigns ip addresses to mac addresses), dns (maps domain names to ip addresses, computers on the network look up ip's using *finch*).  |
 | tdrive  |   | data center  | Data storage (13TB?) |
+| nashome |   | LKS  | Raid0 SSD fileserver user = ubuntu |
 | aquila  | x  | LKS  | 64GB RAM, GPU, Frederic's desk  |
 | corvus  | x  | LKS  | 64GB RAM, GPU, Kevin's desk |
 | tucana  | x  | LKS | 64GB RAM, GPU, Bill's desk  |
