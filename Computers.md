@@ -27,8 +27,7 @@ Located in colo. Hosts home directories and is connected by ethernet to the inte
 #### Connect
 
 Can only be accessed with key login (cannot log in with password), need public key to be added to authorized_keys. Connect as ubuntu user, through `ssh ubuntu@zebra` or `ssh ubuntu@169.229.219.171` when not on the network.
-
-From the outside this will be: fet.neuro.berkeley.edu at 169.229.146.178
+The key that is on "finch" as ubuntu is the same as the lab's root password.
 
 #### Runs
 
@@ -42,11 +41,13 @@ From the outside this will be: fet.neuro.berkeley.edu at 169.229.146.178
   
 ## finch (10.0.2.0/24)
 
-Located in LKS, basically is the network's DHCP and DNS server. When a new computer connects to the network, **finch** will assign it an IP and associate its hostname.
+Located in LKS it is the network's DHCP and DNS server. When a new computer connects to the network, **finch** will assign it an IP and associate its hostname.
 
 #### Connect
 
-Not sure how to connect to **finch**, but I think its also key only login.
+You connect via key or directly by login in the console as ubuntu and using the lab's root password.
+Finch is also fet.neuro.berkeley.edu from the outside (169.229.146.178).  ssh as ubuntu if your key is in authorized.
+Note finch does not have any "users" except for ubuntu and root.
 
 #### Runs 
 
