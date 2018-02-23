@@ -38,6 +38,12 @@ The key that is on "finch" as ubuntu is the same as the lab's root password.
 * RAID (`mdadm`): data backup/replication
   
 * VPN (`openvpn`): vpn stuffs
+
+### Setting up/Rebooting
+* Set correct routing on rebooting by running: ~/route-up.sh as ubuntu user. It runs the following commands
+`/sbin/iptables-save > /etc/openvpn/iptables.save`
+`/sbin/iptables -t nat -F`
+`/sbin/iptables -t nat -A POSTROUTING -s 10.10.1.0/24 -j MASQUERADE`
   
 ## finch (10.0.2.1)
 
