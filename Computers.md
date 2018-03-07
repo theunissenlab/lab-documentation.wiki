@@ -63,6 +63,22 @@ Note finch does not have any "users" except for ubuntu and root.
 
 * DNS (`Bind9`): maps domain names to ip addresses
 
+#### Checking the Virtual Connection.
+
+If **zebra** is not accessible from **finch**, you might want to check the ipsec connection.  To do this try
+`sudo ipsec status`
+You should get something that looks like:
+Security Associations (1 up, 0 connecting):
+    tlab-lab[1]: ESTABLISHED 2 minutes ago, 169.229.146.178[169.229.146.178]...169.229.219.169[169.229.219.169]
+    tlab-lab{1}:  INSTALLED, TUNNEL, reqid 1, ESP in UDP SPIs: c2eb3265_i c82afb2f_o
+    tlab-lab{1}:   10.0.2.0/24 === 10.0.1.0/24
+
+If you see this instead: 
+Security Associations (0 up, 0 connecting):
+  none
+
+You can restart the tunnel using the command `sudo ipsec restart`. The other end will automatically reconnect.
+
 ## tdrive (10.0.1.203)
 
 Located in colo. Data server. How much spaces does it have?
