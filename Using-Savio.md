@@ -71,7 +71,8 @@ The [SLURM Scheduler](https://slurm.schedmd.com/) is used to manage the workload
 * Start interactive session: `srun --pty -A fc_birdpow -p savio2 -t 00:00:30 bash -i`
 * Submit job: `sbatch myjob.sh` (See example job scripts at [Running your jobs](http://research-it.berkeley.edu/services/high-performance-computing/running-your-jobs))
 * View the job queue: `squeue` or `squeue --user <username>`
-* Delete job #123: `scancel 123`
+* Cancel job #123: `scancel 123`
+* Cancel all your jobs: `scancel -u <username>`
 * View your permissions: `sacctmgr -p show associations user=<username>`
 * Check project usage allowance: `check_usage.sh -a fc_birdpow` (If the project is out of allowance, it will say "0 jobs, 0 hours; allowance exceeded" - to see the actual usage, specify the most recent June 1st as the start date with `-s`: `check_usage.sh -s 2017-06-01 -a fc_birdpow`) [Service Units defined here](http://research-it.berkeley.edu/services/high-performance-computing/service-units-savio)
 * Check your own usage: `check_usage.sh -u <username>`
