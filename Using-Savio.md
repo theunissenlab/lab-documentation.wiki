@@ -75,6 +75,7 @@ The [SLURM Scheduler](https://slurm.schedmd.com/) is used to manage the workload
 * View your permissions: `sacctmgr -p show associations user=<username>`
 * Check project usage allowance: `check_usage.sh -a fc_birdpow` (If the project is out of allowance, it will say "0 jobs, 0 hours; allowance exceeded" - to see the actual usage, specify the most recent June 1st as the start date with `-s`: `check_usage.sh -s 2017-06-01 -a fc_birdpow`) [Service Units defined here](http://research-it.berkeley.edu/services/high-performance-computing/service-units-savio)
 * Check your own usage: `check_usage.sh -u <username>`
+* View memory usage of a job: `sacct -o MaxRSS -j JOBID` (f your job completed long in the past you may have to tell sacct to look further back in time by adding a start time with `-S YYYY-MM-DD`)
 
 ### Notes on parallelization
 
