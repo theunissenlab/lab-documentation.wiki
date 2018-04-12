@@ -10,6 +10,8 @@
 
 1. [Get access to animal facility in NAF](https://www.olac.berkeley.edu/sites/default/files/forms/general_access_form.pdf). This scavenger hunt may take a few weeks so start early.
 
+1. Get a lab coat (PPE). This involves logging in to LHAT and taking a short online course, instructions here: (https://ehs.berkeley.edu/ppe/how-do-i-get-my-lab-coat-safety-glasses-or-splash-goggles)
+
 1. Ask Frederic or Julie for access to the lab's Google calendar.
 
 1. Ask Frederic to get added to lab email list.
