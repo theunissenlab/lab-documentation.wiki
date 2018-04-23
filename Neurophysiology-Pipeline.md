@@ -18,4 +18,4 @@ These are set to be 90 minutes of recording time ~ 10Gigs
 1. _Thresholding_. Identifying spike times per channel.
 1. _Collect Waveforms_: times and waveforms in .npy
 1. _Spike sorting_:  Spike sorting includes clustering, cluster merging, manually linking clusters over time. Output for each unit: times and waveforms (npy).
-1. _Resegment_ to generate neo file that has Spike Sorted and Segmented data.  Stored as a pkl file or ultimately a NIX file.
+1. _Resegment_ to generate neo file that has Spike Sorted and Segmented data.  Stored as a pkl file or ultimately a NIX file. The audio segmented data should have informations on vocal categories and also perform motif alignment.
