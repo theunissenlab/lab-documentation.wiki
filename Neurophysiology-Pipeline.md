@@ -24,3 +24,5 @@ TO DO:
 automatic link between rhd and csv
 Makeing filtering fast.
 better algorithms to link spike clusters
+write end file to NIS.
+Vocal categorization and motif alignment
