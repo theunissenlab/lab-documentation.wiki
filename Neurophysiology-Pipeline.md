@@ -1,14 +1,35 @@
-The neurophysiological pipeline is organized by a sequence Tasks that generate a sequence of Targets.  The Targets are the output product.  The pipeline is run using with Luigi, a python framework to
+The neurophysiological pipeline is organized by a sequence Tasks that generate a sequence of Targets.  The Targets are the output product.  The pipeline is run using with Luigi, a python framework that organizes the dependency structure of the pipeline steps.
 
-**Three Initial Inputs**
-1. RHD file: 
-* 16 elec channels
-* 2 mic channels
-These are set to be 90 minutes of recording time ~ 10Gigs
-1. Pyoperant Files:
-* CSV files that contain stimuli and times.
-1. Stimuli:
-* Wav files of the stimuli used for playback.
+Data is recorded continuously but is broken up into separate files containing 90 minute chunks (**sessions**) containing raw electrode and microphone inputs; files at this stage are a manageable ~12GB each. The majority of the filesize is due to 18 channels (16 electrode, 2 microphone) sampled at 30kHz for 90 minutes, stored as 32-bit floats (2.9 billion datapoints). Once putative spikes have been extracted from the electrode data, those 16 channels can be dropped and will allow us to merge continuous sessions.
+
+Multiple sessions recorded at one site continuously are merged together once putative spikes are extracted from the electrode data and the electrode trace can be dropped, forming a chunk of variable length (**site**). One **site** will be derived from data from multiple sessions concatenated and appropriately offset.  
+
+## Session Processing
+
+### Params
+1. RHD file (16 elec channels + 2 mic channels, 90 min)
+1. Pyoperant Files (CSV files that contain stimuli and times)
+1. Stimuli (Wav files of the stimuli used for playback)
+
+### Steps
+1. RHD file converted to NIX file (1 segment, 90 mins)
+1. NIX file converted to segmented pickle file (up to 1080 segments, 5s per segment)
+1. NIX file and Pyoperant files combined to form .npy file with vocal periods and times
+1. Segmented pickle file filtered to filtered pickle file.
+1. Filtered pickle file electrode channels thresholded to create putative spikes for each channel; electrode traces dropped.
+
+## Site Processing
+
+### Params
+1. Session ids (reference to sessions that will be combined)
+1. Time offsets (mapping between session ids and the time in seconds to offset the data relative to the first session)
+
+### Steps
+1. Combine thresholded neo blocks into a single neo block spanning the duration of all the sessions
+1. Combine the vocal period .npy files for all sessions into a single .npy file with all vocal periods
+1. Sort data into putative units
+1. Segment data according to vocal periods
+1. Write final output file to NIX
 
 **Tasks:**
 1. _RHD to NIX:_ Changing the format to Neo (5 mins)
