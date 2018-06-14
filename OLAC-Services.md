@@ -15,3 +15,8 @@ Fund = 60314
 Org = 26697
 
 Under 'equipment rental' select 'Anesthesia Machine' and 'Anesthetic Gas Scavenging Unit'
+
+## Ordering Drugs:
+Fill out a pharmacy purchase request: https://www.olac.berkeley.edu/pharmacy-purchase-request
+
+You don't need to know exactly where to buy it, they seem to just find it for you (in my (Bill's) experience)
