@@ -1,0 +1,10 @@
+## Many services related to animals are available via the Office of Laboratory Animal Care (OLAC) website https://www.olac.berkeley.edu/
+### Make a link here for information about reserving room for surgeries, renting the isoflurane equipment, and buying drugs.
+
+## We keep our protocols on the lab google/berkeley drive "TLab Notebooks"
+### Note that this is different from the google/berkeley drive where we keep our backed up data.
+
+## We have multiple inspections per year. They are a good time to clean the lab and make sure everything is in working order.
+### Make a link here to detail what these inspections are.
+
+## Disposing of wet lab stuff is confusing. Go here for instructions. Need to make this link.
