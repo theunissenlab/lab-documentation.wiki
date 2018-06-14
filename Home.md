@@ -10,4 +10,4 @@ Check out the items in the sidebar to get started --->
 
 * Lab meeting: Mondays @ 10:30am in 315 LKS
 
-* Lab lunch: Fridays @ 12:30, usually at Barker lawn depending on the weather
+* Lab lunch: Fridays @ 12:30, usually at picnic table near Barker lawn depending on the weather
