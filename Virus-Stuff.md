@@ -1,0 +1,32 @@
+We only work with AAVs without dangerous transgenes, they are considered harmless and thus are BSL 1. This designation could change in the future, let's hope it doesn't.
+
+We still have to have a Biosafety Use Authorization for working with them, but we're basically at the lowest risk.  https://ehs.berkeley.edu/biosafety/how-do-i-get-or-renew-bua
+
+## Clean-up Procedures
+In general nothing special needs to be done- put spent injection pipettes into the red sharps waste containers. Eppendorf tubes that had or have virus also just go in the red sharps containers- easy.
+
+In the instance of a spill, we will use PREempt Hydrogen Peroxide Disinfectant Wipes as our primary decontaminant. These are available to buy in the Barker Storeroom.
+
+
+
+
+
+## Random Notes Bill made a while ago about our first virus: 
+https://www.addgene.org/107790/
+Penn vector core. the virus is AAV9.CamKII.GCaMP6s.WPRE.
+Vector: AAV
+Capsid Serotype: 9
+Promoter: CamKII
+Transgene Sequence: GCaMP6s, WPRE
+
+Woodchuck Hepatitis Virus (WHP) Posttranscriptional Regulatory Element (WPRE) is a DNA sequence that, when transcribed creates a tertiary structure enhancing expression. Commonly used in molecular biology to increase expression of genes delivered by viral vectors.  WPRE is a tripartite regulatory element with gamma, alpha, and beta components. The alpha component is 80bp long:
+
+Notes about the serotype and the virus construct in general: 
+Will Liberti seems to think it will work, hopefully it does. 
+
+Notes about the promoter:
+Zebra finches appear to have three CamKII’s, who knows which ones will activate our promoter, hopefully all of them. Importantly (and interestingly), all CamKII genes appear to be down-regulated in  HVC, RA, and lMAN. The auditory system generally looks to have normal expression.
+
+Notes about the calcium indicator, GCaMP6s:
+The ‘6’ indicates the currently (2018) most advanced flourescent calcium indicator we can get. The Adesnik lab may have something better, and we may want to talk to them eventually.
+The ‘s’ is the brightest, but not the fastest, version of this protein, see Chen et al 2013. Ultrasensitive fluorescent proteins for imaging neuronal activity.
