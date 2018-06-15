@@ -5,7 +5,7 @@ We are generally responsible for emptying our trash in the NAF rooms. The dumpst
 
 ## AAV experiments
 
-[Specific Page Here](https://github.com/theunissenlab/lab-documentation/wiki/Virus-Stuff)
+[Virus Specific Page Here](https://github.com/theunissenlab/lab-documentation/wiki/Virus-Stuff)
 
 We do not have to autoclave any waste (including that generated from experiments involving AAV) in our lab. Trash goes into the dumpsters near the Barker Storeroom. There are recycling bins there as well. There are also trash and recycling bins on the 1st floor of LKS that you should have a key to if those are more convenient.
 
