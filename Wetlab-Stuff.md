@@ -10,6 +10,7 @@ Note that this is different from the google/berkeley drive where we keep our bac
 
 ## Inspections
 We have multiple inspections per year. They are a good time to clean the lab and make sure everything is in working order.
+[Inspection Page](https://github.com/theunissenlab/lab-documentation/wiki/Inspections)
 
 Make a link here to detail what these inspections are.
 
