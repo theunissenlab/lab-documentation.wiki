@@ -2,11 +2,12 @@ Our protocols for perfusions are available either in the histology notebooks in 
 
 Berkeley Protocols for working with formalin are [(here)](https://ehs.berkeley.edu/sites/default/files/lines-of-services/workplace-safety/49formaldehyde.pdf)
 
-In brief, keep it in the hood or other sufficiently ventilated area (the special perfusion table in NAF necropsy is ok, too). 
-
+Safety, in brief: 
+Work in the hood or other sufficiently ventilated area (the special perfusion table in NAF necropsy is ok, too). 
 Wear lab coat, closed toed shoes, eye protection, and gloves.
-
 Gloves that are contaminated can be washed in the sink and then disposed of in the normal trash.
+Same with containers.
+It's fine to keep tissue in fixative in the fridge.
 
 ## Waste pickup:
 "Place formaldehyde waste in a labeled, chemically compatible container with
