@@ -14,6 +14,7 @@
 * [[Waste Management]]
 * [[Virus Stuff]]
 * [[Fixatives]]
+* [[Inspections]]
 ### [[Neurophys Pipeline| Neurophysiology Pipeline]]
 ### [[Software|Software]]
 * [[ Make computer go faster | Make-computer-go-faster ]]
