@@ -25,4 +25,4 @@ If we have hazardous chemicals that need to be picked up (say a bottle of 20 yea
 
 ## Fixative Waste (Formalin/paraformaldehyde)
 
-This is covered on it's own page, [[Fixatives]]
+This is fairly annoying, and is covered on it's own page, [[Fixatives]]
