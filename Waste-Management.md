@@ -1,3 +1,4 @@
+### How do I dispose of waste?
 https://ehs.berkeley.edu/hazardous-materials/how-do-i-dispose-waste
 
 We are generally responsible for emptying our trash in the NAF rooms. The dumpster is outside the back door near the Barker Storeroom. The code is 12354.
