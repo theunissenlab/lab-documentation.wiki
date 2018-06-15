@@ -7,6 +7,8 @@ In general nothing special needs to be done- put spent injection pipettes into t
 
 In the instance of a spill, we will use PREempt Hydrogen Peroxide Disinfectant Wipes as our primary decontaminant. These are available to buy in the Barker Storeroom.
 
+Note that alcohol is apparently not an effective means of cleaning up viruses.
+
 ## Safety Protocols during use
 
 Wear closed-toed shoes, lab coat, and gloves. If you are pipetting the virus (aliquoting, for instance), there is a chance of aerolizing thus a chance of an inhalation hazard, and this should be done in the back of the fume hood and a mask should be worn. 
