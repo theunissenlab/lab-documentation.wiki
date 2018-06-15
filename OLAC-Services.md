@@ -1,6 +1,12 @@
 OLAC provides us with many services. If you have questions contact a veterinarian, they tend to be really helpful.
 The website is pretty good, too. https://www.olac.berkeley.edu/
 
+## Interacting with veterinary staff for birdcare:
+
+Currently we are using TigerConnect (previously TigerText) for most of our communication. You'll need to install the app on your phone and jump through some hoops to get the Theunissen Lab group set up correctly.
+
+They also sometimes send emails via the OASIS DB. Frederic can add people to this list.
+
 ## Preparing for a surgery:
 ### This must be done at least two days ahead of time.
 
