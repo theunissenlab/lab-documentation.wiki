@@ -1,4 +1,4 @@
-OLAC provides us with many services. If you have questions contact a veterinarian, they tend to be really helpful.
+OLAC (Office of Laboratory Animal Care) provides us with many services. If you have questions contact a veterinarian, they tend to be really helpful.
 The website is pretty good, too. https://www.olac.berkeley.edu/
 
 ## Interacting with veterinary staff for birdcare:
