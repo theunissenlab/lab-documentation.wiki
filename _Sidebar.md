@@ -11,6 +11,8 @@
 * [[Printer| Printer]]
 ### [[Wetlab Stuff]]
 * [[OLAC Services]]
+* [[Waste Management]]
+* [[Fixatives]]
 ### [[Neurophys Pipeline| Neurophysiology Pipeline]]
 ### [[Software|Software]]
 * [[ Make computer go faster | Make-computer-go-faster ]]
