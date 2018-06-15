@@ -1,7 +1,7 @@
 ## OLAC
 Many services related to animals are available via the Office of Laboratory Animal Care (OLAC) website https://www.olac.berkeley.edu/
 
-Visit the OLAC wiki page for information about reserving room for surgeries, renting the isoflurane equipment, and buying drugs.
+Visit the [OLAC wiki page](https://github.com/theunissenlab/lab-documentation/wiki/OLAC-Services) for information about reserving room for surgeries, renting the isoflurane equipment, and buying drugs.
 
 ## Online Protocols
 We keep our protocols on the lab google/berkeley drive "TLab Notebooks"
