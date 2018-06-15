@@ -15,4 +15,4 @@ We have multiple inspections per year. They are a good time to clean the lab and
 Make a link here to detail what these inspections are.
 
 ## Waste Management
-Disposing of wet lab stuff is confusing. Go here for instructions. Need to make this link.
+Disposing of wet lab stuff is confusing. [Waste Management Wiki Page](https://github.com/theunissenlab/lab-documentation/wiki/Waste-Management)
