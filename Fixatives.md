@@ -7,7 +7,7 @@ Work in the hood or other sufficiently ventilated area (the special perfusion ta
 Wear lab coat, closed toed shoes, eye protection, and gloves.
 Gloves that are contaminated can be washed in the sink and then disposed of in the normal trash.
 Same with containers.
-It's fine to keep tissue in fixative in the fridge.
+It's fine to keep tissue in fixative in the fridge, but try to label them extremely well- for some reason fixed tissue is always getting left in fridges forever.
 
 ## Waste pickup:
 "Place formaldehyde waste in a labeled, chemically compatible container with
