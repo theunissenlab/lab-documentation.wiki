@@ -2,6 +2,10 @@ We only work with AAVs without dangerous transgenes, they are considered harmles
 
 We still have to have a Biosafety Use Authorization for working with them, but we're basically at the lowest risk. We do have annual inspections (I think). Chips is the guy to talk to, he seems nice so far. https://ehs.berkeley.edu/biosafety/how-do-i-get-or-renew-bua
 
+Everyone working with viruses needs to be sure to take EHS 201: Biosafety in Laboratories. Go to https://jwas.ehs.berkeley.edu/lmsi, then search for "biosafety".
+
+Everyone also needs to be trained by the PI in our particular protocols. This involves being given a really stellar PPT [here](https://drive.google.com/drive/u/2/folders/1BTrVXOCxXehz4T-OQ-g6v1sVmpykdvKt)
+
 ## Clean-up Procedures
 In general nothing special needs to be done- put spent injection pipettes into the red sharps waste containers. Eppendorf tubes that had or have virus also just go in the red sharps containers- easy.
 
