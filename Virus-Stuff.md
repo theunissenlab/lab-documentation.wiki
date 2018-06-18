@@ -19,7 +19,10 @@ Wear closed-toed shoes, lab coat, and gloves. If you are pipetting the virus (al
 
 
 ## Random Notes Bill made a while ago about our first virus: 
+The plasmid:
 https://www.addgene.org/107790/
+
+![](https://media.addgene.org/snapgene-media/v1.5.26-0-g82d7ad5/sequences/48/76/204876/addgene-plasmid-107790-sequence-204876-map_iuN4Pju.png?AWSAccessKeyId=AKIAJSKCQHUCAPIGV4OQ&Expires=1529382498&Signature=czyPDrBWy9aIAyDKiWx1T5mf9SE%3D)
 
 Penn vector core. the virus is AAV9.CamKII.GCaMP6s.WPRE.
 Vector: AAV
