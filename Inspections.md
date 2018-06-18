@@ -2,7 +2,7 @@ There are multiple inspections per year, from multiple agencies. There are the O
 
 ## Biological Use Authorization (BUA):
 
-The Theunissen lab is approved to use a transgenic virus, which requires us to have a BUA.
+The Theunissen lab is approved to use a transgenic virus, which requires us to have a BUA. For more (and redundant) information please see our [virus page.](https://github.com/theunissenlab/lab-documentation/wiki/Virus-Stuff)
 
 All lab members must read the BUA and sign it. There is a hard copy in lab (LKS?) or you can read the electronic one here: [link](https://drive.google.com/open?id=10dKMbB9wMQDj_CrI3TLfFCWCgfZLhz9U), but make sure you sign the hard copy in lab.
 
