@@ -6,7 +6,7 @@ The Theunissen lab is approved to use a transgenic virus, which requires us to h
 
 All lab members must read the BUA and sign it. There is a hard copy in lab (LKS?) or you can read the electronic one here: [link](https://drive.google.com/open?id=10dKMbB9wMQDj_CrI3TLfFCWCgfZLhz9U), but make sure you sign the hard copy in lab.
 
-In addition, all lab members must be trained by the lab in the use of our biological agents. This requirement involves being given the following ppt: ___. After being trained please sign the form in the back of the BUA hardcopy.
+In addition, all lab members must be trained by the lab in the use of our biological agents. This requirement involves being given the following ppt: [link](https://drive.google.com/drive/u/2/folders/1BTrVXOCxXehz4T-OQ-g6v1sVmpykdvKt). After being trained please sign the form in the back of the BUA hardcopy.
 
 Here is the BUA inspection checklist: [link](https://drive.google.com/open?id=1GsAo9QHTfW6OAdIgGrMj6bXT8dCZBNtb)
 
