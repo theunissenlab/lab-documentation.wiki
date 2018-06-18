@@ -1,5 +1,8 @@
 There are multiple inspections per year, from multiple agencies. There are the OLAC inspections, the BUA inspection, and the ___ inspections.
 
+## List of safety courses you must take:
+Includes Biosafety 201
+
 ## Biological Use Authorization (BUA):
 
 The Theunissen lab is approved to use a transgenic virus, which requires us to have a BUA. For more (and redundant) information please see our [virus page.](https://github.com/theunissenlab/lab-documentation/wiki/Virus-Stuff)
