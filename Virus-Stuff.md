@@ -6,6 +6,8 @@ Everyone working with viruses needs to be sure to take EHS 201: Biosafety in Lab
 
 Everyone also needs to be trained by the PI in our particular protocols. This involves being given a really stellar PPT [here](https://drive.google.com/drive/u/2/folders/1BTrVXOCxXehz4T-OQ-g6v1sVmpykdvKt)
 
+More information on BUA inspections is available on the inspections page ([here](https://github.com/theunissenlab/lab-documentation/wiki/Inspections))
+
 ## Clean-up Procedures
 We have a sharps container dedicated to our AAV work. When it is full, or at least yearly, it should be autoclaved and disposed of. If you somehow generate waste that is too big for the sharps container place it in a biohazard bag and autoclave and then throw it in the trash.
 
