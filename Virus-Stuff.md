@@ -11,8 +11,6 @@ We have a sharps container dedicated to our AAV work. When it is full, or at lea
 
 _In general nothing special needs to be done- put spent injection pipettes into the red sharps waste containers. Eppendorf tubes that had or have virus also just go in the red sharps containers- easy._
 
-***
-
 In the instance of a spill, we will use PREempt Hydrogen Peroxide Disinfectant Wipes as our primary decontaminant. These are available to buy in the Barker Storeroom. All spills shoudl be reported to EH&S.
 
 Note that alcohol is apparently not an effective means of cleaning up viruses.
