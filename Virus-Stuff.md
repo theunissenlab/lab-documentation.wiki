@@ -9,17 +9,25 @@ Everyone also needs to be trained by the PI in our particular protocols. This in
 More information on BUA inspections is available on the inspections page ([here](https://github.com/theunissenlab/lab-documentation/wiki/Inspections))
 
 ## Clean-up Procedures
-We have a sharps container dedicated to our AAV work. When it is full, or at least yearly, it should be autoclaved and disposed of. If you somehow generate waste that is too big for the sharps container place it in a biohazard bag and autoclave and then throw it in the trash.
+We have a sharps container dedicated to our AAV work. When it is full, or at least yearly, it should be autoclaved and disposed of. **You can use any sharps container that has a biohazard sticker, including the ones in the surgical suites.** 
 
-_In general nothing special needs to be done- put spent injection pipettes into the red sharps waste containers. Eppendorf tubes that had or have virus also just go in the red sharps containers- easy._
+Pretty much any waste generated during a surgery involving AAV needs to get autoclaved. This includes gloves and other PPE. We can't use the trashcans in the surgical room for this since they are trash only- thus we bring our own trash can in. This trash is then placed in the biohazard bags in the cold room (code 123456) where they will be autoclaved by staff. This trash can be either a red biohazard bag (in which case the trash can **must** have a lid) or a white autoclaveable bag (in which case the trash can does **not** have to have a lid). It's kind of a weird policy.
 
-In the instance of a spill, we will use PREempt Hydrogen Peroxide Disinfectant Wipes as our primary decontaminant. These are available to buy in the Barker Storeroom. All spills shoudl be reported to EH&S.
+If you generate waste that's not supposed to go into the sharps container but is small (like an eppendorf tube) you can either take it directly to the cold room biohazard bag or you can store it as "accumulation" in a white bag until you want to take it upstairs. "Accumulation" is when something isn't quite trash- this is straight from Chips, our BUA officer.
+
+In the instance of a spill, we will use PREempt Hydrogen Peroxide Disinfectant Wipes as our primary decontaminant. These are available to buy in the Barker Storeroom. All spills should be reported to EH&S. We also have a spill kit in 123D, and the bleach needs to be checked yearly because it expires.
 
 Note that alcohol is apparently not an effective means of cleaning up viruses.
+
+## Bedding
+
+For the first 72 hours post-injection there is a chance the animal may shed virus. During this time the bedding must be autoclaved. Our protocol is to change the bedding 72 hours after surgery, place it in a red biohazard bag and place that in the red biohazard bag in the cold room. After 72 hours the bedding can be disposed of normally.
 
 ## Safety Protocols during use
 
 Wear closed-toed shoes, lab coat, and gloves. If you are pipetting the virus (aliquoting, for instance), there is a chance of aerolizing thus a chance of an inhalation hazard, and this should be done in the back of the fume hood and a mask should be worn, probably with eye protection for good measure. 
+
+During surgery we inject the virus via a puff of air, which means there is a risk of it splashing upwards into your eyes. Wear eye protection and a mask.
 
 
 ## Random Notes Bill made a while ago about our first virus: 
