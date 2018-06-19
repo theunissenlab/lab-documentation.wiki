@@ -13,6 +13,8 @@ In addition, all lab members must be trained by the lab in the use of our biolog
 
 Here is the BUA inspection checklist: [link](https://drive.google.com/open?id=1GsAo9QHTfW6OAdIgGrMj6bXT8dCZBNtb)
 
+The bleach in the spill kit goes bad ~yearly, it needs to be replaced on this timeframe.
+
 ## OLAC Inspections:
 
 Still need to fill this out.
