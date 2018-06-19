@@ -7,15 +7,19 @@ Everyone working with viruses needs to be sure to take EHS 201: Biosafety in Lab
 Everyone also needs to be trained by the PI in our particular protocols. This involves being given a really stellar PPT [here](https://drive.google.com/drive/u/2/folders/1BTrVXOCxXehz4T-OQ-g6v1sVmpykdvKt)
 
 ## Clean-up Procedures
-In general nothing special needs to be done- put spent injection pipettes into the red sharps waste containers. Eppendorf tubes that had or have virus also just go in the red sharps containers- easy.
+We have a sharps container dedicated to our AAV work. When it is full, or at least yearly, it should be autoclaved and disposed of. If you somehow generate waste that is too big for the sharps container place it in a biohazard bag and autoclave and then throw it in the trash.
 
-In the instance of a spill, we will use PREempt Hydrogen Peroxide Disinfectant Wipes as our primary decontaminant. These are available to buy in the Barker Storeroom.
+_In general nothing special needs to be done- put spent injection pipettes into the red sharps waste containers. Eppendorf tubes that had or have virus also just go in the red sharps containers- easy._
+
+***
+
+In the instance of a spill, we will use PREempt Hydrogen Peroxide Disinfectant Wipes as our primary decontaminant. These are available to buy in the Barker Storeroom. All spills shoudl be reported to EH&S.
 
 Note that alcohol is apparently not an effective means of cleaning up viruses.
 
 ## Safety Protocols during use
 
-Wear closed-toed shoes, lab coat, and gloves. If you are pipetting the virus (aliquoting, for instance), there is a chance of aerolizing thus a chance of an inhalation hazard, and this should be done in the back of the fume hood and a mask should be worn. 
+Wear closed-toed shoes, lab coat, and gloves. If you are pipetting the virus (aliquoting, for instance), there is a chance of aerolizing thus a chance of an inhalation hazard, and this should be done in the back of the fume hood and a mask should be worn, probably with eye protection for good measure. 
 
 
 ## Random Notes Bill made a while ago about our first virus: 
@@ -41,3 +45,5 @@ The ‘6’ indicates the currently (2018) most advanced flourescent calcium ind
 The ‘s’ is the brightest, but not the fastest, version of this protein, see Chen et al 2013. Ultrasensitive fluorescent proteins for imaging neuronal activity.
 
 Woodchuck Hepatitis Virus (WHP) Posttranscriptional Regulatory Element (WPRE) is a DNA sequence that, when transcribed creates a tertiary structure enhancing expression. Commonly used in molecular biology to increase expression of genes delivered by viral vectors.  WPRE is a tripartite regulatory element with gamma, alpha, and beta components.
+
+***
