@@ -4,6 +4,10 @@ Data is recorded continuously but is broken up into separate files containing 90
 
 Multiple sessions recorded at one site continuously are merged together once putative spikes are extracted from the electrode data and the electrode trace can be dropped, forming a chunk of variable length (**site**). One **site** will be derived from data from multiple sessions concatenated and appropriately offset.  
 
+## Data Pipeline
+
+![Data Pipeline Diagram](https://github.com/theunissenlab/lab-documentation/blob/master/pipeline-diagram.png)
+
 ## Session Processing
 
 ### Params
