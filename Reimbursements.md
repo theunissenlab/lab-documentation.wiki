@@ -9,6 +9,7 @@ How to get money.
 1. i dont know how to use bearbuy but you can use it
 
 If its Black Friday and you make lab purchases outside of BearBuy, you need to get reimbursed. How is this done.
+UPDATE: They are updating BearBuy and I don't think you can follow these anymore. But the update is going to change again in like a month so I'm not taking any time right now to update this page Bill 6/26/18
 
 1. Go to [BearBuy](http://bearbuy.is.berkeley.edu/) and log in
 
