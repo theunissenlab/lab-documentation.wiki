@@ -44,8 +44,9 @@ Multiple sessions recorded at one site (one depth) continuously are merged toget
 
 ![Data Pipeline Diagram](https://github.com/theunissenlab/lab-documentation/blob/master/pipeline-diagram.png)
 Diagram of data pipeline. See below for detailed description of these functions.
+[[DownloadSession|#1-download-session]]
 
-### 1. Download Session
+### 1. DownloadSession
 
 This task locates and downloads the rhd file, pyoperant files, and stimulus wav files associated with the specified recording session.
 
