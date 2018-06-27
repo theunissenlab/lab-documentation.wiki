@@ -44,7 +44,9 @@ Multiple sessions recorded at one site (one depth) continuously are merged toget
 
 ![Data Pipeline Diagram](https://github.com/theunissenlab/lab-documentation/blob/master/pipeline-diagram.png)
 Diagram of data pipeline. See below for detailed description of these functions.
-[[DownloadSession|#1-download-session]]
+
+[[DownloadSession|Neurophysiology-Pipeline#1-download-session]]
+[[Rhd2Nix|Neurophysiology-Pipeline#1-rhd2nix]]
 
 ### 1. DownloadSession
 
