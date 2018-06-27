@@ -8,28 +8,46 @@ The file size grows as data is processed; many of the intermediate steps in the 
 
 Multiple sessions recorded at one site (one depth) continuously are merged together once putative spikes are extracted from the electrode data and the electrode trace can be dropped, forming a chunk of variable length (**site**). One **site** will be derived from data from multiple sessions concatenated and appropriately offset. 
 
-***
-
-## Data Pipeline
-
-![Data Pipeline Diagram](https://github.com/theunissenlab/lab-documentation/blob/master/pipeline-diagram.png)
-Diagram of data pipeline. See below for detailed description of these functions.
-
 ### Running a site
 
 1. Set up the directory with the name of the session in the subject's `sites` directory. By convention, we name a site by the name of the first session at that site.
 
     ```mkdir data/birds/GreYel3594M/sites/GreYel3594M___170919_094646```
 
-2. Create a .yaml file that defines the names of sessions
+2. Create a .yaml file that defines the names of sessions, the pyoperant files associated with each session, and the start time of each session to the first one. Example:
+
+    ```
+    # data/birds/GreYel3594M/sites/GreYel3594M___170919_094646/sessions.yaml
+
+    sessions:
+        - id: GreYel3594M___170919_094646
+          playbacks:
+              - GreYel3594M_trialdata_20170919094951
+              - GreYel3594M_trialdata_20170919102348
+          t: 0.0
+        - id: GreYel3594M___170919_111646
+          t: 5400.0
+        - id: GreYel3594M___170919_124646
+          playbacks:
+              - GreYel3594M_trialdata_20170919125344
+              - GreYel3594M_trialdata_20170919140635
+          t: 10800.0        
+    ```
+
+3. From the top level of the songephys directory, run the pipeline using luigi. The rhd and csv files for all the sessions must be uploaded on Google Drive.
+
+    ```luigi --module run RunSite --site-dir data/birds/GreYel3594M/sites/GreYel3594M___170919_094646 --local-scheduler```
+
+***
+
+# Data Pipeline
+
+![Data Pipeline Diagram](https://github.com/theunissenlab/lab-documentation/blob/master/pipeline-diagram.png)
+Diagram of data pipeline. See below for detailed description of these functions.
 
 ### Download Session
 
 This task locates and downloads the rhd file, pyoperant files, and stimulus wav files associated with the specified recording session.
-
-#### Input
-1. Session directory: The directory will store all intermediate data files during the processing of the session and must be named the same as the session i.e. GreYel3594M___170919_094646. The file <session_directory>.rhd must be uploaded on Google Drive.
-1. Pyoperants: A list of csv names corresponding to pyoperant files uploaded on Google Drive.
 
 #### Output
 1. RHD file: e.g. `raw/GreYel3594M___170919_094646.rhd`
@@ -42,9 +60,6 @@ This task locates and downloads the rhd file, pyoperant files, and stimulus wav 
 
 This task converts the rhd file into a neo block stored as a .nix file.
 
-#### Input
-1. RHD file: e.g. `raw/GreYel3594M___170919_094646.rhd`
-
 #### Output
 1. NIX file: e.g. `segmentation/GreYel3594M___170919_094646.nix`
     - 1 segment spanning entire session
@@ -54,15 +69,38 @@ This task converts the rhd file into a neo block stored as a .nix file.
 
 This task combines one or more pyoperant csvs into a single pandas dataframe. It also loads the digital signals of the neo block to determine which trials were present in the current session.
 
-#### Input
-1. NIX file: e.g. `segmentation/GreYel3594M___170919_094646.nix`
-1. One more more pyoperant files: `raw/___________.csv`
-
 #### Output
 1. Combined playback data in pickle file: e.g. `segmentation/playbacks.pkl`
     - pandas dataframe with each row corresponding to one trial played during the session. 
 
+### DetectSoundSegments
 
+This task can be split up into two separate tasks. The first thing it does is detecting periods of vocal activity using the microphone channels, which it combines with stimulus playback information to define times during which either a live or playback sound occured. The second part of the task involves simply splitting up the main segment of the neo block into several 5 second segments.
+
+#### Output
+1. Segments defined in dictionary: e.g. `segmentation/GreYel3594M___170919_094646-segments.npy`
+    - numpy file containing dictionary with keys "live", "playback" and "consolidated". 'Live' contains all live sound periods, 'playback' contains all playback periods, and 'consolidated' contains non-overlapping live and playback periods by keeping only live periods that do not overlap with a playback
+2. Neo block split into 5s segments: e.g. `segmentation/GreYel3594M___170919_094646-segmented.pkl`
+    - Up to 1080 segments (5s each) spanning entire session
+    - 3 channel indices (2 channel mic, 1 digital pulse for stimulus playbacks, 16 channel electrode)
+
+### FilterElectrodeSignals
+
+Filter electrode signals using a method that attempts to remove correlations within and across electrodes to reduce motion artifacts and other correlated noise. It does this by attempting to model the amplitude at one electrode by signal on all other electrodes in a preceding time window.
+
+#### Output
+2. Filtered Neo block: e.g. `segmentation/GreYel3594M___170919_094646-filtered.pkl`
+    - Up to 1080 segments (5s each) spanning entire session
+    - 19 channel indices (2 channel mic, 1 digital pulse for stimulus playbacks, 1 channel index for each electrode)
+
+### ExtractSpikes
+
+Threshold spikes with a channel and segment dependent threshold.
+
+#### Output
+2. Thresholded Neo block: e.g. `spikes/GreYel3594M___170919_094646-thresholded.pkl`
+    - Up to 1080 segments (5s each) spanning entire session
+    - 19 channel indices (2 channel mic, 1 digital pulse for stimulus playbacks, 1 channel index per electrode with 1 spiketrain per segment)
 ...
 
 
