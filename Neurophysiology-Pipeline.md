@@ -45,31 +45,31 @@ Multiple sessions recorded at one site (one depth) continuously are merged toget
 ![Data Pipeline Diagram](https://github.com/theunissenlab/lab-documentation/blob/master/pipeline-diagram.png)
 Diagram of data pipeline. See below for detailed description of these functions.
 
-[[DownloadSession|Neurophysiology-Pipeline#1-downloadsession]]
+* [[DownloadSession|Neurophysiology-Pipeline#1-downloadsession]]
 
-[[Rhd2Nix|Neurophysiology-Pipeline#2-rhd2nix]]
+* [[Rhd2Nix|Neurophysiology-Pipeline#2-rhd2nix]]
 
-[[CombineTrialMetadata|Neurophysiology-Pipeline#3-combinetrialmetadata]]
+* [[CombineTrialMetadata|Neurophysiology-Pipeline#3-combinetrialmetadata]]
 
-[[DetectSoundSegments|Neurophysiology-Pipeline#4-detectsoundsegments]]
+* [[DetectSoundSegments|Neurophysiology-Pipeline#4-detectsoundsegments]]
 
-[[FilterElectrodeSignals|Neurophysiology-Pipeline#5-filterelectrodesignals]]
+* [[FilterElectrodeSignals|Neurophysiology-Pipeline#5-filterelectrodesignals]]
 
-[[ExtractSpikes|Neurophysiology-Pipeline#6-extractspikes]]
+* [[ExtractSpikes|Neurophysiology-Pipeline#6-extractspikes]]
 
-[[MergeVocalPeriods|Neurophysiology-Pipeline#7-mergevocalperiods]]
+* [[MergeVocalPeriods|Neurophysiology-Pipeline#7-mergevocalperiods]]
 
-[[MergeSessionBlocks|Neurophysiology-Pipeline#8-mergesessionblocks]]
+* [[MergeSessionBlocks|Neurophysiology-Pipeline#8-mergesessionblocks]]
 
-[[CollectWaveforms|Neurophysiology-Pipeline#9-collectwaveforms]]
+* [[CollectWaveforms|Neurophysiology-Pipeline#9-collectwaveforms]]
 
-[[SortSpikes|Neurophysiology-Pipeline#10-sortspikes]]
+* [[SortSpikes|Neurophysiology-Pipeline#10-sortspikes]]
 
-[[ManualCuration|Neurophysiology-Pipeline#11-manualcuration]]
+* [[ManualCuration|Neurophysiology-Pipeline#11-manualcuration]]
 
-[[SortSite|Neurophysiology-Pipeline#12-sortsite]]
+* [[SortSite|Neurophysiology-Pipeline#12-sortsite]]
 
-[[Resegment|Neurophysiology-Pipeline#13-resegment]]
+* [[Resegment|Neurophysiology-Pipeline#13-resegment]]
 
 ### 1. DownloadSession
 
