@@ -2,7 +2,11 @@ Our neurophysiological data pipeline is organized by a sequence of Tasks (data t
 
 The primary things the pipeline does is process electrode data, join continuous recordings together (that were split into different files), and manage spike sorting.
 
-Our data is recorded continuously but is broken up into separate files containing 90 minute chunks (**sessions**) containing raw electrode and microphone input. The majority of the ~12GB file size is due to 18 channels (16 electrode, 2 microphone) sampled at 30kHz for 90 minutes, stored as 32-bit floats (2.9 billion data-points). This data is all in the initial .rhd file for a session. The file size grows as data is processed; many of the intermediate steps in the pipeline take steps to mitigate the size of individual files and the amount of data that must be loaded into memory at once time. The file sizes shrink toward the end of the pipeline when putative spikes have been extracted and raw electrode channels are dropped from the file. Multiple sessions recorded at one site (one depth) continuously are merged together once putative spikes are extracted from the electrode data and the electrode trace can be dropped, forming a chunk of variable length (**site**). One **site** will be derived from data from multiple sessions concatenated and appropriately offset. 
+Our data is recorded continuously but is broken up into separate files containing 90 minute chunks (**sessions**) containing raw electrode and microphone input. The majority of the ~12GB file size is due to 18 channels (16 electrode, 2 microphone) sampled at 30kHz for 90 minutes, stored as 32-bit floats (2.9 billion data-points). This data is all in the initial .rhd file for a session.
+
+The file size grows as data is processed; many of the intermediate steps in the pipeline take steps to mitigate the size of individual files and the amount of data that must be loaded into memory at once time. The file sizes shrink toward the end of the pipeline when putative spikes have been extracted and raw electrode channels are dropped from the file.
+
+Multiple sessions recorded at one site (one depth) continuously are merged together once putative spikes are extracted from the electrode data and the electrode trace can be dropped, forming a chunk of variable length (**site**). One **site** will be derived from data from multiple sessions concatenated and appropriately offset. 
 
 ***
 
@@ -13,7 +17,11 @@ Diagram of data pipeline. See below for detailed description of these functions.
 
 ### Running a site
 
-(Instructions to setup a .yaml file and run the pipeline)
+1. Set up the directory with the name of the session in the subject's `sites` directory. By convention, we name a site by the name of the first session at that site.
+
+    ```mkdir data/birds/GreYel3594M/sites/GreYel3594M___170919_094646```
+
+2. Create a .yaml file that defines the names of sessions
 
 ### Download Session
 
