@@ -46,7 +46,7 @@ Notes about the serotype and the virus construct in general:
 Will Liberti seems to think it will work, hopefully it does. 
 
 Notes about the promoter:
-Zebra finches appear to have three CamKII’s, who knows which ones will activate our promoter, hopefully all of them. Importantly (and interestingly), all CamKII genes appear to be down-regulated in  HVC, RA, and lMAN. The auditory system generally looks to have normal expression.
+Zebra finches appear to have three CamKII’s, who knows which ones will activate our promoter, hopefully all of them. Importantly (and interestingly), all CamKII genes appear to be down-regulated in  HVC, RA, and lMAN. The auditory system generally looks to have normal expression. Field L seems to be down-regulated. CamKK may be upregulated in HVC and RA. http://www.zebrafinchatlas.org/gene_search?pattern=camk
 
 Notes about the calcium indicator, GCaMP6s:
 The ‘6’ indicates the currently (2018) most advanced flourescent calcium indicator we can get. The Adesnik lab may have something better, and we may want to talk to them eventually.
