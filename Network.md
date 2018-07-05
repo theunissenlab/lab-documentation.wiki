@@ -47,7 +47,7 @@ allow-guest=false
 sudo apt purge nvidia-*
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
-sudo apt install nvidia-381
+sudo apt install nvidia-384
 ```
 
 * Add `LD_LIBRARY_PATH` and `CUDA_HOME` to path (set in bashrc)
