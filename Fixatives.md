@@ -11,7 +11,7 @@ It's fine to keep tissue in fixative in the fridge, but try to label them extrem
 
 ## Waste pickup:
 "Place formaldehyde waste in a labeled, chemically compatible container with
-a sealed lid. Complete a pickup request at http://ehs.berkeley.edu/hwp. All
+a sealed lid. Complete a pickup request at https://jwas.ehs.berkeley.edu/iframe/waste.html#. All
 biological materials preserved in formaldehyde must also be disposed of in this
 manner, not in medical waste containers. Formalin solutions may vary in their
 toxicity, depending on their formulation. Formalin solutions containing less the
