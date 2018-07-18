@@ -17,7 +17,7 @@ $ cd easy-rsa
 $ ./makeuser USERNAME
 ```
 
-The `makeuser` script generates a password protected key. It will first ask you to create a password to encrypt the key with. The second password prompt is to unlock the secret key on *zebra*. This is a separate password (that I'm not sure I should put on github, but maybe its fine?).
+The `makeuser` script generates a password protected key. It will first ask you to create a password to encrypt the key with. The second password prompt is to unlock the secret key on *zebra*. This is a separate password ("secure openvpn password").
 
 The newly generated key (as well as previously generated keys) can be found in `/home/ubuntu/keys` as a file `USERNAME_keys.tar.gz`. Copy the new keys from zebra to your local computer using ssh:
 
