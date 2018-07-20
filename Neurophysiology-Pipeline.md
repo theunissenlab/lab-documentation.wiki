@@ -162,6 +162,17 @@ Hierarchical spike sorting over time.
 
 Manual step using a gui for merging and deleting clusters created in SortSpikes. Each "sorted" file is curated and then saved to the "manually_curated" directory.
 
+#### Instructions
+1. Output of SortSpikes for each electrode are generated and saved in `/<bird_name>/sites/<site_name>/sort_results` and are named `sorted-e{8-24}.pkl`
+
+2. To sort, run the sorting gui `python -m suss.gui.app`
+
+3. Load a sorted dataset. Combine, split, and delete clusters.
+
+4. When done, Right Click -> Tag them with any tags that make sense (e.g. Single Unit, Multiunit)
+
+5. Save the file in a directory named `/<bird_name>/sites/<site_name>/manually_curated/` with the names `curated-e{8-24}.pkl`
+
 #### Output
 1. One pickle file for each electrode channel: e.g. `manually_curated/curated-e0.pkl`
     - Has a ClusterDataset object representing each cluster.
