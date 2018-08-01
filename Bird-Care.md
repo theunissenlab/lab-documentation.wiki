@@ -10,4 +10,6 @@ We also keep notes of all the breeding ourselves, which is a fair amount of work
 
 ## Other Rooms
 
-We are allowed to take birds to 125 and 131. 
+We are allowed to take birds to 125 and 131. IF YOU TAKE A BIRD OUT OF THE COLONY ROOM YOU HAVE FULL RESPONSIBILITIES FOR IT UNTIL YOU PUT IT BACK IN.
+
+## Our animal protocol can be found by using the eprotocol pages [here](https://acuc.berkeley.edu/eprotocol.html)
