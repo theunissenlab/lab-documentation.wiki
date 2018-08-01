@@ -1,4 +1,4 @@
-#There's stuff in a few shared google drive folders. In general everyone should have access to two different google drives:
+There's stuff in a few shared google drive folders. In general everyone should have access to two different google drives:
 
 ## Your Berkeley Drive (just log in like normal with your Berkeley account).
 
