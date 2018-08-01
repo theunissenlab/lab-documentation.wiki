@@ -1,3 +1,8 @@
+## Birdcare
+NAF staff take care of the birds in the colony room, however, IF YOU TAKE A BIRD OUT OF THE COLONY ROOM YOU HAVE FULL RESPONSIBILITIES FOR IT UNTIL YOU PUT IT BACK IN.
+
+Some notes on caring for birds are available under the bird care page.
+
 ## OLAC
 Many services related to animals are available via the Office of Laboratory Animal Care (OLAC) website https://www.olac.berkeley.edu/
 
