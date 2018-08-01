@@ -1,12 +1,16 @@
 ## Colony Room
 
+### General
+
 NAF staff should give the birds food and water multiple times a week, change the paper in the cages, mist the birds (they like it!), and change the cages once a month. 
 
-We have convinced them to also perform some "special services", meaning they give the birds lettuce and egg-food supplement once a week (on Fridays), and keep the cages stocked with nesting material (which is better to call "bedding", as this terminology makes it more clear how important is is for the birds).
+They also give the birds lettuce and egg-food supplement once a week (on Fridays), and keep the cages stocked with nesting material (which is better to call "bedding", as this terminology makes it more clear how important is is for the birds).
 
-In general someone from the lab should check on the birds every other day or so to make sure everything looks good. In particular the NAF staff never seems to keep the bedding containers full. Also important is that sometimes the water containers not work right and won't dispense water. If you see sick birds in a cage check the water bottles!
+Someone from the lab should check on the birds every other day or so to make sure everything looks good. In particular the NAF staff never seems to keep the bedding containers full. Also important is that sometimes the water containers not work right and won't dispense water. If you see sick birds in a cage check the water bottles!
 
 We also keep notes of all the breeding ourselves, which is a fair amount of work. We keep the notes two google docs ([nest database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc) and [colony database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc)- available on the lab's google drives [here](https://github.com/theunissenlab/lab-documentation/wiki/Google-Drive)).
+
+We are trying to keep our big cages limited to between 10 and 20 birds. You can try to [transfer birds](https://www.olac.berkeley.edu/transfer-request) to someone else if they want them, or you might have to euthanize extra animals. 
 
 ## Other Rooms
 
