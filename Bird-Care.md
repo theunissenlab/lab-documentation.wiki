@@ -14,6 +14,6 @@ We are trying to keep our big cages limited to between 10 and 20 birds. You can 
 
 ## Other Rooms
 
-We are allowed to take birds to 125 and 131. IF YOU TAKE A BIRD OUT OF THE COLONY ROOM YOU HAVE FULL RESPONSIBILITIES FOR IT UNTIL YOU PUT IT BACK IN.
+We are allowed to take birds to 125 and 131. IF YOU TAKE A BIRD OUT OF THE COLONY ROOM YOU HAVE FULL RESPONSIBILITIES FOR IT UNTIL YOU PUT IT BACK IN, including food, water, paper changes, cage changes, etc.
 
 ## Our animal protocol can be found by using the eprotocol pages [here](https://acuc.berkeley.edu/eprotocol.html)
