@@ -16,7 +16,8 @@
 * [[Virus Stuff]]
 * [[Fixatives]]
 * [[Inspections]]
-### [[Neurophys Pipeline| Neurophysiology Pipeline]]
+### [[Electrophysiology]]
+* [[Neurophys Pipeline| Neurophysiology Pipeline]]
 ### [[Software|Software]]
 * [Lab Google Drive](https://github.com/theunissenlab/lab-documentation/wiki/Google-Drive)
 * [[ Make computer go faster | Make-computer-go-faster ]]
