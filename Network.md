@@ -79,7 +79,7 @@ sudo ldapmodifyuser newuser
 3. Use the previous command to get the uid and gid (702 for theunissen) to set the home directory correctly.
 4. Login into _nashome_ as root to make the new home directory and change its owner and group:
 
-`ssh root@nashome` (ask frederic for password)
+`ssh root@nashome` (ask "frederic" for password)
 
 `cd /raid/data/_NAS_NFS_Exports_/homes/fethome`
 
