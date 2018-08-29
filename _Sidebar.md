@@ -18,6 +18,7 @@
 * [[Inspections]]
 ### [[Electrophysiology]]
 * [[Neurophys Pipeline| Neurophysiology Pipeline]]
+* [[Spike sorting | Spike-sorting]]
 ### [[Software|Software]]
 * [Lab Google Drive](https://github.com/theunissenlab/lab-documentation/wiki/Google-Drive)
 * [[ Make computer go faster | Make-computer-go-faster ]]
