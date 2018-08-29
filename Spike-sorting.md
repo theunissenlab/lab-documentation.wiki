@@ -1,4 +1,4 @@
-Connect to a workstation on the lab network. If connected through ssh, use -Y to be able to open the GUI on your local computer (SLOW).
+Connect to a workstation on the lab network. If using ssh, use `ssh -Y` when connecting to be able to open the GUI on your local computer (SLOW).
 
 Check [the spike sorting google sheet](https://docs.google.com/spreadsheets/d/11MMkDTuAMnKhnYPUMU7kouXw4_yHzInR28bpoRc0eJQ/edit?usp=sharing) to see what files have not been run yet. Verify this by looking at the progress of that site on [the data pipeline progress page](goats:5000) which runs on goats (for now).
 
