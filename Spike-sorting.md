@@ -2,7 +2,7 @@ Connect to a workstation on the lab network. If using ssh, use `ssh -Y` when con
 
 Check [the spike sorting google sheet](https://docs.google.com/spreadsheets/d/11MMkDTuAMnKhnYPUMU7kouXw4_yHzInR28bpoRc0eJQ/edit?usp=sharing) to see what files have not been run yet. Verify this by looking at the progress of that site on [the data pipeline progress page](goats:5000) which runs on goats (for now).
 
-Find the directory of the data you want to sort. Most likely it will look like this:
+Find the directory of the data you want to sort. Most likely it will look something like this (although the first part of the path up to `birds` might be different):
 
 `/auto/tdrive/kevin/intan\ data/birds/GreYel3594M/sites/GreYel3594M___170915_082724/`
 
