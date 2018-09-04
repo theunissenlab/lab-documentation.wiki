@@ -22,9 +22,13 @@ If your name isn't in the `USERS` list, add it.
 
 ## 3. Run  the spike sorter
 
-1. Run the GUI: `python -m suss.gui.app`
+1. Activate the virtual environment from inside the solid-garbanzo directory: `source bin/activate`
 
-2. Sort the data using merging, splitting, and deletion of clusters.
+2. Run the GUI: `python -m suss.gui.app`
+
+3. Sort the data using merging, splitting, and deletion of clusters.
+
+  * [Check the notes](https://docs.google.com/spreadsheets/d/1r-z9lnHvsnNFR8H35BjkUJ0Aqt08cUsiHAccw3AZvdY/edit#gid=1123596435) for which channels we expect units on
 
 ## 4. Finished sorting
 
