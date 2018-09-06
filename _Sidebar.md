@@ -14,6 +14,7 @@
 * [[OLAC Services]]
 * [[Waste Management]]
 * [[Virus Stuff]]
+* [[Histology]]
 * [[Fixatives]]
 * [[Inspections]]
 ### [[Electrophysiology]]
