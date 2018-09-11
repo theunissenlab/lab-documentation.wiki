@@ -22,6 +22,8 @@ Org = 26697
 
 Under 'equipment rental' select 'Anesthesia Machine' and 'Anesthetic Gas Scavenging Unit'
 
+Under comments, put how long you want to rent the equipment for (about 4 hours)
+
 ## Ordering Drugs:
 Fill out a pharmacy purchase request: https://www.olac.berkeley.edu/pharmacy-purchase-request
 
