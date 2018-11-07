@@ -8,5 +8,10 @@ Here are [some notes](https://github.com/theunissenlab/lab-documentation/wiki/We
 
 For software, we use a [forked version of pyoperant](https://github.com/siriuslee/pyoperant) which Tyler Lee modified for our lab's use. Pyoperant was originally developed by the Gentner lab [but doesn't appear to be maintained any longer.](https://github.com/gentnerlab/pyoperant). 
 
+For the actual behavior, there are many tricks involved to get zebra finches to engage in operant conditioning. The primary one, of course, is making them hungry. Tyler and Julie developed a series of google docs to make this easier to keep track of, because it is crucial to be accurate here. The whole record-keeping system is stored in the FET google drive I think.
+
+[Rules to Feed the Birds!](https://docs.google.com/document/d/1aBmcJ3zVmtkXoHgRxfnEkSMD58QyO7ZRO6UD_kzoXlE/edit?usp=sharing)
+
+[Start Session Data Form](https://drive.google.com/open?id=1LUxwtXdZalxWetoATm2Qq0dqN-XvMEJyFdBhYathXHg)
 
 
