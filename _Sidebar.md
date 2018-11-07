@@ -18,6 +18,8 @@
 * [[Fixatives]]
 * [[Inspections]]
 ### [[Behavioral Conditioning]]
+* [[Webcam Notes]]
+* [[Arduino Notes]]
 ### [[Electrophysiology]]
 * [[Neurophys Pipeline| Neurophysiology Pipeline]]
 * [[Spike sorting | Spike-sorting]]
