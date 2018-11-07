@@ -17,6 +17,7 @@
 * [[Histology]]
 * [[Fixatives]]
 * [[Inspections]]
+### [[Behavioral Conditioning]]
 ### [[Electrophysiology]]
 * [[Neurophys Pipeline| Neurophysiology Pipeline]]
 * [[Spike sorting | Spike-sorting]]
