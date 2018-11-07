@@ -4,7 +4,7 @@ The documentation is mostly stored on the Theunissen Lab google drive (+spa FET 
 
 We use operant conditioning boxes designed by which are housed in NAF 125. There are two linux boxes in the same room which each control two operant boxes, interfaced via arduinos ([old notes from Tyler](https://github.com/theunissenlab/lab-documentation/wiki/Arduino-Notes)). Here's an old description of the hardware from Tyler, and [here is a similar description in google doc format](https://docs.google.com/document/d/1io7bAm9S9cYM2xtPfxZPExuNg3CnF8rqVNJPnGYP5Ew/edit?usp=sharing) which may be slightly more current. 
 
-[https://github.com/theunissenlab/lab-documentation/wiki/Behavioral-Conditioning](https://github.com/theunissenlab/lab-documentation/wiki/Behavioral-Conditioning)
+[https://github.com/theunissenlab/lab-documentation/blob/master/Operating%20the%20pecking%20test%20chamber.ipynb](https://github.com/theunissenlab/lab-documentation/blob/master/Operating%20the%20pecking%20test%20chamber.ipynb)
 
 [https://github.com/theunissenlab/lab-documentation/blob/master/pecking_test%20command.ipynb](https://github.com/theunissenlab/lab-documentation/blob/master/pecking_test%20command.ipynb)
 
