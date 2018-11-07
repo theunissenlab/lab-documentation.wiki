@@ -4,7 +4,9 @@ The documentation is mostly stored on the Theunissen Lab google drive (+spa FET 
 
 We use operant conditioning boxes designed by which are housed in NAF 125. There are two linux boxes in the same room which each control two operant boxes, interfaced via arduinos ([old notes from Tyler](https://github.com/theunissenlab/lab-documentation/wiki/Arduino-Notes)). Here's an old description of the hardware from Tyler, and [here is a similar description in google doc format](https://docs.google.com/document/d/1io7bAm9S9cYM2xtPfxZPExuNg3CnF8rqVNJPnGYP5Ew/edit?usp=sharing) which may be slightly more current. 
 
-[Documentation of Commands](https://docs.google.com/document/d/1EWv0PYPT0licShmckwTzVSDuIZzSRCGYUyJstdh_yls/edit?usp=sharing)
+[Pecking Test Commands](https://drive.google.com/open?id=0B96OyZF28UALa2lCbkZmSlI3R0k)
+
+[How To... connecting to webcams and other assorted things](https://docs.google.com/document/d/1EWv0PYPT0licShmckwTzVSDuIZzSRCGYUyJstdh_yls/edit?usp=sharing)
 
 [Operating the Pecking Test Chamber](https://drive.google.com/open?id=0B96OyZF28UALQVI5YnFxUGZYMVk)
 
