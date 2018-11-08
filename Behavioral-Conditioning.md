@@ -26,4 +26,5 @@ For the actual behavior, there are many tricks involved to get zebra finches to 
 
 [Start Session Data Form](https://drive.google.com/open?id=1LUxwtXdZalxWetoATm2Qq0dqN-XvMEJyFdBhYathXHg)
 
+This directory has additional docs : /home/fet/drive/Pecking_test/PythonConfig on pumkin
 
