@@ -54,4 +54,5 @@ The ‘s’ is the brightest, but not the fastest, version of this protein, see 
 
 Woodchuck Hepatitis Virus (WHP) Posttranscriptional Regulatory Element (WPRE) is a DNA sequence that, when transcribed creates a tertiary structure enhancing expression. Commonly used in molecular biology to increase expression of genes delivered by viral vectors.  WPRE is a tripartite regulatory element with gamma, alpha, and beta components.
 
+Carmena lab viruses: https://docs.google.com/spreadsheets/d/1eojqDOVwsKMuUKZFZmcW4Tlz4lTBo5TZUbnJ0nz2eME/edit#gid=0
 ***
