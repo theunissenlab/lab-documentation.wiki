@@ -9,3 +9,5 @@ The logs are stored in /home/fet/data/{birds name}/{date}
 /data/Box2 links to the above folder, so is a quick way to find the current day's data.
 These are all of course actually stored in /home/fet/drive so that they are synced on the lab's google drive
 
+"pecking_test data" returns some statistics on whatever data was gathered that day. Frederic told me it doesn't take into account multiple pecks.
+
