@@ -18,8 +18,12 @@ We use operant conditioning boxes designed by which are housed in NAF 125. There
 
 Here are [some notes](https://github.com/theunissenlab/lab-documentation/wiki/Webcam-Notes) on the webcams.
 
-## For software, we use a [forked version of pyoperant](https://github.com/siriuslee/pyoperant) which Tyler Lee modified for our lab's use. Pyoperant was originally developed by the Gentner lab [but doesn't appear to be maintained any longer.](https://github.com/gentnerlab/pyoperant). 
+## Pyoperant
+The software running the operant condition is a [forked version of pyoperant](https://github.com/siriuslee/pyoperant) which Tyler Lee modified for our lab's use. Pyoperant was originally developed by the Gentner lab [but doesn't appear to be maintained any longer.](https://github.com/gentnerlab/pyoperant). 
 
+TODO Where is the pyoperant documentation?
+
+## Training
 For the actual behavior, there are many tricks involved to get zebra finches to engage in operant conditioning. The primary one, of course, is making them hungry. Tyler and Julie developed a series of google docs to make this easier to keep track of, because it is crucial to be accurate here, both to get good data and for the health of the birds. The whole record-keeping system is stored in the FET google drive I think. Fasting birds is serious business and the records need to be impeccable!
 
 [Rules to Feed the Birds!](https://docs.google.com/document/d/1aBmcJ3zVmtkXoHgRxfnEkSMD58QyO7ZRO6UD_kzoXlE/edit?usp=sharing)
