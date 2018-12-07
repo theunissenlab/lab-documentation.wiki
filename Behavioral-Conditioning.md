@@ -23,7 +23,8 @@ The software running the operant condition is a [forked version of pyoperant](ht
 [This](https://docs.google.com/document/d/1Y8LoRRMVmlmyogwoNkdUpcGMJc_ZwLDHiJvbEAQT7zE/edit?usp=sharing) is the best description of how to set up and run an experiment.
 TODO Where is the pyoperant documentation?
 The odds ratio, for determining how well the bird is doing, is:
-OR=log2(𝑂NoRe𝑂Re)=log2(𝑝NoRe/(1−𝑝NoRe)𝑝Re/(1−𝑝Re)).
+
+OR = log2(𝑂NoRe / 𝑂Re) = log2( (𝑝NoRe / (1−𝑝NoRe)) / (𝑝Re/(1−𝑝Re)) ).
 
 ## Training
 For the actual behavior, there are many tricks involved to get zebra finches to engage in operant conditioning. The primary one, of course, is making them hungry. Tyler and Julie developed a series of google docs to make this easier to keep track of, because it is crucial to be accurate here, both to get good data and for the health of the birds. The whole record-keeping system is stored in the FET google drive I think. Fasting birds is serious business and the records need to be impeccable!
