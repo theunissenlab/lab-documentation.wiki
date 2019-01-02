@@ -20,6 +20,7 @@
 ### [[Behavioral Conditioning]]
 * [[Webcam Notes]]
 * [[Arduino Notes]]
+* [[Pumpkin's Sound Card]]
 ### [[Electrophysiology]]
 * [[Neurophys Pipeline| Neurophysiology Pipeline]]
 * [[Spike sorting | Spike-sorting]]
