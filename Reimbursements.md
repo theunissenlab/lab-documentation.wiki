@@ -2,7 +2,9 @@ How to get money.
 
 ## Travel
 
-[Get the proper form here](http://sharedservices.berkeley.edu/finance/forms/). You'll need receipts for any purchases over $70 (as of Nov 2017).
+As of July 2018, reimbursements for travel (e.g. conferences) should be entered in online at [reimburse.berkeley.edu](https://reimburse.berkeley.edu/). You need to log in with your CalNet id and have to be an active employee (post-doc, GSR, GSI, ...). If this is not the case, contact someone in your department (as of Jan 2019 it is Corrine Lamata for HWNI) to enter it for you.
+
+You will need to enter daily expenses as well as airfare and ground transportation. You'll need receipts for any purchases over $70 (as of Nov 2017). Additionally, you need a current chartstring.
 
 ## Lab equipment purchases
 
