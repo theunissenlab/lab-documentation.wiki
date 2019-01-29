@@ -8,6 +8,6 @@ Check out the items in the sidebar to get started --->
 
 ## Weekly events
 
-* Lab meeting: Mondays @ 10:30am in 315 LKS
+* Lab meeting: Mondays @ 11am in 315 LKS
 
 * Lab lunch: Fridays @ 12:30, usually at picnic table near Barker lawn depending on the weather
