@@ -1,4 +1,4 @@
-<work in progress on figuring out how audio on ubuntu works>
+**None of this is in use - im just taking notes on how to configure audio streams in ubuntu in case i need it**
 
 Trying to create a single audio channel to read in pyaudio
 
