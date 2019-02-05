@@ -20,7 +20,7 @@ Here are [some notes](https://github.com/theunissenlab/lab-documentation/wiki/We
 
 ## Diagram of 125 devices
 
-![diagram of 125 computers and devices](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/room-125.pdf)
+![diagram of 125 computers and devices](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/room-125.png)
 
 ## Pyoperant
 The software running the operant condition is a [forked version of pyoperant](https://github.com/siriuslee/pyoperant) which Tyler Lee modified for our lab's use. Pyoperant was originally developed by the Gentner lab [but doesn't appear to be maintained any longer.](https://github.com/gentnerlab/pyoperant). 
