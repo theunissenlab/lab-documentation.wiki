@@ -12,6 +12,10 @@ We also keep notes of all the breeding ourselves, which is a fair amount of work
 
 We are trying to keep our big cages limited to between 10 and 20 birds. You can try to [transfer birds](https://www.olac.berkeley.edu/transfer-request) to someone else if they want them, or you might have to euthanize extra animals. 
 
+## Cage Cards
+
+We keep cage cards in the colony room with lists of bird by their bands and dates of birth. This is easiest when the [colony database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc) is up to date, the tab "Cage Cards" should provide an up to date list of birds in each cage sorted by male/female with their dates of birth. This can be copy pasted, printed, and attached to a card to post on each cage.
+
 ## Other Rooms
 
 We are allowed to take birds to 125 and 131. IF YOU TAKE A BIRD OUT OF THE COLONY ROOM YOU HAVE FULL RESPONSIBILITIES FOR IT UNTIL YOU PUT IT BACK IN, including food, water, paper changes, cage changes, etc.
