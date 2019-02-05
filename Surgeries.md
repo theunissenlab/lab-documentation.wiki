@@ -1,4 +1,4 @@
-## Preparing for a surgery:
+## Preparing for a surgery
 ### This must be done at least two days ahead of time.
 
 Reserve the surgical suite in NAF (NAF 115 shared rodent surgery) on the shared room calendar: https://www.olac.berkeley.edu/pi-resources
