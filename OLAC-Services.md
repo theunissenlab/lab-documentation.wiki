@@ -10,7 +10,9 @@ They also sometimes send emails via the OASIS DB. Frederic can add people to thi
 ## Preparing for a surgery:
 ### This must be done at least two days ahead of time.
 
-Reserve the surgical suite in NAF (NAF 115 shared rodent surgery): https://www.olac.berkeley.edu/pi-resources/shared-procedure-room-calendars
+Reserve the surgical suite in NAF (NAF 115 shared rodent surgery) on the shared room calendar: https://www.olac.berkeley.edu/pi-resources
+
+- it looks like you need some kind of access though...
 
 Schedule rental of the isoflurane machine and the isoflurane scavenger: https://www.olac.berkeley.edu/research-service-request
 
