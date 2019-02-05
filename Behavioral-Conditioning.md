@@ -18,6 +18,10 @@ We use operant conditioning boxes designed by which are housed in NAF 125. There
 
 Here are [some notes](https://github.com/theunissenlab/lab-documentation/wiki/Webcam-Notes) on the webcams.
 
+## Diagram of 125 devices
+
+
+
 ## Pyoperant
 The software running the operant condition is a [forked version of pyoperant](https://github.com/siriuslee/pyoperant) which Tyler Lee modified for our lab's use. Pyoperant was originally developed by the Gentner lab [but doesn't appear to be maintained any longer.](https://github.com/gentnerlab/pyoperant). 
 [This](https://docs.google.com/document/d/1Y8LoRRMVmlmyogwoNkdUpcGMJc_ZwLDHiJvbEAQT7zE/edit?usp=sharing) is the best description of how to set up and run an experiment.
