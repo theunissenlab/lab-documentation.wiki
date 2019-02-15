@@ -66,7 +66,8 @@ The above rule tells `udev` (the linux device manager) to locate the device with
 
 ## /etc/asound.conf
 ```
-# Pieced together from http://alsa.opensrc.org/Asoundrc#Splitting_front_and_rear_outputs and
+# Pieced together from
+# http://alsa.opensrc.org/Asoundrc#Splitting_front_and_rear_outputs and
 # http://stackoverflow.com/questions/14725257/alsa-python-capturing-multiple-mono-audio-inputs
 pcm.split {
 	type dmix
