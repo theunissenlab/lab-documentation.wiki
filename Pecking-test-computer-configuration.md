@@ -24,6 +24,8 @@ The port must be enabled on chubbyninja in the file /etc/sshd_config. After addi
 # Data saving system
 The data saving system is set up in the following way.
 On each computer, the drive folder contain the Pecking_test folder which is synced using insync with the bdrive Pecking_test folder (account fet_lab@berkeley.edu). Only part of the content of Pecking_test under bdrive is synced with the local computers:
+
+```
 125_Computers
 PythonConfig/scripts
 PythonConfig/Commands
@@ -39,27 +41,33 @@ PythonConfig/Pyoperant additions.gddoc
 PythonConfig/Run an experiment.gdform
 PythonConfig/Rules to feed the birds!.gddoc
 PythonConfig/Seed consumption experiment.gdform
+```
+
 Then each computer chubbyninja and pumpkin are synced with their respective data folder:
-PythonConfig/experiment_chubbyninja or  PythonConfig/experiment_pumpkin
+
+```PythonConfig/experiment_chubbyninja or  PythonConfig/experiment_pumpkin```
 
 When birds are done running one experiment then their data folder is transferred to PythonConfig/Projects under the corresponding project folder.
 
 All the Pecking_test folder is entirely synced also using insync with tdrive: /auto/tdrive/julie/drive/Pecking_test including the Projects folder that contains all the data from the pecking test archived.
 
-# Audio
+# Audio Config
 
-Audio is run out of the headphone jack where it connects to an amplifier. The amplifier should be adjusted to provide the desired output sound level within its corresponding boxes. The left and right channels output from the amplifier are sent one to each box that the computer controls. The ability to output sounds to a single channel of the headphone port was done using custom alsa configurations. These modifications were:
-
-Add custom udev rules. Since Ubuntu uses udev to handle loading up devices on boot, all devices (e.g. sound cards, webcams, other usb devices) are initialized in parallel and thus their names can change depending on which one initialized first. The following rule tells udev to name the "PCH" card with the id "Analog" which is required in the asound.conf file described next.
- 
-```bash
-# NUC
+## /etc/udev/rules.d/speakers.rules (not sure if this is the correct name)
+```
 KERNELS=="card[0-9]*", SUBSYSTEMS=="sound", ATTRS{id}=="PCH", ATTR{id}="Analog"
 ```
+**or**
+```
+KERNELS=="card[0-9]*", SUBSYSTEMS=="sound", ATTRS{id}=="Juke", ATTR{id}="Analog"
+```
 
-Add a custom asound.conf file to /etc. This creates interfaces that python can talk to called "speaker0" and "speaker1", corresponding to the left and right channels, respectively.
-```bash
-# Pieced together from http://alsa.opensrc.org/Asoundrc#Splitting_front_and_rear_outputs and http://stackoverflow.com/questions/14725257/alsa-python-capturing-multiple-mono-audio-inputs
+The above rule tells `udev` (the linux device manager) to locate the device with an `id` matching `PCH` (for the built-in soundcard) or `Juke` (for the [external USB soundcard](https://en.roccat.org/Headsets/Juke) we've been using after the internal soundcards broke down). It gives this device the fixed name `Analog`, which will be used in the next step.
+
+## /etc/asound.conf
+```
+# Pieced together from http://alsa.opensrc.org/Asoundrc#Splitting_front_and_rear_outputs and
+# http://stackoverflow.com/questions/14725257/alsa-python-capturing-multiple-mono-audio-inputs
 pcm.split {
 	type dmix
 	ipc_key 2048
@@ -88,6 +96,11 @@ pcm.speaker1 {
 }
 ```
 
+Alsa is software that manages audio interfaces in linux. The above configuration creates three virtual devices: `split`, which is a two channel device mirroring the device named `Analog` which we configured with `udev`, and `speaker0` and `speaker1`, which represent the left and right channels of `split`. We can now play audio out of the left and right channels independently by playing sound to `speaker0` and `speaker1`, respectively.
+
+## Amplifier
+
+Audio is run out of the headphone jack where it connects to an amplifier. The amplifier should be adjusted to provide the desired output sound level within its corresponding boxes. The left and right channels output from the amplifier are sent one to each box that the computer controls. 
 
 # Controlling the boxes and collecting data
 
