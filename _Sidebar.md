@@ -21,6 +21,7 @@
 ### [[Behavioral Conditioning]]
 * [[Webcam Notes]]
 * [[Arduino Notes]]
+* [[Pecking test computer configuration]]
 * [[Pumpkin's Sound Card]]
 ### [[Electrophysiology]]
 * [[Neurophys Pipeline| Neurophysiology Pipeline]]
