@@ -22,6 +22,7 @@
 * [[Webcam Notes]]
 * [[Arduino Notes]]
 * [[Pecking test computer configuration]]
+* [[Troubleshooting (pecking test)]]
 * [[Pumpkin's Sound Card]]
 ### [[Electrophysiology]]
 * [[Neurophys Pipeline| Neurophysiology Pipeline]]
