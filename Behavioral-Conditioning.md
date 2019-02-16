@@ -1,0 +1,41 @@
+Our lab has developed a set of conditioning protocols that work very well. Check out Julie's papers, such as [this one](https://www.ncbi.nlm.nih.gov/pubmed/30279497).
+
+The documentation is mostly stored on the Theunissen Lab google drive (+spa FET lab one), which can be accessed [in the fet-lab google drive/Pecking_test](https://drive.google.com/drive/folders/0B311I0GI0RNPVFFOWmFzT0M0elk?usp=sharing). There's a lot of information there, more than is on the wiki, probably, and in fact mostly this page just links to files in the google drive. The best document to read first is [this one](https://docs.google.com/document/d/1Y8LoRRMVmlmyogwoNkdUpcGMJc_ZwLDHiJvbEAQT7zE/edit?usp=sharing).
+
+We use operant conditioning boxes designed by which are housed in NAF 125. There are two linux boxes in the same room which each control two operant boxes, interfaced via arduinos ([old notes from Tyler](https://github.com/theunissenlab/lab-documentation/wiki/Arduino-Notes)). Here's an old description of the hardware from Tyler, and [here is a similar description in google doc format](https://docs.google.com/document/d/1io7bAm9S9cYM2xtPfxZPExuNg3CnF8rqVNJPnGYP5Ew/edit?usp=sharing) which may be slightly more current. 
+
+[operating the pecking test chamber notebook](https://github.com/theunissenlab/lab-documentation/blob/master/Operating%20the%20pecking%20test%20chamber.ipynb)
+
+[pecking test commands notebook](https://github.com/theunissenlab/lab-documentation/blob/master/pecking_test%20command.ipynb)
+
+[pecking test data structure notebook](https://github.com/theunissenlab/lab-documentation/blob/master/Pecking_test_data_structure.ipynb)
+
+[Pecking Test Commands file](https://drive.google.com/open?id=0B96OyZF28UALa2lCbkZmSlI3R0k)
+
+[How To... connecting to webcams and other assorted things](https://docs.google.com/document/d/1EWv0PYPT0licShmckwTzVSDuIZzSRCGYUyJstdh_yls/edit?usp=sharing)
+
+[Operating the Pecking Test Chamber](https://drive.google.com/open?id=0B96OyZF28UALQVI5YnFxUGZYMVk)
+
+Here are [some notes](https://github.com/theunissenlab/lab-documentation/wiki/Webcam-Notes) on the webcams.
+
+## Diagram of 125 devices
+
+![diagram of 125 computers and devices](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/room-125.png)
+
+## Pyoperant
+The software running the operant condition is a [forked version of pyoperant](https://github.com/siriuslee/pyoperant) which Tyler Lee modified for our lab's use. Pyoperant was originally developed by the Gentner lab [but doesn't appear to be maintained any longer.](https://github.com/gentnerlab/pyoperant). 
+[This](https://docs.google.com/document/d/1Y8LoRRMVmlmyogwoNkdUpcGMJc_ZwLDHiJvbEAQT7zE/edit?usp=sharing) is the best description of how to set up and run an experiment.
+TODO Where is the pyoperant documentation?
+The odds ratio, for determining how well the bird is doing, is:
+
+OR = log2(𝑂NoRe / 𝑂Re) = log2( (𝑝NoRe / (1−𝑝NoRe)) / (𝑝Re/(1−𝑝Re)) ).
+
+## Training
+For the actual behavior, there are many tricks involved to get zebra finches to engage in operant conditioning. The primary one, of course, is making them hungry. Tyler and Julie developed a series of google docs to make this easier to keep track of, because it is crucial to be accurate here, both to get good data and for the health of the birds. The whole record-keeping system is stored in the FET google drive I think. Fasting birds is serious business and the records need to be impeccable!
+
+[Rules to Feed the Birds!](https://docs.google.com/document/d/1aBmcJ3zVmtkXoHgRxfnEkSMD58QyO7ZRO6UD_kzoXlE/edit?usp=sharing)
+
+[Start Session Data Form](https://drive.google.com/open?id=1LUxwtXdZalxWetoATm2Qq0dqN-XvMEJyFdBhYathXHg)
+
+This directory has additional docs : /home/fet/drive/Pecking_test/PythonConfig on pumkin
+
