@@ -5,17 +5,44 @@
 We commonly see this error, which crashes the pecking test and must be manually restarted:
 
 ```
-"2019-02-15 14:53:16,247","INFO","Finishing session 1 at Fri Feb 15 14:53:16 2019"
-"2019-02-15 14:53:16,247","INFO","Finished all sessions."
-"2019-02-15 14:53:16,554","INFO","Exiting Session state"
-"2019-02-15 14:53:16,555","CRITICAL","IOError('close() called during concurrent operation on the same file object.',)"
-"2019-02-15 14:53:16,555","INFO","Exiting Idle state"
-"2019-02-15 14:53:16,555","CRITICAL","IOError('close() called during concurrent operation on the same file object.',)"
-"2019-02-15 14:53:16,564","ERROR","Unhandled exception: Traceback (most recent call last):
+"2019-02-19 13:47:19,167","INFO","Finishing session 1 at Tue Feb 19 13:47:19 2019"
+"2019-02-19 13:47:19,167","INFO","Finished all sessions."
+"2019-02-19 13:47:19,474","INFO","Exiting Session state"
+"2019-02-19 13:47:19,474","CRITICAL","IOError('close() called during concurrent operation on the same file object.',)"
+"2019-02-19 13:47:19,475","INFO","Exiting Idle state"
+"2019-02-19 13:47:19,475","CRITICAL","IOError('close() called during concurrent operation on the same file object.',)"
+"2019-02-19 13:47:19,476","ERROR","Unhandled exception: Traceback (most recent call last):
  File "/home/fet/bin/pecking_test", line 171, in <module>
    args.func(args)
  File "/home/fet/bin/pecking_test", line 15, in run
    run_pecking_test(args)
+ File "/home/fet/python_path/pyoperant/tlab/pecking_test.py", line 193, in run_pecking_test
+   exp.run()
+ File "/home/fet/python_path/pyoperant/behavior/base.py", line 548, in run
+   self._idle.start()
+ File "/home/fet/python_path/pyoperant/states.py", line 95, in start
+   state.run()
+ File "/home/fet/python_path/pyoperant/states.py", line 180, in run
+   return self.experiment.session.start()
+ File "/home/fet/python_path/pyoperant/states.py", line 95, in start
+   state.run()
+ File "/home/fet/python_path/pyoperant/states.py", line 137, in run
+   self.experiment.session_main()
+ File "/home/fet/python_path/pyoperant/behavior/base.py", line 572, in session_main
+   trial.run()
+ File "/home/fet/python_path/pyoperant/trials.py", line 117, in run
+   self.experiment.response_main()
+ File "/home/fet/python_path/pyoperant/behavior/go_no_go_interrupt.py", line 141, in response_main
+   self.panel.speaker.stop()
+ File "/home/fet/python_path/pyoperant/components.py", line 587, in stop
+   return self.output.stop(event=self.event)
+ File "/home/fet/python_path/pyoperant/hwio.py", line 431, in stop
+   return self.interface._stop_wav(event=event, **self.params)
+ File "/home/fet/python_path/pyoperant/interfaces/pyaudio_.py", line 156, in _stop_wav
+   self.wf.close()
+ File "/home/fet/anaconda2/envs/pecking_test/lib/python2.7/wave.py", line 187, in close
+   file.close()
+IOError: close() called during concurrent operation on the same file object.
 ```
 
 We have yet to figure this out, but for now we just should take note that it happened and restart the pecking test.
