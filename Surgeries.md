@@ -3,7 +3,7 @@
 
 Reserve the surgical suite in NAF (NAF 115 shared rodent surgery) on the shared room calendar: https://www.olac.berkeley.edu/pi-resources
 
-- Log in as TheunissenLab
+- Log in as TheunissenLab, pass: Theunissen
 
 Schedule rental of the isoflurane machine and the isoflurane scavenger: https://www.olac.berkeley.edu/research-service-request
 
