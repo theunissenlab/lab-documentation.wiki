@@ -3,9 +3,11 @@ The website is pretty good, too. https://www.olac.berkeley.edu/
 
 ## Interacting with veterinary staff for birdcare:
 
-Currently we are using TigerConnect (previously TigerText) for most of our communication. You'll need to install the app on your phone and jump through some hoops to get the Theunissen Lab group set up correctly.
+Currently we are using slack (ucbolack.slack.com), with our own channel (theunissen-lab-olac) for most interactions.
 
 They also sometimes send emails via the OASIS DB. Frederic can add people to this list.
+
+If you really need to find a vet just go upstairs in the NAF and knock on their office doors, but they also respond quickly to slack.
 
 ## Ordering Drugs:
 Fill out a pharmacy purchase request: https://www.olac.berkeley.edu/pharmacy-purchase-request
