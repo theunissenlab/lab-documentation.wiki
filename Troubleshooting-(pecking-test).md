@@ -1,5 +1,17 @@
 # Issues when operating pecking test boxes
 
+## Pecking test no sound
+
+This can happen when the program runs but sound doesn't come out. It is not clear what can cause this or if there are several underlying causes. Things to check
+
+1. Check sound test ("System settings") and test left and right audio. They should each come out of different operant boxes.
+
+2. Open a browser window and play a video on YouTube to see if it is a hardware issue (sometimes browser can work and others cannot)
+
+3. Programs to investigate and reboot or even reinstall: alsa, pulseaudio, udev
+
+4. Check /etc/asound.conf, it should be referencing a device at hw:2,0. Sometimes this can be changed automatically I think.
+
 ## Pecking test crashing
 
 We commonly see this error, which crashes the pecking test and must be manually restarted:
