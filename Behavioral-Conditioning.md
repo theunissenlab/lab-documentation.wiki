@@ -39,3 +39,6 @@ For the actual behavior, there are many tricks involved to get zebra finches to 
 
 This directory has additional docs : /home/fet/drive/Pecking_test/PythonConfig on pumkin
 
+## Viewing Data
+
+The [pecking_analysis repo](https://github.com/theunissenlab/pecking_analysis) has code that lets you view stats for pecking test sessions, including a notebook that generates plots for each day and subject.
