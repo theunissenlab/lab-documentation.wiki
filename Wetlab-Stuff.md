@@ -9,6 +9,8 @@ Many services related to animals are available via the Office of Laboratory Anim
 Visit the [OLAC wiki page](https://github.com/theunissenlab/lab-documentation/wiki/OLAC-Services) for information about reserving room for surgeries, renting the isoflurane equipment, and buying drugs.
 
 ## Online Protocols
+The protocol is located online at [https://eprotocol.berkeley.edu/](https://eprotocol.berkeley.edu/). Log in with your CalNet id and go to the IACUC tab. You'll need to allow popups for this site.
+
 We keep our protocols on the lab google/berkeley drive "TLab Notebooks"
 
 Note that this is different from the google/berkeley drive where we keep our backed up data.
