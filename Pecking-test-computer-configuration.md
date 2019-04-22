@@ -53,7 +53,7 @@ All the Pecking_test folder is entirely synced also using insync with tdrive: /a
 
 # Audio Config
 
-## /etc/udev/rules.d/speakers.rules (not sure if this is the correct name)
+## /etc/udev/rules.d/analog_audio.rules 
 ```
 KERNELS=="card[0-9]*", SUBSYSTEMS=="sound", ATTRS{id}=="PCH", ATTR{id}="Analog"
 ```
