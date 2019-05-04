@@ -19,7 +19,7 @@ The pecking test is currently set up on 4 boxes, controlled by 2 computers. The 
 - WiFi Password:
 - WiFi Router admin password:
 Incoming data are redirected by the router on Chubbyninja (acting as a virtual server) for interpretation, using port 65454. The wifi router cannot itself interpret incoming commands.
-The port must be enabled on chubbyninja in the file /etc/sshd_config. After adding the port the computer is listening to in this file, the ssh deamon must be restarted by typing sudo ssh service restart 
+The port must be enabled on chubbyninja in the file /etc/sshd_config. After adding the port the computer is listening to in this file, the ssh deamon must be restarted by typing ```sudo ssh service restart``` 
 
 # Data saving system
 The data saving system is set up in the following way.
@@ -45,11 +45,11 @@ PythonConfig/Seed consumption experiment.gdform
 
 Then each computer chubbyninja and pumpkin are synced with their respective data folder:
 
-```PythonConfig/experiment_chubbyninja or  PythonConfig/experiment_pumpkin```
+```PythonConfig/experiment_chubbyninja``` or  ```PythonConfig/experiment_pumpkin```
 
 When birds are done running one experiment then their data folder is transferred to PythonConfig/Projects under the corresponding project folder.
 
-All the Pecking_test folder is entirely synced also using insync with tdrive: /auto/tdrive/julie/drive/Pecking_test including the Projects folder that contains all the data from the pecking test archived.
+All the Pecking_test folder is entirely synced also using insync with tdrive: ```/auto/tdrive/julie/drive/Pecking_test``` including the Projects folder that contains all the data from the pecking test archived.
 
 # Audio Config
 
