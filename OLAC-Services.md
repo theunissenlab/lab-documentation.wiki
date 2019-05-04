@@ -3,7 +3,7 @@ The website is pretty good, too. https://www.olac.berkeley.edu/
 
 ## Interacting with veterinary staff for birdcare:
 
-Currently we are using slack (ucbolack.slack.com), with our own channel (theunissen-lab-olac) for most interactions.
+Currently we are using slack (ucbolac.slack.com), with our own channel (theunissen-lab-olac) for most interactions.
 
 They also sometimes send emails via the OASIS DB. Frederic can add people to this list.
 
