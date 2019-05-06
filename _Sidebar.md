@@ -26,6 +26,7 @@
 * [[Pumpkin's Sound Card]]
 ### [[Electrophysiology]]
 * [[Neurophys Pipeline| Neurophysiology Pipeline]]
+* [[Ephys Hardware]]
 * [[Spike sorting | Spike-sorting]]
 ### [[Software|Software]]
 * [Lab Google Drive](https://github.com/theunissenlab/lab-documentation/wiki/Google-Drive)
