@@ -1,4 +1,5 @@
 ## Wiring Diagram
+A zoomable/editable version of this picture is on [Google Drive](https://drive.google.com/open?id=0B2qK777P3zx_SVFPSnliMWpycGc).
 ![](https://user-images.githubusercontent.com/35390641/57212666-4d5b0180-6f99-11e9-8415-c8d5b1fecb00.png)
 
 # Ephys Rig Components
