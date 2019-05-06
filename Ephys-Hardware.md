@@ -1,5 +1,5 @@
 ## Wiring Diagram
-![](https://github.com/theunissenlab/lab-documentation/issues/1#issue-440581510)
+![](https://user-images.githubusercontent.com/35390641/57212666-4d5b0180-6f99-11e9-8415-c8d5b1fecb00.png)
 
 ## Ephys Rig Components
 The lab uses Intan amplifier boards, a commutator, and electrodes that are not yet documented here. TODO: add sections for these parts of the rig.
