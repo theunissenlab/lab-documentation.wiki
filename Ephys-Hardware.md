@@ -10,6 +10,10 @@ The lab uses microdrives, a commutator, and electrodes that are not yet document
 
 ### Electrodes
 
+Electrode arrays are manufactured by Microprobes.  Impedance of each electrode should be 4 MΩ, and length is 5 mm.  We find that the impedance of the electrodes seems to vary, sometimes significantly.  We measure impedance during experiments with a feature in Intan's GUI.  The electrode array layout as of 8/27/18 is on Google Docs [here](https://drive.google.com/drive/folders/1tibERv1V4562P4AJ8FUJYv13taqAkALc).
+
+Hermina Robotka, in the German lab, has been doing some experiments with grounding and shielding to measure how this affects general electrical noise and impedance in the electrodes.  It is clear that shielding the electrode array with a faraday cage helps with EMI. You can see some photos of her experiments [here](https://github.com/theunissenlab/lab-documentation/files/3150293/differences.between.soldered.and.not.soldered.copper.shielded.versions.pdf) (PDF download).
+
 ### Microdrives 
 
 (now optional: 5/1/19 ?!?)
@@ -26,7 +30,7 @@ We also have a [larger amplifier board](https://drive.google.com/drive/folders/1
 
 ### Commutator
 
-Some of Bill's notes for the commutator wiring are [here.](https://docs.google.com/document/d/1TureRdrKYruUB9JO_GJFR_nG9KQcGMGzVovsyizYefE/edit)
+Some of Bill's notes for the commutator wiring are on [Google Docs.](https://docs.google.com/document/d/1TureRdrKYruUB9JO_GJFR_nG9KQcGMGzVovsyizYefE/edit)  The commutator we use was built based on plans made by Will Gardner.  Documentation for Will's commutator is [here.](https://github.com/gardner-lab/FinchScope/tree/master/ActiveComm)
 
 ## Outside of the bird's enclosure:
 
@@ -40,5 +44,5 @@ The RHD 2000 Eval Board has 8 analog inputs that will only accept signals that r
 
 The current version of the VS circuit board uses two separate 12V battery packs to power the positive and negative rails of the precision op amp used in the circuit.  The battery packs connect with standard 3.5mm barrel jacks.
 
-### NI DAQ
+### [NI DAQ](http://www.ni.com/pdf/manuals/374461b.pdf)
 The National Instruments data acquisition card and shielded breakout board are used mainly to handle audio playback operations: structured auditory stimulae which incites neural activity in the birds.  The NI DAQ needs to interface with the Intan board to precisely timestamp audio stimulae with neural activity.
