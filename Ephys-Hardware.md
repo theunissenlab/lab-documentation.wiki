@@ -4,7 +4,7 @@ A zoomable/editable version of this picture is on [Google Drive](https://drive.g
 ![](https://user-images.githubusercontent.com/35390641/57212666-4d5b0180-6f99-11e9-8415-c8d5b1fecb00.png)
 
 # Ephys Rig Components
-The lab uses microdrives, a commutator, and electrodes that are not yet documented here. TODO: add sections for these parts of the rig.
+The lab uses microdrives that are not yet documented here.  **TODO: add section for this part of the rig, and include additional information on specific Omnetics connectors we use.**
 
 ## On the Bird:
 
