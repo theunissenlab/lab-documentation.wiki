@@ -1,5 +1,6 @@
 ## Preparing for a surgery
-### This must be done at least two days ahead of time.
+
+We give metacam/meloxicam before the surgery. Dilute 1.5 mg/mL metacam: 10 uL into 290 uL water and then give the bird as much as they will drink, about 10 uL force fed with a dull needle.
 
 We now use Room 123E for all our surgeries and we have our own isoflurane machine and scavenger. The below information is therefore outdated!
 
