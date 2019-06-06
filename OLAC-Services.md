@@ -14,6 +14,12 @@ Fill out a pharmacy purchase request: https://www.olac.berkeley.edu/pharmacy-pur
 
 You don't need to know exactly where to buy it, they seem to just find it for you (in my (Bill's) experience)
 
+Information you'll need:
+
+* Animal Use Protocol: 2016-09-9157
+* Fund: 60314
+* Org: 26697
+
 ## Carcass Disposal:
 
 You can put bird carcasses in the freezer in NAF necropsy. If you want them to do a necropsy on it you should put it in the fridge instead, although I'm not sure what this entails. 
