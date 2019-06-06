@@ -1,18 +1,21 @@
 ## Preparing for a surgery
 ### This must be done at least two days ahead of time.
 
-Reserve the surgical suite in NAF (NAF 115 shared rodent surgery) on the shared room calendar: https://www.olac.berkeley.edu/pi-resources
+We now use Room 123E for all our surgeries and we have our own isoflurane machine and scavenger. The below information is therefore outdated!
 
-- Log in as TheunissenLab, pass: Theunissen
 
-Schedule rental of the isoflurane machine and the isoflurane scavenger: https://www.olac.berkeley.edu/research-service-request
+> Reserve the surgical suite in NAF (NAF 115 shared rodent surgery) on the shared room calendar: https://www.olac.berkeley.edu/pi-resources
 
-AUP = AUP-2016-09-9157
+> - Log in as TheunissenLab, pass: Theunissen
 
-Fund = 60314
+> Schedule rental of the isoflurane machine and the isoflurane scavenger: https://www.olac.berkeley.edu/research-service-request
 
-Org = 26697
+> AUP = AUP-2016-09-9157
 
-Under 'equipment rental' select 'Anesthesia Machine' and 'Anesthetic Gas Scavenging Unit'
+> Fund = 60314
 
-Under comments, put how long you want to rent the equipment for (about 4 hours)
+> Org = 26697
+
+> Under 'equipment rental' select 'Anesthesia Machine' and 'Anesthetic Gas Scavenging Unit'
+
+> Under comments, put how long you want to rent the equipment for (about 4 hours)
