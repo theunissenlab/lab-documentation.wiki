@@ -39,6 +39,17 @@ For the actual behavior, there are many tricks involved to get zebra finches to 
 
 This directory has additional docs : /home/fet/drive/Pecking_test/PythonConfig on pumkin
 
+## Preference Tests
+
+We are set up to run preference testing while the pecking test is going. To do this, we play distance calls from 2 (or more) individuals occasionally during the test, and record audio to catch if the subject responds. Right now we only have 2 microphones and use the only available microphone input on the USB soundcards (one on each computer), so only 1 of boxes 2/3 and boxes 5/6 can run at a time.
+
+To run the preference test:
+
+* Make sure the microphones have batteries and are on (switched to red) in the boxes (e.g. 2 and 5)
+* In the yaml file, make sure the preference test directory is set (`conditions > playback > kwds: file_path` should point to the directory with the wav files)
+* Make sure the microphone is set up for the right box in `code/pyoperant/pyoperant/tlab/local_tlab.py`. it should initialize with a line like `mic="ROCCAT Juke: USB Audio (hw:2,0)"`. If we figure out the webcam microphones, it could be simpler.
+* When running the test, add `--preference` option; like `pecking_test 2 run --preference`
+
 ## Viewing Data
 
 The [pecking_analysis repo](https://github.com/theunissenlab/pecking_analysis) has code that lets you view stats for pecking test sessions, including a notebook that generates plots for each day and subject.
