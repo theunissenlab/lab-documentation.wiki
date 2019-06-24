@@ -28,7 +28,7 @@
 * [[Neurophys Pipeline| Neurophysiology Pipeline]]
 * [[Ephys Hardware]]
 * [[Spike sorting | Spike-sorting]]
-### [[Imaging]]
+### [[Post-Mortem Imaging]]
 * [[Whole Brain Clearing]]
 ### [[Software|Software]]
 * [Lab Google Drive](https://github.com/theunissenlab/lab-documentation/wiki/Google-Drive)
