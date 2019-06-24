@@ -28,6 +28,8 @@
 * [[Neurophys Pipeline| Neurophysiology Pipeline]]
 * [[Ephys Hardware]]
 * [[Spike sorting | Spike-sorting]]
+### [[Imaging]]
+
 ### [[Software|Software]]
 * [Lab Google Drive](https://github.com/theunissenlab/lab-documentation/wiki/Google-Drive)
 * [[ Make computer go faster | Make-computer-go-faster ]]
