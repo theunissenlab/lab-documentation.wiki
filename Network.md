@@ -80,7 +80,9 @@ sudo ldapmodifyuser newuser
    homeDirectory: /auto/fhome/newuser
    Ctrl D
 ```
-3. Use the previous command to get the uid and gid (702 for theunissen) so you can set the home directory correctly in step 4.
+
+3. In the output of the previous step, find the `uid` and `gid` numbers (the uid should be unique to the user, and the gid is 702 for theunissen). These will be used in the next step.
+
 4. Login into _nashome_ as root to make the new home directory and change its owner and group:
 
 `ssh root@nashome` (ask "frederic" for password)
