@@ -18,4 +18,4 @@ See the Wet Lab pages for information about doing histology.
 
 ### Links to other places
 
-### Whole brain clearing techniques (CLARITY, CUBIC, etc)
+### [Whole brain clearing techniques (CLARITY, CUBIC, etc)](https://github.com/theunissenlab/lab-documentation/wiki/Whole-Brain-Clearing)
