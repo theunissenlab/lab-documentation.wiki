@@ -62,9 +62,13 @@ export PATH=$CUDA_HOME:$PATH
 * Install a working version of libgpuarray (http://deeplearning.net/software/libgpuarray/installation.html). I had to build it from source (clone and build) but you might be able to just use conda
 
 # Setting up a new user
-New users are added by modifying the ldap entries on our ldap server _zebra_ as ubuntu (super user).
+New users are added by modifying the ldap entries on our ldap server _zebra_ as ubuntu (super user). (
 
-1. Add the new user. Here `newuser` is going to be the user name and _theunissen_ is the group:
+1. Add the new user. First login to zebra:
+
+`sudo ssh zebra -l ubuntu`
+
+Second add the user, here `newuser` is going to be the user name and _theunissen_ is the group:
 
 `sudo ldapadduser newuser theunissen`
 
@@ -76,7 +80,7 @@ sudo ldapmodifyuser newuser
    homeDirectory: /auto/fhome/newuser
    Ctrl D
 ```
-3. Use the previous command to get the uid and gid (702 for theunissen) to set the home directory correctly.
+3. Use the previous command to get the uid and gid (702 for theunissen) so you can set the home directory correctly in step 4.
 4. Login into _nashome_ as root to make the new home directory and change its owner and group:
 
 `ssh root@nashome` (ask "frederic" for password)
