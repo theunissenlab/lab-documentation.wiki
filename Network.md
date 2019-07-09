@@ -1,6 +1,6 @@
 # Network summary
 
-[ network diagram will go here ]
+![Network diagram](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/network-diagram.png)
 
 ### What is `tdrive`?
 
