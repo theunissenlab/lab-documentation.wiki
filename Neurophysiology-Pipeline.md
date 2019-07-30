@@ -1,42 +1,88 @@
-Our neurophysiological data pipeline is organized by a sequence of Tasks (data transformations) defined in the [songephys](https://github.com/theunissenlab/songephys) repository. We use [Luigi](https://github.com/spotify/luigi), a pipeline framework for python that helps to organize Tasks, Targets (data files), and their dependency structure.
+### I. Installation
 
-The primary things the pipeline does is process electrode data, join continuous recordings together (that were split into different files), and manage spike sorting.
+1. `git clone git@github.com:theunissenlab/songephys.git`
+2. `cd songephys`
+3. `mkdir data` (or symlink to data directory)
+4. `virtualenv env -p python3` (Using python3.5 seems to be the most stable)
+5. `source bin/activate` (activates virtualenv and sets path correctly)
+6. `pip install -r requirements.txt`
+7. `pip install statsmodels` (because of a bug has to be installed after)
 
-Our data is recorded continuously but is broken up into separate files containing 90 minute chunks (**sessions**) containing raw electrode and microphone input. The majority of the ~12GB file size is due to 18 channels (16 electrode, 2 microphone) sampled at 30kHz for 90 minutes, stored as 32-bit floats (2.9 billion data-points). This data is all in the initial .rhd file for a session.
+_After this, use the command `source bin/activate` whenever you want to enter this python environment to run the pipeline._
 
-The file size grows as data is processed; many of the intermediate steps in the pipeline take steps to mitigate the size of individual files and the amount of data that must be loaded into memory at once time. The file sizes shrink toward the end of the pipeline when putative spikes have been extracted and raw electrode channels are dropped from the file.
+### II. Set up gdrive access
 
-Multiple sessions recorded at one site (one depth) continuously are merged together once putative spikes are extracted from the electrode data and the electrode trace can be dropped, forming a chunk of variable length (**site**). One **site** will be derived from data from multiple sessions concatenated and appropriately offset. 
+After environment is set up and activated, **run the following script** to set up automated gdrive access needed for the data pipeline.
 
-### Running a site
+`python scripts/setup_gdrive.py`
 
-1. Set up the directory with the name of the session in the subject's `sites` directory. By convention, we name a site by the name of the first session at that site.
+**Follow the instructions printed**. Make sure you are creating the api access in the right gdrive account (probably your berkeley one that has access to the `Intan Ephys Data` folder.
+
+The gdrive folder `Intan Ephys Data` must be accessible from the top level of your google drive!
+
+### III. Running a site
+
+_To run these steps, you must be authenticated for API access through google drive_
+
+1. **Create site directory** in the subject's `sites` directory. By convention, we name a site by the name of the first session at that site.
 
     ```mkdir data/birds/GreYel3594M/sites/GreYel3594M___170919_094646```
 
-2. Create a .yaml file that defines the names of sessions, the pyoperant files associated with each session, and the start time of each session to the first one. Example:
+
+1. **Make a file called `filelist`** in the site directory you just created. The first line should indicate the "lab", for now used only to distinguish differences between data organization for data collected in Berkeley ("theunissen") or Seewiesen ("seewiesen"). Subsequent lines should include all the rhd file names and csv file names in any order. _The rhd and csv files for all the sessions must be uploaded on Google Drive_
+
+    Example of `data/birds/GreYel3594M/sites/GreYel3594M___170919_094646/filelist`:
+
+    >     theunissen
+    >     GreYel3594M___170919_094646.rhd
+    >     GreYel3594M___170919_111646.rhd
+    >     GreYel3594M___170919_124646.rhd
+    >     GreYel3594M_trialdata_20170919094951.csv
+    >     GreYel3594M_trialdata_20170919102348.csv
+    >     GreYel3594M_trialdata_20170919125344.csv
+    >     GreYel3594M_trialdata_20170919140635.csv
+   
+2. **Run the SiteConfig task** with the following command, that will automatically generate a yaml configuration file for the site:
 
     ```
-    # data/birds/GreYel3594M/sites/GreYel3594M___170919_094646/sessions.yaml
-
-    sessions:
-        - id: GreYel3594M___170919_094646
-          playbacks:
-              - GreYel3594M_trialdata_20170919094951
-              - GreYel3594M_trialdata_20170919102348
-          t: 0.0
-        - id: GreYel3594M___170919_111646
-          t: 5400.0
-        - id: GreYel3594M___170919_124646
-          playbacks:
-              - GreYel3594M_trialdata_20170919125344
-              - GreYel3594M_trialdata_20170919140635
-          t: 10800.0        
+    luigi --module setup SiteConfig \
+    --site-dir data/birds/GreYel3594M/sites/GreYel3594M___170919_094646 \
+    --local-scheduler
     ```
 
-3. From the top level of the songephys directory, run the pipeline using luigi. The rhd and csv files for all the sessions must be uploaded on Google Drive.
+    This should have created a yaml file in the site directory that defines the names of sessions, the pyoperant 
+files associated with each session, and the start time of each session relative to the first one. 
 
-    ```luigi --module run RunSite --site-dir data/birds/GreYel3594M/sites/GreYel3594M___170919_094646 --local-scheduler```
+    Example of `data/birds/GreYel3594M/sites/GreYel3594M___170919_094646/sessions.yaml`
+
+    >     lab: theunissen
+    >     sessions:
+    >         - id: GreYel3594M___170919_094646
+    >           playbacks:
+    >               - GreYel3594M_trialdata_20170919094951
+    >               - GreYel3594M_trialdata_20170919102348
+    >           t: 0.0
+    >         - id: GreYel3594M___170919_111646
+    >           t: 5400.0
+    >         - id: GreYel3594M___170919_124646
+    >           playbacks:
+    >               - GreYel3594M_trialdata_20170919125344
+    >               - GreYel3594M_trialdata_20170919140635
+    >           t: 10800.0        
+
+3. From the top level of the songephys directory, **run the pipeline**.
+
+    ```
+    luigi --module playback_categories RunSiteCategories \
+    --site-dir data/birds/GreYel3594M/sites/GreYel3594M___170919_094646
+    --local-scheduler
+    ```
+
+    This will download all files, and pre-process them up to the manual spike sorting point.
+
+4. Do spike sorting! This involves cloning this project [https://github.com/theunissenlab/solid-garbanzo](https://github.com/theunissenlab/solid-garbanzo) and installing its requirements.txt file as well. Its probably best to do this in a separate python environment. You can then modify `solid-garbanzo/suss/gui/config.py` with the path to your spikes (e.g. `data/birds/GreYel3594M/sites/GreYel3594M___170919_094646/sorted_spikes`) for easier access.
+
+    For each of the files in `sorted_spikes` (there should be 16 of them), you can sort the spikes and then save the sorted pkl file in `data/birds/GreYel3594M/sites/GreYel3594M___170919_094646/manually_curated`. Then repeat the luigi command in the previous step to finish the pipeline.
 
 ***
 
@@ -209,3 +255,16 @@ Things that would be nice:
     - saving our files to nix is very slow, so they are currently still in pickle files which cant be lazy-loaded
 * Vocal categorization and motif alignment
     - some of this can be manually done now
+
+
+### Pipeline Summary
+
+Our neurophysiological data pipeline is organized by a sequence of Tasks (data transformations) defined in the [songephys](https://github.com/theunissenlab/songephys) repository. We use [Luigi](https://github.com/spotify/luigi), a pipeline framework for python that helps to organize Tasks, Targets (data files), and their dependency structure.
+
+The primary things the pipeline does is process electrode data, join continuous recordings together (that were split into different files), and manage spike sorting.
+
+Our data is recorded continuously but is broken up into separate files containing 90 minute chunks (**sessions**) containing raw electrode and microphone input. The majority of the ~12GB file size is due to 18 channels (16 electrode, 2 microphone) sampled at 30kHz for 90 minutes, stored as 32-bit floats (2.9 billion data-points). This data is all in the initial .rhd file for a session.
+
+The file size grows as data is processed; many of the intermediate steps in the pipeline take steps to mitigate the size of individual files and the amount of data that must be loaded into memory at once time. The file sizes shrink toward the end of the pipeline when putative spikes have been extracted and raw electrode channels are dropped from the file.
+
+Multiple sessions recorded at one site (one depth) continuously are merged together once putative spikes are extracted from the electrode data and the electrode trace can be dropped, forming a chunk of variable length (**site**). One **site** will be derived from data from multiple sessions concatenated and appropriately offset. 
