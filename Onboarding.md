@@ -8,16 +8,17 @@
 
 1. Get a user account and password on the lab network (currently only Frederic knows how to do this?), and [[set up your VPN access|Connecting-to-the-lab-VPN]] for your own convenience.
 
+1. Ask Frederic or Julie for access to the lab's Google calendar.
+
+1. Ask Frederic to get added to lab email list.
+
+1. Other lab related documentation can be found in [[google drive|Google-Drive]]. You'll probably need to be given access to these as well.
+
+### Wetlab only
+
 1. [Get access to animal facility in NAF](https://www.olac.berkeley.edu/sites/default/files/forms/general_access_form.pdf). This scavenger hunt may take a few weeks so start early. This step includes an [online safety course](https://jwas.ehs.berkeley.edu/lmsi/?searchText=ehs%20205) and another online [course thing (working with the IACUC)](https://acuc.berkeley.edu/citi_guide.pdf). You will need to take a NAF orientation as well. Once you have full access remind Frederic to print out your lab training certification (after someone has trained you on proper care of the animals, if relevant).
 
 1. Get a lab coat (PPE). This involves logging in to LHAT and taking a short online course, instructions here: (https://ehs.berkeley.edu/ppe/how-do-i-get-my-lab-coat-safety-glasses-or-splash-goggles)
 
 1. Read and sign the Chemical Hygiene Safety Plan (located just to the left of the door in room 123D).
 
-1. Ask Frederic or Julie for access to the lab's Google calendar.
-
-1. Ask Frederic to get added to lab email list.
-
-1. Setting up software... python/matlab/anaconda? TODO: fill this step in with more detail or link to a fuller page.
-
-1. Other lab related documentation can be found in [[google drive|Google-Drive]]. You'll probably need to be given access to these as well.
