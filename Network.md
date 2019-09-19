@@ -6,9 +6,24 @@
 
 We store data on it. It is virtually mounted at `/auto/tdrive/` on individual workstations (through `autofs` and `ldap`). 
 
+### What is `zdrive`?
+
+zdrive is another data server (like `tdrive`) that we installed in late 2019. It should also be virtually mounted on individual workstations through autofs and ldap.
+
+It is a Synology rackstation using RAID 5
+
+* btrfs file system
+* NFS access enabled (v4)
+* Access it through [zdrive ip]:5000 or find.synology.com (not sure if this will work).
+
 ### What is `fhome`?
 
 Users home directories, physically stored on **nashome** and virtually mounted on individual workstations at `/auto/fhome/`. Don't store data in `fhome` because there isn't much space! Store data in `tdrive` instead!
+
+# How are the remote drives (tdrive, nashome/fhome, and zdrive) mapped?
+
+zebra looks like it has the configuration (in /home/ubuntu/ldap/) that set up the automounting of these network drives. Each workstation in /etc/ldap.conf has configuration that lists `uri ldap://ldap`. Since ldap is an alias for zebra, it looks like it is somehow using the files on zebra, for example `/home/ubuntu/ldap/change_fhome.ldif`. 
+
 
 # Setting up a new computer
 
