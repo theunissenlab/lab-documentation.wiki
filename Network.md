@@ -15,6 +15,7 @@ It is a Synology rackstation using RAID 5
 * btrfs file system
 * NFS access enabled (v4)
 * Access it through [zdrive ip]:5000 or find.synology.com (not sure if this will work).
+* Originally configured to user: theunissen 
 
 ### What is `fhome`?
 
