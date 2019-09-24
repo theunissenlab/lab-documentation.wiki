@@ -2,20 +2,23 @@
 
 ![Network diagram](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/network-diagram.png)
 
-### What is `tdrive`?
+### What are `tdrive` and `zdrive`?
 
-We store data on it. It is virtually mounted at `/auto/tdrive/` on individual workstations (through `autofs` and `ldap`). 
+These are our remote data servers. They are both virtually mounted at `/auto/tdrive/` on individual workstations (through `autofs` and `ldap`). `tdrive` has 13TB of space. `zdrive` was installed in late 2019 and has 48TB of space (upgradeable to 112TB).
 
-### What is `zdrive`?
+These servers are both physically located remotely in the colocation datacenter ("colo") located in Earl Warren Hall.
 
-zdrive is another data server (like `tdrive`) that we installed in late 2019. It should also be virtually mounted on individual workstations through autofs and ldap.
+#### `zdrive` details
 
-It is a Synology rackstation using RAID 5
+* SYNOLOGY 8BAY RS1219+ NAS
+* 4 16TB IronWolf Pro 7200 rpm SATA III 3.5" Internal NAS HDD
+* RAID 5
 
+Configurations
 * btrfs file system
 * NFS access enabled (v4)
-* Access it through [zdrive ip]:5000 or find.synology.com (not sure if this will work).
-* Originally configured to user: theunissen 
+* Access it through [zdrive ip]:5000
+* Originally configured to user: theunissen
 
 ### What is `fhome`?
 
@@ -116,6 +119,14 @@ sudo ldapmodifyuser newuser
 `sudo ldapsetpasswd newuser`
 
 6. Login from one of the desktops to see if it all works.  You will also want to check that .bashrc file from one of the older users (e.g. /auto/fhome/fet/.bashrc) and take what you like from there and edit to make it your own. 
+
+# Remote mounted drives (tdrive, zdrive, and fhome)
+
+Read this section if you are debugging why you can't access a drive or if you are trying to add a new drive.
+
+The remote mounting is configured on zebra. When connected to zebra, you can see a list of the drives configured for automount with the command `ldapsearch`.
+
+To add a new entry, modify this template and create a new ldif file. Add the ldif entry using `ldapadd`. To do this, bind as root and use `-W` for a password prompt. The password is finchfinchfin. Use `ldapsearch` again to verify that the new entry is there. 
 
 # Troubleshooting
 
