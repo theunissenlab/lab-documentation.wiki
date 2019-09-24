@@ -132,7 +132,14 @@ To add a new entry, modify this template and create a new ldif file. Add the ldi
 
 ### Login loop after rebooting or /auto/fhome not accessible
 
-* Press Ctrl-Alt-F1 (or enter a shell). As the "ubuntu" user run the command `sudo service autofs restart`. This resolves a timing bug between when fhome is mounted and when the network becomes accessible.
+* Press Ctrl-Alt-F1 (or enter a shell). As the "ubuntu" user run the command `sudo service autofs restart`. This resolves a timing bug between when fhome is mounted and when the network becomes accessible. Ctrl-Alt-F7 returns you to the GUI.
 
 * You should be able to see fhome and tdrive now. (Check with `ls /auto/fhome` and `ls /auto/tdrive`). If not, you may need to rerun the `activate-netlogin.sh` script from above, in particular the line `pam-auth-update`. Then do `sudo service autofs restart` again.
 
+* If automount (autofs) is not working at all, in a pinch you can manually mount the necessary drives. If you might need to mkdir `/auto/zdrive` `/auto/tdrive` and `/auto/fhome`.
+
+`sudo mount -t nfs zdrive:/volume1/zdrive /auto/zdrive`
+
+`sudo mount -t nfs tdrive:/mnt/NAS/tdrive/tdrive /auto/tdrive`
+
+`sudo mount -t nfs nashome:/raid/data/_NAS_NFS_Exports_/homes/fethome /auto/fhome`
