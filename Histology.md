@@ -1,5 +1,6 @@
 We can use fluorescent microscopes in the biology imaging facility in Barker (http://microscopy.berkeley.edu/)
 Our lab login for the computers (ie, M1 and M2 axioimager) is user: theunissenlab pass: f1nch
+I uploaded instructions here: https://github.com/theunissenlab/lab-documentation/blob/master/Microscope_axoimager_instructions.jpg
 
 We also can use a host of microscopes available in the molecular imaging center (http://crl.berkeley.edu/molecular-imaging-center/)
 
