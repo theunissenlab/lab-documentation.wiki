@@ -10,11 +10,13 @@ These servers are both physically located remotely in the colocation datacenter 
 
 #### `zdrive` details
 
+Physically located in the Colo (in Earl Warren Hall), at the bottom of Rack F10. It is connected by its network card LAN1 to port 29 of the the Gallant lab switch located in Rack F11.
+
 * SYNOLOGY 8BAY RS1219+ NAS
 * 4 16TB IronWolf Pro 7200 rpm SATA III 3.5" Internal NAS HDD
 * RAID 5
 
-Configurations
+System Configurations
 * btrfs file system
 * NFS access enabled (v4)
 * Access it through [zdrive ip]:5000
