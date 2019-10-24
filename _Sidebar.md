@@ -24,6 +24,7 @@
 * [[Pecking test computer configuration]]
 * [[Troubleshooting (pecking test)]]
 * [[Pumpkin's Sound Card]]
+* [[Preparing Stimuli | Preparing-Stimuli]]
 ### [[Electrophysiology]]
 * [[Neurophys Pipeline| Neurophysiology Pipeline]]
 * [[Ephys Hardware]]
