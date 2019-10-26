@@ -8,7 +8,7 @@
 6. `pip install -r requirements.txt`
 7. `pip install statsmodels` (because of a bug has to be installed after)
 
-_After this, use the command `source bin/activate` whenever you want to enter this python environment to run the pipeline._
+_After this, use the command `source bin/activate` whenever you want to enter this python environment to run the pipeline. Note that if you are not using virtualenv (for example is you use conda environments), you should still run the sh commands in bin/activate that set the paths correctly._
 
 ### II. Set up gdrive access
 
