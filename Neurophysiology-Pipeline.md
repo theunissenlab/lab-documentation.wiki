@@ -78,6 +78,14 @@ files associated with each session, and the start time of each session relative 
     --local-scheduler
     ```
 
+    If you are running Mac OS X, you might have to install python.app and use `pythonw` as in.
+
+    ```
+    pythonw -m luigi --module playback_categories RunSiteCategories \
+    --site-dir data/birds/GreYel3594M/sites/GreYel3594M___170919_094646
+    --local-scheduler
+    ```
+
     This will download all files, and pre-process them up to the manual spike sorting point.
 
 4. Do spike sorting! This involves cloning this project [https://github.com/theunissenlab/solid-garbanzo](https://github.com/theunissenlab/solid-garbanzo) and installing its requirements.txt file as well. Its probably best to do this in a separate python environment. You can then modify `solid-garbanzo/suss/gui/config.py` with the path to your spikes (e.g. `data/birds/GreYel3594M/sites/GreYel3594M___170919_094646/sorted_spikes`) for easier access.
