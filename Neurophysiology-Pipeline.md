@@ -10,6 +10,10 @@
 
 _After this, use the command `source bin/activate` whenever you want to enter this python environment to run the pipeline. Note that if you are not using virtualenv (for example is you use conda environments), you should still run the sh commands in bin/activate that set the paths correctly._
 
+Some comments from installing on MacOS: 
+1. the module setup.py in pipeline conflicts with other setup.py from a Conda installation and, in my version, I changed it to be called file_setup.py.  But that means that you also need to change the other python files in pipeline that `import setup` (change to `import file_setup`).
+2. To use `cmake` in Catalina you will have to install Xcode. The Xcode for Catalina is 11.0 and it installs with the command line tools that gives you system libraries version 10.15 (MacOSX10.15.sdk).  You should find this in /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/.  You will need to install version 10.13 which you can get from https://github.com/phracker/MacOSX-SDKs/releases.  Download that version put it in the same folder and create a soft link to it: `ln -s MacOSX10.13.sdk MacOSX.sdk`
+
 ### II. Set up gdrive access
 
 After environment is set up and activated, **run the following script** to set up automated gdrive access needed for the data pipeline.
