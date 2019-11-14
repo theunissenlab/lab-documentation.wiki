@@ -18,6 +18,7 @@
 * [[Histology]]
 * [[Fixatives]]
 * [[Inspections]]
+* [[Machine Shop]]
 ### [[Behavioral Conditioning]]
 * [[Webcam Notes]]
 * [[Arduino Notes]]
