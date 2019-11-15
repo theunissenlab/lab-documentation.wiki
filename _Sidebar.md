@@ -18,7 +18,7 @@
 * [[Histology]]
 * [[Fixatives]]
 * [[Inspections]]
-* [[Machine Shop]]
+* [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
 ### [[Behavioral Conditioning]]
 * [[Webcam Notes]]
 * [[Arduino Notes]]
