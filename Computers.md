@@ -4,7 +4,8 @@
 |---|---|---|---|
 | zebra  |   | data center  | Connected directly to `tdrive`; virtually connected to *finch* with IPsec. Is also the VPN gateway.  |
 | finch  |   | LKS  | Runs dhcp (assigns ip addresses to mac addresses), dns (maps domain names to ip addresses, computers on the network look up ip's using *finch*).  |
-| tdrive  |   | data center  | Data storage (13TB?) |
+| tdrive  |   | data center  | Data storage (13TB) |
+| zdrive  |   | data center  | Data storage (48TB) |
 | nashome |   | LKS  | Raid0 SSD fileserver user = ubuntu |
 | aquila  | x  | LKS  | 64GB RAM, GPU, Frederic's desk  |
 | corvus  | x  | LKS  | 64GB RAM, GPU, Kevin's desk |
@@ -86,7 +87,11 @@ You can restart the tunnel using the command `sudo ipsec restart`. The other end
 
 ## tdrive (10.0.1.203)
 
-Located in colo. Data server. How much spaces does it have?
+Located in colo. Data server.
+
+## zdrive (10.0.1.204)
+
+Located in colo. Data server.
 
 ## goats, strfinator, sirius, quaint-produce, ... (10.0.2.x)
 
