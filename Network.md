@@ -4,23 +4,9 @@
 
 ### What are `tdrive` and `zdrive`?
 
-These are our remote data servers. They are both virtually mounted at `/auto/tdrive/` on individual workstations (through `autofs` and `ldap`). `tdrive` has 13TB of space. `zdrive` was installed in late 2019 and has 48TB of space (upgradeable to 112TB).
+These are our remote data servers. They are both virtually mounted at `/auto/tdrive/` on individual workstations (through `autofs` and `ldap`). `tdrive` has 13TB of space. `zdrive` was installed in late 2019 and has 48TB of space (upgradeable to 112TB if 4 more 16TB drives are added).
 
-These servers are both physically located remotely in the colocation datacenter ("colo") located in Earl Warren Hall.
-
-#### `zdrive` details
-
-Physically located in the Colo (in Earl Warren Hall), at the bottom of Rack F10. It is connected by its network card LAN1 to port 29 of the the Gallant lab switch located in Rack F11.
-
-* SYNOLOGY 8BAY RS1219+ NAS
-* 4 16TB IronWolf Pro 7200 rpm SATA III 3.5" Internal NAS HDD
-* RAID 5
-
-System Configurations
-* btrfs file system
-* NFS access enabled (v4)
-* Access it through [zdrive ip]:5000
-* Originally configured to user: theunissen
+These servers are both physically located remotely in the colocation datacenter ("colo") located in Earl Warren Hall. [[ Access and configuration notes | Remote-Data-Drives ]]
 
 ### What is `fhome`?
 
@@ -29,7 +15,6 @@ Users home directories, physically stored on **nashome** and virtually mounted o
 # How are the remote drives (tdrive, nashome/fhome, and zdrive) mapped?
 
 zebra looks like it has the configuration (in /home/ubuntu/ldap/) that set up the automounting of these network drives. Each workstation in /etc/ldap.conf has configuration that lists `uri ldap://ldap`. Since ldap is an alias for zebra, it looks like it is somehow using the files on zebra, for example `/home/ubuntu/ldap/change_fhome.ldif`. 
-
 
 # Setting up a new computer
 
