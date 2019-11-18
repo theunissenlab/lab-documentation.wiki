@@ -92,6 +92,6 @@ Here are all the notes on how zdrive is configured for remote access. These are 
 
   * Created two rules at the top level directory (/volume1/zdrive) that allow the owner (creator) of subdirectories to have full ownership and read/write access to their own folder, and read access on all other user's folders.
 
-    * Read access for `theunissen@fet.local`
+    * Read access for `theunissen@fet.local` (everyone can read data from anyone else's directories)
 
-    * Full Control for `Owner`
+    * Full Control for `Owner` (users can do anything they want on their own subdirectories)
