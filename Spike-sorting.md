@@ -37,3 +37,9 @@ If your name isn't in the `USERS` list, add it.
 2. Go to File->Save. If you set the configuration paths correctly (Step 2), it should automatically ask you to save the file with the correct name in the right folder.
 
 Rinse and repeat
+
+## TROUBLESHOOTING
+
+If you are on Python 3.5.2, PyQt5 versions 5.11 and above will not work. (Check this by running `python --version` and `pip freeze | grep PyQt5` in the terminal).
+
+If this is the case, install an earlier of PyQt5 with this command: `pip install "PyQt5<5.11"`
