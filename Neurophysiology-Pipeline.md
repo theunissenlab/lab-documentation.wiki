@@ -98,6 +98,15 @@ files associated with each session, and the start time of each session relative 
 
 ***
 
+# TROUBLESHOOTING
+
+Often there may be errors in intermediate steps of the pipeline. It can be difficult to figure out what the problem is.
+
+* Check that the sessions.yaml file is correct. Some errors might include mistyped session names, time offsets not computed correctly.
+
+* If early in the pipeline, check that the rhd download was not interrupted and that the rhd to nix conversion was not interrupted. These steps can leave an incomplete file that looks done but has corrupted data.
+
+
 # Data Pipeline
 
 ![Data Pipeline Diagram](https://github.com/theunissenlab/lab-documentation/blob/master/pipeline-diagram.png)
