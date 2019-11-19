@@ -20,4 +20,6 @@ We keep cage cards in the colony room with lists of bird by their bands and date
 
 We are allowed to take birds to 125 and 131. IF YOU TAKE A BIRD OUT OF THE COLONY ROOM YOU HAVE FULL RESPONSIBILITIES FOR IT UNTIL YOU PUT IT BACK IN, including food, water, paper changes, cage changes, etc.
 
+[Cleaning log](https://docs.google.com/spreadsheets/d/17CkNheAgMtbNM45zSYgW9p21nP5LP6OrEAjxajSvHiQ/edit?usp=sharing) for NAF 125.
+
 ## Our animal protocol can be found by using the eprotocol pages [here](https://acuc.berkeley.edu/eprotocol.html)
