@@ -31,6 +31,8 @@
 * [[Neurophys Pipeline| Neurophysiology Pipeline]]
 * [[Ephys Hardware]]
 * [[Spike sorting | Spike-sorting]]
+### [[Office Stuff]]
+* [[Reserving LKS Rooms]]
 ### [[Post-Mortem Imaging]]
 * [[Whole Brain Clearing]]
 ### [[Software|Software]]
