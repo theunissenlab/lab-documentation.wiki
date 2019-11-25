@@ -32,7 +32,7 @@
 * [[Ephys Hardware]]
 * [[Spike sorting | Spike-sorting]]
 ### [[Office Stuff]]
-* [[Reserving LKS Rooms]]
+* [[Reserving Conference Rooms]]
 ### [[Post-Mortem Imaging]]
 * [[Whole Brain Clearing]]
 ### [[Software|Software]]
