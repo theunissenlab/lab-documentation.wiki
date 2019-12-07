@@ -1,4 +1,4 @@
-The matlab code for preparing stimuli is located [in the operant repository under pecking](https://github.com/theunissenlab/operant/tree/master/pecking).
+The matlab code for preparing stimuli is located [in the operant repository under pecking](https://github.com/theunissenlab/operant/tree/master/pecking), the file is Stim_CreatorFET.m
 
 0. Record and cut the audio into one call per wav file (make sure the wav file is 1 channel)
 
