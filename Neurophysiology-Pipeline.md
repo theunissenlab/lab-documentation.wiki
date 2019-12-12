@@ -49,7 +49,7 @@ _To run these steps, you must be authenticated for API access through google dri
 2. **Run the SiteConfig task** with the following command, that will automatically generate a yaml configuration file for the site:
 
     ```
-    luigi --module site_setup SiteConfig \
+    luigi --module file_setup SiteConfig \
     --site-dir data/birds/GreYel3594M/sites/GreYel3594M___170919_094646 \
     --local-scheduler
     ```
