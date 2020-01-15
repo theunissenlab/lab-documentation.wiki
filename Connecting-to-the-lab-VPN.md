@@ -51,6 +51,22 @@ At this point, you should have a set of files in the form of `USERNAME_keys.tar.
 
 * Hope that it works
 
+#### On Windows 10
+
+* Install OpenVPN GUI
+
+* The OpenVPN GUI menu item should be accessible from the ^ thing in the bottom right corner
+
+* Open it an import the  `config.ovpn` file
+
+* Copy/move the rest of the files from the unzipped file (the keys files) to `C:\Users\USERNAME\OpenVPN\config\config`
+
+* Turn it on by double clicking the icon and putting in your password and stuff
+
+* If it fails, you might need to (re)enable the TAP adapter. I have no idea what this means, but go to `Control Panel > Network and Internet > Network and Sharing Center > Change adapter settings` and turn on anything that looks like it might be the Tap-Windows adapter.
+
+#### Connecting to workstations
+
 Once connected to the VPN, nodes can be accessed by their hostnames (e.g. **zebra**, **goats**, **strfinator**, ...) since they will be using **finch** as their DNS server.
 
 It seems that your own computer will be assigned an ip in the range `10.10.1.x`, check for it with `ifconfig`
