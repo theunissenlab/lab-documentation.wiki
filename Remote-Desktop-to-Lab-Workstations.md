@@ -10,6 +10,8 @@ You can use TeamViewer for free, but they seem to be getting more strict with th
 
 * In terminal, type `gsettings set org.gnome.Vino require-encryption false`. _This is required to connect from Mac and Windows. It makes encryption optional, which makes it doubly important to only use this through our VPN_. 
 
+* If you get compatibility issues when connecting, try this: https://gerard.wordpress.com/2014/11/23/fix-screen-sharing-mac-os-x-ubuntu/
+
 ### Connect from Mac
 
 * Connect to VPN
