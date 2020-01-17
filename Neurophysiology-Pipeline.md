@@ -7,6 +7,7 @@
 5. `source bin/activate` (activates virtualenv and sets path correctly)
 6. `pip install -r requirements.txt`
 7. `pip install statsmodels` (because of a bug has to be installed after)
+8.  You also will need the spike sorting code in solid-garbazo (suss). In your Code folder: `git clone git@github.com:theunissenlab/solid-garbanzo.git`.  Them make a soft link to that folder from songephys (that is the way the PYTHONPATH is set up in `activate`). If you are in songephys you can type: `ln -s ~/Code/solid-garbanzo solid-garbanzo`.
 
 _After this, use the command `source bin/activate` whenever you want to enter this python environment to run the pipeline. Note that if you are not using virtualenv (for example is you use conda environments), you should still run the sh commands in bin/activate that set the paths correctly._
 
