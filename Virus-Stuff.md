@@ -1,3 +1,5 @@
+Spreadsheet of our viruses and tracers: https://docs.google.com/spreadsheets/d/1IoHLA1Vx5mFDU2Qdr84U-NRE-BnXGhTsIZTp1CRBKiQ/edit?usp=sharing
+
 We only work with AAVs without dangerous transgenes, they are considered harmless and thus are BSL 1. This designation could change in the future, let's hope it doesn't. In general we autoclave our virus waste, but see clean-up procedures below.
 
 We still have to have a Biosafety Use Authorization for working with AAVs, but we're basically at the lowest risk. We do have annual inspections (I think). Chips is the lady to talk to, she is very nice. https://ehs.berkeley.edu/biosafety/how-do-i-get-or-renew-bua
