@@ -16,7 +16,7 @@
 
 1. You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. This includes but is not limited to:
 
-Lab Safety Fundamentals
+    -Lab Safety Fundamentals
 
 Hazardous Waste Program
 
