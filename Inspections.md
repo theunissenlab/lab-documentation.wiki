@@ -1,6 +1,7 @@
 There are multiple inspections per year, from multiple agencies. There are the OLAC/IACUC and AAALAC inspections, the BUA inspection, and the EH&S inspections.
 
-## EH&S inspection is the general lab safety stuff. Includes making sure everyone is up to date on trainings, that the lab roster is current, and that proper safety signs are posted, among other things. 
+## EH&S inspection is the general lab safety stuff. 
+Includes making sure everyone is up to date on trainings, that the lab roster is current, and that proper safety signs are posted, among other things. 
 List of safety courses you must take:
 Things get added, and some courses have to be repeated yearly. Some are online and some are in  person. Courses are accessed from the University of California Learning Center. The list and status of all laboratory personnel is accessed from the EH&S website, Labs@Berkeley roster tool. 
 Includes: 
