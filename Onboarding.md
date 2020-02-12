@@ -18,15 +18,15 @@
 
     -Lab Safety Fundamentals
 
-Hazardous Waste Program
+    -Hazardous Waste Program
 
-Spill Response
+    -Spill Response
 
-Workplace Safety Program (EH&S 502)
+    -Workplace Safety Program (EH&S 502)
 
-Biosafety 201 (if working with viruses)
+    -Biosafety 201 (if working with viruses)
 
-Something about hackers
+    -Something about hackers
 
 ### Wetlab only
 
