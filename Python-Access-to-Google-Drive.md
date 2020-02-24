@@ -22,7 +22,7 @@ In your project folder (where you will run your python code from), create the fo
 
 The first two should be empty. The third should look like this:
 
-```
+```yaml
 client_config_backend: settings
 client_config:
   client_id:
@@ -66,13 +66,13 @@ The downloaded file has all authentication information of your application.
 
 Create *quickstart.py* file and copy and paste the following code.
 
-.. code-block:: python
+```python
 
     from pydrive.auth import GoogleAuth
     
     gauth = GoogleAuth()
     gauth.LocalWebserverAuth() # Creates local webserver and auto handles authentication.
-
+```
 
 ## Almost done
 
@@ -80,7 +80,7 @@ Okay, so the above should have created a browser window, and the settings file s
 
 Now, in python you can create a drive object with
 
-```
+```python
 from pydrive.auth import GoogleAuth
 from pydrive.drive import GoogleDrive
 
