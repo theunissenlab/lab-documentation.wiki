@@ -6,12 +6,15 @@
 * [[Adding a new computer|Network-Summary#setting-up-a-new-computer]]
 * [[Adding a new user|Network-Summary#setting-up-a-new-user]]
 * [[Remote Data Drives (zdrive, tdrive) | Remote-Data-Drives ]]
-* [[Setting up and connecting to VPN|Connecting-to-the-lab-VPN]]
-* [[Remote Desktop|Remote-Desktop-to-Lab-Workstations]]
-* [[Remote Data/Drive Mounting|Remote-Data-Access]]
 * [[Connecting from savio|Using-Savio#accessing-the-lab-network-from-savio]]
 * [[Computers in NAF| Computers#computers-in-naf]]
 * [[Printer| Printer]]
+
+### [[Working Remotely]]
+* [[Setting up and connecting to VPN|Connecting-to-the-lab-VPN]]
+* [[Remote Desktop|Remote-Desktop-to-Lab-Workstations]]
+* [[Remote Data/Drive Mounting for Data Access|Remote-Data-Access]]
+
 ### [[Wetlab Stuff]]
 * [[Bird Care]]
 * [[OLAC Services]]
