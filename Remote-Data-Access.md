@@ -19,3 +19,14 @@ This will mount it and allow you to get any files accessible to <USERNAME>@zebra
 ### Unmounting
 
 To unmount use `umount -f zdrive`
+
+## Ubuntu
+
+Mounting remotely on ubuntu is similar to the intructions for OSX.
+
+* Install sshfs: `sudo apt install sshfs`
+
+* Make a local location to mount, e.g.: `mkdir /auto/zdrive`
+
+* While connected to the VPN, `sudo sshfs -o allow_other,IdentityFile=/home/kevin/.ssh/id_rsa <USERNAME>@<HOSTNAME>:/auto/zdrive/ /auto/zdrive` where <USERNAME> is your username on the lab network and <HOSTNAME> is one of the lab workstations, e.g. aquila. If you do not have VPN access for some reason, you can use the public ip of zebra instead: 169.229.219.171.
+
