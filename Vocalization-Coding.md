@@ -5,7 +5,12 @@ Mount our data drive (https://github.com/theunissenlab/lab-documentation/wiki/Re
 1. Connect to VPN
 2. In Terminal,
 
-`sudo sshfs -o allow_other,defer_permissions,noappledouble apurva@aquila:/auto/zdrive /Users/apurva/zdrive`
+`sudo sshfs -o allow_other,defer_permissions,noappledouble,noapplexattr apurva@aquila:/auto/zdrive /Users/apurva/zdrive`
+
+Unmount with 
+
+`sudo umount -f /Users/apurva/zdrive`
+
 
 ## Run GUI
 
