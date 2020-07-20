@@ -12,7 +12,7 @@ You can mount zdrive locally on OSX via any of the workstations if you can conne
 
 * Make a folder to mount: `mkdir zdrive`
 
-* Run `sudo sshfs -o allow_other,defer_permissions,IdentityFile=/Users/<USERNAME>/.ssh/id_rsa <USERNAME>@169.229.219.171:/auto/zdrive zdrive` where zdrive is the local folder you want the mount to be on. Note you have to spell out the ip because running this on sudo uses sudo’s sshconfig which dosnt have all of your local defs. Also change `/Users/<USERNAME/.ssh/id_rsa` to wherever your id_rsa is. (You cant use `~` because sudo has a different `~` than you do.)
+* Run `sudo sshfs -o allow_other,defer_permissions,noapplexattr,noappledouble,IdentityFile=/Users/<USERNAME>/.ssh/id_rsa <USERNAME>@169.229.219.171:/auto/zdrive zdrive` where zdrive is the local folder you want the mount to be on. Note you have to spell out the ip because running this on sudo uses sudo’s sshconfig which dosnt have all of your local defs. Also change `/Users/<USERNAME/.ssh/id_rsa` to wherever your id_rsa is. (You cant use `~` because sudo has a different `~` than you do.)
 
 This will mount it and allow you to get any files accessible to <USERNAME>@zebra user all files created locally then will get permissions as if <USERNAME>@zebra created them. If you have your vpn set up you can obviously do this with any accessible server and drive (can replace zebra's IP above with your preferred host name).
 
