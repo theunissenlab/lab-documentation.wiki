@@ -6,6 +6,6 @@ A set of keys for the field station include a Gate Key (that also unlocks the ma
 
 Drive on grizzly peak past the national labs, the field station will be a gate on the right. There is also a gate off of the fire trail (imaged at the bottom left below)
 
-![map of field station](https://imgur.com/8qJ1SUo)
+![map of field station](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/map.png)
 
 Pin in image is at 37.882923 -122.240429
