@@ -42,6 +42,7 @@
 ### [[Post-Mortem Imaging]]
 * [[Whole Brain Clearing]]
 ### [[Software|Software]]
+* [[ Useful guides | Useful-guides ]]
 * [Lab Google Drive](https://github.com/theunissenlab/lab-documentation/wiki/Google-Drive)
 * [[ Python Access to Google Drive | Python-Access-to-Google-Drive ]]
 * [[ Make computer go faster | Make-computer-go-faster ]]
