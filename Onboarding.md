@@ -14,7 +14,7 @@
 
 1. Other lab related documentation can be found in [[google drive|Google-Drive]]. You'll probably need to be given access to these as well.
 
-1. You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Many of these may or may not be available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4) This includes but is not limited to:
+1. You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Most of these are available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4) This includes but is not limited to:
 
     -Lab Safety Fundamentals
 
