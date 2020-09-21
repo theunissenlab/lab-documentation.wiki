@@ -10,16 +10,18 @@ Someone from the lab should check on the birds every other day or so to make sur
 
 We also keep notes of all the breeding ourselves, which is a fair amount of work. We keep the notes two google docs ([nest database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc) and [colony database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc)- available on the lab's google drives [here](https://github.com/theunissenlab/lab-documentation/wiki/Google-Drive)).
 
-We are trying to keep our big cages limited to between 10 and 20 birds. You can try to [transfer birds](https://www.olac.berkeley.edu/transfer-request) to someone else if they want them, or you might have to euthanize extra animals. 
+We are trying to keep our big cages limited to between 10 and 20 birds. To maintain the proper number of birds we often remove eggs from nests so we don't have too many babies. If we don't do this, and we aren't using the birds fast enough, then we can try to [transfer birds](https://www.olac.berkeley.edu/transfer-request) to someone else if they want them, or we might have to euthanize extra animals, but hopefully not very often. 
 
 ## Cage Cards
 
-We keep cage cards in the colony room with lists of bird by their bands and dates of birth. This is easiest when the [colony database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc) is up to date, the tab "Cage Cards" should provide an up to date list of birds in each cage sorted by male/female with their dates of birth. This can be copy pasted, printed, and attached to a card to post on each cage.
+We keep cage cards in the colony room with lists of bird by their bands and dates of birth. This is easiest when the [colony database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc) is up to date, the tab "Cage Cards" should provide an up to date list of birds in each cage sorted by male/female with their dates of birth. This can be copy pasted, printed, and attached to a card to post on each cage. This should be done whenever the cards are no longer up to date, probably approximately monthly.
 
 ## Other Rooms
 
 We are allowed to take birds to 125 and 131. IF YOU TAKE A BIRD OUT OF THE COLONY ROOM YOU HAVE FULL RESPONSIBILITIES FOR IT UNTIL YOU PUT IT BACK IN, including food, water, paper changes, cage changes, etc.
 
 [Cleaning log](https://docs.google.com/spreadsheets/d/17CkNheAgMtbNM45zSYgW9p21nP5LP6OrEAjxajSvHiQ/edit?usp=sharing) for NAF 125.
+
+## We now have canaries at the field station in building 6A. 
 
 ## Our animal protocol can be found by using the eprotocol pages [here](https://acuc.berkeley.edu/eprotocol.html)
