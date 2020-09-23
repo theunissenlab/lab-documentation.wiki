@@ -51,6 +51,6 @@ After running this command it will tell you what number the server is being run 
 
 ## 3 Connecting to the server
 
-Now the vncserver is running on port `5900 + <vncnumber>` which is usually `5901` or `5902` on your local machine. To access this from the outside world, we need to have it over an encrypted port which is available to the outside world. To do this, in a different terminal ssh to zebra 
+Now the vncserver is running on port `5900 + <vncnumber>` which is usually `5901` or `5902` on your local machine. To access this from the outside world, you need to connect to vpn, then use a vncviewer to open the desktop. On mac, simply open finder, then press `Cmd+K` and type `vnc://<server_ip>:<port_number>` where `<port_number>` is `5900 + <vncnumber>`
 
 
