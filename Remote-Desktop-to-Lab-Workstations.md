@@ -12,6 +12,8 @@ You can use TeamViewer for free, but they seem to be getting more strict with th
 
 * If you get compatibility issues when connecting, try this: https://gerard.wordpress.com/2014/11/23/fix-screen-sharing-mac-os-x-ubuntu/
 
+* If you are still getting issues, set up remote desktop using [Xtightvnc by following the instructions here](https://github.com/theunissenlab/lab-documentation/wiki/vnc-remote-desktop-server-working), then add a port to the commands below (5900->5910 depending on your vncport)
+
 ### Connect from Mac
 
 * Connect to VPN
