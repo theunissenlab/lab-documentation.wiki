@@ -27,15 +27,28 @@ Now we will make another, first open the startup script with vim (or some other 
 make the contents of the file:
 
 ```
-~/.vnc/xstartup
 #!/bin/bash
+# Look 1: xfce4, basic blue look
 xrdb $HOME/.Xresources
+export XDG_CONFIG_DIRS=/etc/xdg
 unset SESSION_MANAGER
 unset DBUS_SESSION_BUS_ADDRESS
 startxfce4 &
+
+## Look 2: gnome, a bit more complex
+#[ -x /etc/vnc/xstartup ] && exec /etc/vnc/xstartup
+#[ -r $HOME/.Xresources ] && xrdb $HOME/.Xresources
+#xsetroot -solid grey
+#vncconfig -iconic &
+#x-terminal-emulator -geometry 80x24+10+10 -ls -title "$VNCDESKTOP Desktop" &
+#x-window-manager &
+#gnome-panel &
+#gnome-settings-daemon &
+#metacity &
+#nautilus &
 ```
 
-The first command checks with the servers `.Xresources` file where you can change stuff like terminal color or whatever you want. This may not exist, to ensure it exists, run the following command:
+There are two looks availabe, Look 1, a simple xfce look. Not resource hungry and optimized for remote connection. Look 2 is a gnome look, closer to the unity desktop that we have standard on the computers in lab, at the cost of more resources.
 
 `touch ~/.Xresources`
 
