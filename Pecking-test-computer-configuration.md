@@ -53,6 +53,12 @@ All the Pecking_test folder is entirely synced also using insync with tdrive: ``
 
 # Audio Config
 
+To check all devices that can work as sound cards type  ```cat /proc/asound/cards```
+To check the usb devices type ```lsusb```
+
+You should see the sound card in both of these and you can use that information to edit the two files below as needed.
+To test the sound you can use: ```aplay - D speaker0 ~/test_song.wav```
+
 ## /etc/udev/rules.d/analog_audio.rules 
 ```
 KERNELS=="card[0-9]*", SUBSYSTEMS=="sound", ATTRS{id}=="PCH", ATTR{id}="Analog"
@@ -97,7 +103,7 @@ pcm.speaker1 {
 }
 ```
 
-Alsa is software that manages audio interfaces in linux. The above configuration creates three virtual devices: `split`, which is a two channel device mirroring the device named `Analog` which we configured with `udev`, and `speaker0` and `speaker1`, which represent the left and right channels of `split`. We can now play audio out of the left and right channels independently by playing sound to `speaker0` and `speaker1`, respectively.
+Alsa is software that manages audio interfaces in linux. The above configuration creates three virtual devices: `split`, which is a two channel device mirroring the device named `Analog` which we configured with `udev`, and `speaker0` and `speaker1`, which represent the left and right channels of `split`. We can now play audio out of the left and right channels independently by playing sound to `speaker0` and `speaker1`, respectively.  You might have to change the name of the device `Analog` if it does not match what you find out typing ```lsusb``` and ```cat /proc/asound/cards```
 
 ## Amplifier
 
