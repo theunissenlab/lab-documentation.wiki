@@ -2,6 +2,8 @@ Google Drive's web interface sucks and is terrible for uploading/downloading/bro
 
 You may find it easier to access google drive through Python. To do this, we will use pydrive, which lets you use python objects and functions. However, the way to get this set up is very annoying (setting up authentication). I will describe how to get this set up (tutorial good as of Jun 2019).
 
+**[Go here for a potentially streamlined version of the setup](https://github.com/theunissenlab/gdrive_python)**
+
 1. Install pydrive (lets you make requests to google API through python)
 3. Create local settings and credentials files (so you do not have to repeatedly give access whenever you run your code)
 2. Create Google API Credentials (your "app" that will access your drive data)
