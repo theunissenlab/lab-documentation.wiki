@@ -129,3 +129,11 @@ In each of the tags (ca, crt, key, tls-auth), fill in the corresponding keys fou
 Once connected to the VPN, nodes can be accessed by their hostnames (e.g. **zebra**, **goats**, **strfinator**, ...) since they will be using **finch** as their DNS server.
 
 It seems that your own computer will be assigned an ip in the range `10.10.1.x`, check for it with `ifconfig`
+
+### Further VPN Management
+
+#### Revoking a user's keys
+
+If someone's laptop or device used to connect to the VPN is lost or stolen, any VPN keys used on that device should be revoked and new ones generated (see above). Lists of revoked keys appear on zebra in (don't edit this yourself unless you know what you're doing) `~/easy-rsa/pki/index.txt`.
+
+In order to revoke a key, connect to *zebra* as user "ubuntu" (`ssh ubuntu@169.229.219.171`). Once connected, go to the `easy-rsa` directory and run `./easyrsa revoke KEYNAME`, where `KEYNAME` corresponds to the `USERNAME` used when generating the keys above. 
