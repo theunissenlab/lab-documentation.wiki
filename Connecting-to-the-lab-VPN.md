@@ -30,11 +30,14 @@ Send these keys over to the user, who will use them to set up their VPN access.
 At this point, you should have a set of files in the form of `USERNAME_keys.tar.gz`. First, copy this to the directory you want to keep them in (I keep them in my `~/.ssh/` directory), and unzip the file. It should contain 5 files:
 
 ```
-ca_zebra.fet.berkeley.edu
-ca_zebra.fet.berkeley.edu
-ca_zebra.fet.berkeley.edu
-ca_zebra.fet.berkeley.edu
+ca_zebra.fet.berkeley.edu.crt
+client_zebra.fet.berkeley.edu.crt
+client_zebra.fet.berkeley.edu.key
+ta_zebra.fet.berkeley.edu.key
+config.ovpn
+```
 
+You will need to edit the config.ovpn file if you are going to connect through mobile device (see below).
 
 #### On Mac
 
@@ -76,7 +79,53 @@ ca_zebra.fet.berkeley.edu
 
 # Install OpenVPN App
 
-# The config.ovpn file points to the other four files 
+# The config.ovpn file references the other four files. This doesn't work for mobile where you need to include all the information required in just the config file. Follow the inlining instructions below
+
+* Finally, transfer the edited config.ovpn file securely to your mobile device. On iOS this can be done by uploading it to iCloud or by using iTunes syncing.
+
+* Locate this file on your mobile device and open it with openvpn. Enter the username and password as normal, and now you can connect to the VPN!
+
+##### Inlining the config.ovpn file
+
+Open the 5 files in a text editor and go to config.ovpn. You will be replacing the lines 
+
+```
+ca ca_zebra.fet.berkeley.edu.crt
+cert client_zebra.fet.berkeley.edu.crt
+key client_zebra.fet.berkeley.edu.key
+tls-auth ta_zebra.fet.berkeley.edu.key 1
+```
+
+with
+
+```
+<ca>
+-----BEGIN CERTIFICATE-----
+(paste key in ca_zebra.fet.berkeley.edu.crt)
+-----END CERTIFICATE-----
+</ca>
+<cert>
+-----BEGIN CERTIFICATE-----
+(paste key in client_zebra.fet.berkeley.edu.crt)
+-----END CERTIFICATE-----
+</cert>
+<key>
+-----BEGIN ENCRYPTED PRIVATE KEY-----
+(paste key in client_zebra.fet.berkeley.edu.key)
+-----END ENCRYPTED PRIVATE KEY-----
+</key>
+<tls-auth>
+-----BEGIN OpenVPN Static key V1-----
+(paste key in ta_zebra.fet.berkeley.edu.key)
+-----END OpenVPN Static key V1-----
+</tls-auth>
+key-direction 1
+```
+
+In each of the tags (ca, crt, key, tls-auth), fill in the corresponding keys found in the corresponding file.
+
+
+
 
 
 #### Connecting to workstations
