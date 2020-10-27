@@ -27,7 +27,14 @@ Send these keys over to the user, who will use them to set up their VPN access.
 
 ## Setting up vpn configuration
 
-At this point, you should have a set of files in the form of `USERNAME_keys.tar.gz`. First, copy this to the directory you want to keep them in (I keep them in my `~/.ssh/` directory), and unzip the file.
+At this point, you should have a set of files in the form of `USERNAME_keys.tar.gz`. First, copy this to the directory you want to keep them in (I keep them in my `~/.ssh/` directory), and unzip the file. It should contain 5 files:
+
+```
+ca_zebra.fet.berkeley.edu
+ca_zebra.fet.berkeley.edu
+ca_zebra.fet.berkeley.edu
+ca_zebra.fet.berkeley.edu
+
 
 #### On Mac
 
@@ -64,6 +71,13 @@ At this point, you should have a set of files in the form of `USERNAME_keys.tar.
 * Turn it on by double clicking the icon and putting in your password and stuff
 
 * If it fails, you might need to (re)enable the TAP adapter. I have no idea what this means, but go to `Control Panel > Network and Internet > Network and Sharing Center > Change adapter settings` and turn on anything that looks like it might be the Tap-Windows adapter.
+
+#### On iOS or Android
+
+# Install OpenVPN App
+
+# The config.ovpn file points to the other four files 
+
 
 #### Connecting to workstations
 
