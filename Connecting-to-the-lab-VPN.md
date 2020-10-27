@@ -126,7 +126,7 @@ In each of the tags (ca, crt, key, tls-auth), fill in the corresponding keys fou
 
 #### Connecting to workstations
 
-Once connected to the VPN, nodes can be accessed by their hostnames (e.g. **zebra**, **goats**, **strfinator**, ...) since they will be using **finch** as their DNS server.
+Once connected to the VPN, nodes can be accessed by their hostnames (e.g. **zebra**, **goats**, **strfinator**, ...) since they will be using **finch** as their DNS server. This might not work on Windows 10 (I don't know why) unless you do the full dns of the form **hostname.fet.berkeley.edu**, for example **corvus.fet.berkeley.edu**.
 
 It seems that your own computer will be assigned an ip in the range `10.10.1.x`, check for it with `ifconfig`
 
