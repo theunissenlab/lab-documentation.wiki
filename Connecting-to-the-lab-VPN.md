@@ -77,9 +77,9 @@ You will need to edit the config.ovpn file if you are going to connect through m
 
 #### On iOS or Android
 
-# Install OpenVPN App
+* Install OpenVPN App
 
-# The config.ovpn file references the other four files. This doesn't work for mobile where you need to include all the information required in just the config file. Follow the inlining instructions below
+* The config.ovpn file references the other four files. This doesn't work for mobile where you need to include all the information required in just the config file. Follow the inlining instructions below
 
 * Finally, transfer the edited config.ovpn file securely to your mobile device. On iOS this can be done by uploading it to iCloud or by using iTunes syncing.
 
