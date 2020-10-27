@@ -122,11 +122,7 @@ with
 key-direction 1
 ```
 
-In each of the tags (ca, crt, key, tls-auth), fill in the corresponding keys found in the corresponding file.
-
-
-
-
+In each of the tags (ca, crt, key, tls-auth), fill in the corresponding keys found in the corresponding file. Don't miss the `key-direction 1` line at the bottom, and make sure you didn't accidentally delete the line `auth-user-pass` at the end
 
 #### Connecting to workstations
 
