@@ -59,7 +59,7 @@ IOError: close() called during concurrent operation on the same file object.
 
 We have yet to figure this out, but for now we just should take note that it happened and restart the pecking test.
 
-Another error results in the key getting stuck on, the pecking test crashing. It looks like this:
+Another error results in the key getting stuck on and the pecking test crashing (identified Oct 2020). We haven't solved why but it looks like this:
 
 ```
 ALSA lib pcm_dmix.c:1029:(snd_pcm_dmix_open) unable to open slave
@@ -81,16 +81,6 @@ TypeError: 'tuple' object is not callableALSA lib pcm_dmix.c:1029:(snd_pcm_dmix_
   File "_ctypes/callbacks.c", line 315, in 'calling callback function'
 TypeError: 'tuple' object is not callable
 "
-ALSA lib pcm_dmix.c:1029:(snd_pcm_dmix_open) unable to open slave
-"2020-10-28 11:01:41,135","ERROR","Unhandled exception: Traceback (most recent call last):
-  File "_ctypes/callbacks.c", line 315, in 'calling callback function'
-TypeError: 'tuple' object is not callable
-"
-ALSA lib pcm_dmix.c:1029:(snd_pcm_dmix_open) unable to open slave
-"2020-10-28 11:01:41,146","INFO","Trial 24 - 11:01:41 - Unrewarded - /home/fet/stimuli/shaping_songID/box5/nonreward/Track5long.wav"
-"2020-10-28 11:01:41,147","ERROR","Unhandled exception: Traceback (most recent call last):
-  File "_ctypes/callbacks.c", line 315, in 'calling callback function'
-TypeError: 'tuple' object is not callable
 ```
 
 We don't know what causes this right now either. But you need to find and kill the pecking_test process that froze. Double check that the file `/etc/asound.conf` matches [this asound.conf](https://github.com/theunissenlab/lab-documentation/wiki/Pecking-test-computer-configuration#etcasoundconf). If it doesn't (most likely the line that says `channels 1` should be `channels 2`), make that change and then restart alsa with
