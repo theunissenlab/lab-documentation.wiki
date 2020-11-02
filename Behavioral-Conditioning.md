@@ -1,3 +1,5 @@
+For troubleshooting go here: https://github.com/theunissenlab/lab-documentation/wiki/Troubleshooting-(pecking-test)
+
 Our lab has developed a set of conditioning protocols that work very well. Check out Julie's papers, such as [this one](https://www.ncbi.nlm.nih.gov/pubmed/30279497).
 
 The documentation was mostly stored on the Theunissen Lab google drive  (+spa FET lab one), which can be accessed [in the fet-lab google drive/Pecking_test](https://drive.google.com/drive/folders/0B311I0GI0RNPVFFOWmFzT0M0elk?usp=sharing) in a series of docs, but we are in the process of moving everything to this wiki. The old basic how-to doc is [this one](https://docs.google.com/document/d/1Y8LoRRMVmlmyogwoNkdUpcGMJc_ZwLDHiJvbEAQT7zE/edit?usp=sharing).
