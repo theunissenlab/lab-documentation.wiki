@@ -25,6 +25,7 @@ OSError: [Errno 17] File exists
 ```
 This means that the link to the subject directory (I think that’s the one) already exists.  The program makes and deletes that link everytime but sometimes the link remains and won't get deleted. You just need to delete the link and it should be fine afterwards. 
 The path will be something like: /home/fet/data/XXXGre0007M/280920 (the folder name should be today's date)
+You can type ls -l in the home directory and this should show the folders.
 
 ## Pecking test crashing
 
