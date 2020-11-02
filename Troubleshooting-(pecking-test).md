@@ -13,6 +13,19 @@ This can happen when the program runs but sound doesn't come out. It is not clea
 4. Check /etc/asound.conf, it should be referencing a device at hw:2,0. Sometimes this can be changed automatically I think.
 When the computers get restarted sometimes the devices get assigned hw:1,0 instead of hw:2,0. I can't currently remember how to find out where they are assigned, but you can try changing asound.conf to see if it fixes it.
 
+## Pecking test crashing upon start with this error:
+```
+  File "/home/fet/scripts/pecking_test", line 176, in <module>
+    args.func(args)
+  File "/home/fet/scripts/pecking_test", line 15, in run
+    run_pecking_test(args)
+  File "/home/fet/python_path/pyoperant/tlab/pecking_test.py", line 330, in run_pecking_test
+    os.symlink(parameters["experiment_path"], data_link)
+OSError: [Errno 17] File exists
+```
+This means that the link to the subject directory (I think that’s the one) already exists.  The program makes and deletes that link everytime but sometimes the link remains and won't get deleted. You just need to delete the link and it should be fine afterwards. 
+The path will be something like: /home/fet/data/XXXGre0007M/280920 (the folder name should be today's date)
+
 ## Pecking test crashing
 
 We commonly see this error, which crashes the pecking test and must be manually restarted:
