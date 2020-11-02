@@ -11,6 +11,7 @@ This can happen when the program runs but sound doesn't come out. It is not clea
 3. Programs to investigate and reboot or even reinstall: alsa, pulseaudio, udev
 
 4. Check /etc/asound.conf, it should be referencing a device at hw:2,0. Sometimes this can be changed automatically I think.
+When the computers get restarted sometimes the devices get assigned hw:1,0 instead of hw:2,0. I can't currently remember how to find out where they are assigned, but you can try changing asound.conf to see if it fixes it.
 
 ## Pecking test crashing
 
