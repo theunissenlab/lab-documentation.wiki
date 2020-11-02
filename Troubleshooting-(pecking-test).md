@@ -110,5 +110,8 @@ $ sudo /etc/init.d/alsa-utils stop
 $ sudo alsa force-reload
 $ sudo /etc/init.d/alsa-utils start 
 ```
+
+If force-reload isn't reloading everything you may want to try unplugging and replugging the sound card, this has worked in the past.
+
 ## Missed pecks and double pecks
 Right now double pecks should be removed during data analysis by identifying peck events that occur too closely in time (less than 200ms might be a good threshold). 
