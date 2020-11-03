@@ -2,6 +2,16 @@
 ### [[Home | Home]]
 ### [[ Onboarding | Onboarding]]
 
+### General
+
+  <details>
+  <summary>Office Stuff (Reserving rooms, reimbursements, ...)</summary>
+
+  * [[Office stuff (placeholder) | Office Stuff]]
+  * [[Reimbursements and BearBuy|Reimbursements and BearBuy]]
+  * [[Reserving Conference Rooms]]
+  </details>
+
 ### Dry lab
 
   <details>
@@ -62,8 +72,7 @@
 * [[Neurophys Pipeline| Neurophysiology Pipeline]]
 * [[Ephys Hardware]]
 * [[Spike sorting | Spike-sorting]]
-### [[Office Stuff]]
-* [[Reserving Conference Rooms]]
+
 ### [[Post-Mortem Imaging]]
 * [[Whole Brain Clearing]]
 ### [[Software|Software]]
@@ -71,7 +80,6 @@
 * [[ Make computer go faster | Make-computer-go-faster ]]
 * [[ Windows Python Setup | Windows-Python-Setup ]]
 
-### [[Reimbursements and BearBuy|Reimbursements and BearBuy]]
 ### [[Contacts|Contacts]]
 
 ***
