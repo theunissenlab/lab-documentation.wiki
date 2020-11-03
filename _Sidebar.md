@@ -26,11 +26,17 @@
   </details>
 
   <details>
+  <summary>Data storage and access</summary>
+
+  * [[ Read this first (zdrive and tdrive) ]]
+  * [[Shared Google Drive | Google-Drive  ]]
+  * [[ Python functions to access Google Drive | Python-Access-to-Google-Drive ]]
+  </details>
+  <details>
   <summary>Computing</summary>
 
   * [[Set up Python | ]]
   * [[Set up MATLAB | ]]
-  * [[ Python functions to access Google Drive | Python-Access-to-Google-Drive ]]
   * [[Using savio (computing cluster) | Using-Savio ]]
   * [[Connecting to our network from savio|Using-Savio#accessing-the-lab-network-from-savio]]
   </details>
@@ -48,7 +54,7 @@
   <summary>Other Services</summary>
 
   * [[Slack | ]]
-  * [[Shared Google Drive | Google-Drive  ]]
+
 
   </details>
 
