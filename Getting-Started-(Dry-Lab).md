@@ -8,8 +8,7 @@ Make sure you do everything in [onboarding](Onboarding) first to have your lab u
 
 2. [Set up SSH](Network-Admin#generate-ssh-keys)
 
-3. [Connecting to a workstation]()
-    - via SSH, remote desktop, or Jupyter Lab
+3. Connect to a workstation via [SSH](), [remote desktop](), or [Jupyter Lab]().
 
 
 ## Working on a project in Python
