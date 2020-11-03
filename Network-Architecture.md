@@ -6,11 +6,11 @@ Important features of our lab network:
 
 2. Centralized home directories `/auto/fhome/`, so they are accessible from any workstation
 
-3. [Shared storage drives]() with large capacity, *tdrive* (13TB) and *zdrive* (48TB), that are [automatically mounted]() on each workstation at (`/auto/tdrive` and `/auto/zdrive`)
+3. [Shared storage drives]() with large capacity, *tdrive* (13TB) and *zdrive* (48TB), that are [automatically mounted](Network-Admin#i-cant-see-the-shared-data-drives) on each workstation at (`/auto/tdrive` and `/auto/zdrive`)
 
-4. A [VPN server]() so that you can access lab computers and data while you are working from home
+4. A [VPN server](VPN) so that you can access lab computers and data while you are working from home
 
-5. An [internal DNS service]() so that workstations and servers on the lab network can be addressed by their hostnames (e.g. *zdrive*, *tdrive*, *zebra*, *finch*, *strfinator*, *corvus*, *aquila*, *tucana*, ...)
+5. An [internal DNS service](Network-Architecture#dns-server-bind9) so that workstations and servers on the lab network can be addressed by their hostnames (e.g. *zdrive*, *tdrive*, *zebra*, *finch*, *strfinator*, *corvus*, *aquila*, *tucana*, ...)
 
 Instructions for how to do administrative tasks or troubleshooting can be found on the [Network Administration](Network-Admin) page.
 
@@ -75,7 +75,7 @@ TODO: Copy activate-netlogin.sh to the main wiki repository.
 
 ##### Connecting to zebra
 
-Connect to *zebra* by SSH with user:ubuntu. [Your ssh key should be added to *zebra*'s authorized keys]().
+Connect to *zebra* by SSH with user:ubuntu. [Your ssh key should be added to *zebra*'s authorized keys](Network-Admin#adding-a-ssh-key-to-a-hosts-authorized-keys).
 
 ### finch (10.0.2.1)
 
@@ -90,7 +90,7 @@ Virtual connection between *zebra* and *finch*
 
 ##### Connecting to finch
 
-Connect to *finch* by SSH with user:ubuntu. [Your ssh key should be added to *finch*'s authorized keys]().
+Connect to *finch* by SSH with user:ubuntu. [Your ssh key should be added to *finch*'s authorized keys](Network-Admin#adding-a-ssh-key-to-a-hosts-authorized-keys).
  As of Nov 2020 I don't know whose keys are authorized, so its possible we don't know how to connect.
 
 ### nashome (10.0.2.3)
@@ -176,7 +176,7 @@ Here are all the notes on how zdrive is configured for remote access. These are 
 
 ##### Shared drive automounting (`autofs-ldap`)
 
-Our workstations automatically moutn directories by looking to the configured ldap server (defined in `/etc/ldap.conf`). The ldap server *ldap* currently point sto 10.0.1.11 which is *zebra*.
+Our workstations automatically mount directories by looking to the configured ldap server (defined in `/etc/ldap.conf`). The ldap server *ldap* currently points to 10.0.1.11 which is *zebra*. [See Troubleshooting for how to manually mount these drives](Network-Admin#i-cant-see-the-shared-data-drives).
 
 ##### Connecting to a workstation
 
