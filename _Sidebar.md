@@ -3,18 +3,18 @@
 ### [[ Onboarding | Onboarding]]
 
 ### Dry Lab
-* [[Getting Started | Getting-Started-(Dry-Lab) ]]
+* [[Getting started | Getting-Started-(Dry-Lab) ]]
 * [[Adding a new user|Network-Admin#adding-a-new-user-account]]
 * [[Adding a new computer|Network-Admin#set-up-a-new-workstation]]
 * [[Network Administration (IT) Instructions | Network-Admin]]
 * [[Network Documentation | Network-Architecture]]
-* [[Connecting from savio|Using-Savio#accessing-the-lab-network-from-savio]]
-***
 
-### [[Working Remotely]]
-* [[Setting up and connecting to VPN|Connecting-to-the-lab-VPN]]
-* [[Remote Desktop|Remote-Desktop-to-Lab-Workstations]]
-* [[Remote Data/Drive Mounting for Data Access|Remote-Data-Access]]
+### Computing
+* [[Connecting from savio|Using-Savio#accessing-the-lab-network-from-savio]]
+
+### Working Remotely
+* [[Remote desktop|Remote-Desktop-to-Lab-Workstations]]
+* [[Mounting shared drives|Remote-Data-Access]]
 
 ### [[Wetlab Stuff]]
 * [[Bird Care]]
@@ -60,3 +60,4 @@ Old pages:
 ### [[Network Summary|Network-Summary]]
 * [[Computers in NAF| Computers#computers-in-naf]]
 * [[Printer| Printer]]
+* [[Setting up and connecting to VPN|Connecting-to-the-lab-VPN]]
