@@ -2,9 +2,10 @@
 ### [[Home | Home]]
 ### [[ Onboarding | Onboarding]]
 
+### Dry lab
 
   <details>
-  <summary>Dry Lab </summary>
+  <summary>Getting connected to the lab network</summary>
 
   * [[Getting started | Getting-Started-(Dry-Lab) ]]
   * [[Adding a new user|Network-Admin#adding-a-new-user-account]]
