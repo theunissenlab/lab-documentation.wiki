@@ -70,7 +70,7 @@ The `config.ovpn` file references the other files in the `KEYNAME_keys.tar.gz` p
 
 7. Find the `config.ovpn` file on your device, and open it with the *OpenVPN* app. Input your credentials generated from step 1 (username will be `KEYNAME`)
 
-## Create credentials for a new user
+## Create credentials for a new VPN user
 
 [Instructions here]()
 
