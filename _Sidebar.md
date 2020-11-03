@@ -20,6 +20,7 @@
   * [[Getting started | Getting-Started-(Dry-Lab) ]]
   * [[Adding a new user|Network-Admin#adding-a-new-user-account]]
   * [[Adding a new computer|Network-Admin#set-up-a-new-workstation]]
+  * [[Connecting to the VPN | VPN]]
   * [[Network Administration (IT) Instructions | Network-Admin]]
   * [[Network Documentation | Network-Architecture]]
   </details>
@@ -37,6 +38,7 @@
   <details>
   <summary>Working Remotely</summary>
 
+  * [[Connecting to the VPN | VPN]]
   * [[Remote desktop|Remote-Desktop-to-Lab-Workstations]]
   * [[Mounting shared drives|Remote-Data-Access]]
   * [[ Remote Jupyter Lab access | Jupyter-Notebook-Remote-Access ]]
