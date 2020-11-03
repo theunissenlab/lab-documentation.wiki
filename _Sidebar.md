@@ -17,7 +17,8 @@
   <details>
   <summary>Computing</summary>
 
-  * [[Connecting from savio|Using-Savio#accessing-the-lab-network-from-savio]]
+  * [[Using savio (computing cluster) | Using-Savio ]]
+  * [[Connecting to our network from savio|Using-Savio#accessing-the-lab-network-from-savio]]
   </details>
 
   <details>
