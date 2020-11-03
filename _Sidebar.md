@@ -8,12 +8,8 @@
 * [[Adding a new computer|Network-Admin#set-up-a-new-workstation]]
 * [[Network Administration (IT) Instructions | Network-Admin]]
 * [[Network Documentation | Network-Architecture]]
-***
-
-### [[Network Summary|Network-Summary]]
 * [[Connecting from savio|Using-Savio#accessing-the-lab-network-from-savio]]
-* [[Computers in NAF| Computers#computers-in-naf]]
-* [[Printer| Printer]]
+***
 
 ### [[Working Remotely]]
 * [[Setting up and connecting to VPN|Connecting-to-the-lab-VPN]]
@@ -56,3 +52,11 @@
 ### [[Using the Cluster (Savio)|Using-Savio]]
 ### [[Reimbursements and BearBuy|Reimbursements and BearBuy]]
 ### [[Contacts|Contacts]]
+
+***
+Old pages:
+
+
+### [[Network Summary|Network-Summary]]
+* [[Computers in NAF| Computers#computers-in-naf]]
+* [[Printer| Printer]]
