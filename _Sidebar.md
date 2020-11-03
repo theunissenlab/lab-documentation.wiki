@@ -62,7 +62,7 @@
 * [[ Make computer go faster | Make-computer-go-faster ]]
 * [[ Remote Jupyter Notebook Access | Jupyter-Notebook-Remote-Access ]]
 * [[ Windows Python Setup | Windows-Python-Setup ]]
-### [[Using the Cluster (Savio)|Using-Savio]]
+
 ### [[Reimbursements and BearBuy|Reimbursements and BearBuy]]
 ### [[Contacts|Contacts]]
 
