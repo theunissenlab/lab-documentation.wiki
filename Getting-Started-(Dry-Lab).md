@@ -4,11 +4,12 @@ Make sure you do everything in [onboarding](Onboarding) first to have your lab u
 
 ## How do I get remote access to the lab computers and data?
 
-1. [Set up your VPN access]()
+1. [Set up your VPN access](VPN#connecting-to-the-vpn)
 
-2. [Set up SSH]()
+2. [Set up SSH](Network-Admin#generate-ssh-keys)
 
 3. [Connecting to a workstation]()
+    - via SSH, remote desktop, or Jupyter Lab
 
 
 ## Working on a project in Python
