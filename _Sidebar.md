@@ -3,14 +3,15 @@
 ### [[ Onboarding | Onboarding]]
 
 
-### Dry Lab
-* [[Getting started | Getting-Started-(Dry-Lab) ]]
-* [[Adding a new user|Network-Admin#adding-a-new-user-account]]
-* [[Adding a new computer|Network-Admin#set-up-a-new-workstation]]
-* [[Network Administration (IT) Instructions | Network-Admin]]
-* [[Network Documentation | Network-Architecture]]
+  <details>
+  <summary>Dry Lab </summary>
 
-######
+  * [[Getting started | Getting-Started-(Dry-Lab) ]]
+  * [[Adding a new user|Network-Admin#adding-a-new-user-account]]
+  * [[Adding a new computer|Network-Admin#set-up-a-new-workstation]]
+  * [[Network Administration (IT) Instructions | Network-Admin]]
+  * [[Network Documentation | Network-Architecture]]
+  </details>
 
   <details>
   <summary>Computing</summary>
