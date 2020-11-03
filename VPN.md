@@ -6,7 +6,16 @@
     - You will create one password for the VPN account and one password to encrypt your private key.
 
 
-2. Transfer the credentials file, `KEYNAME_keys.tar.gz`, to your computer and extract/unzip it. I prefer to put in
+2. Transfer the credentials file, `KEYNAME_keys.tar.gz`, to your computer and extract/unzip it. I prefer to keep them in my `~/.ssh/` directory. It should contain 5 files:
+
+    ```
+    ca_zebra.fet.berkeley.edu.crt
+    client_zebra.fet.berkeley.edu.crt
+    client_zebra.fet.berkeley.edu.key
+    ta_zebra.fet.berkeley.edu.key
+    config.ovpn
+    ```
+
 
 #### from Ubuntu
 
