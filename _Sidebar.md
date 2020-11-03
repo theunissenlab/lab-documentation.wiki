@@ -17,6 +17,9 @@
   <details>
   <summary>Computing</summary>
 
+  * [[Set up Python | ]]
+  * [[Set up MATLAB | ]]
+  * [[ Python functions to access Google Drive | Python-Access-to-Google-Drive ]]
   * [[Using savio (computing cluster) | Using-Savio ]]
   * [[Connecting to our network from savio|Using-Savio#accessing-the-lab-network-from-savio]]
   </details>
@@ -26,8 +29,16 @@
 
   * [[Remote desktop|Remote-Desktop-to-Lab-Workstations]]
   * [[Mounting shared drives|Remote-Data-Access]]
+  * [[ Remote Jupyter Lab access | Jupyter-Notebook-Remote-Access ]]
   </details>
 
+  <details>
+  <summary>Other Services</summary>
+
+  * [[Slack | ]]
+  * [[Shared Google Drive | Google-Drive  ]]
+
+  </details>
 
 ### [[Wetlab Stuff]]
 * [[Bird Care]]
@@ -57,10 +68,7 @@
 * [[Whole Brain Clearing]]
 ### [[Software|Software]]
 * [[ Useful guides | Useful-guides ]]
-* [Lab Google Drive](https://github.com/theunissenlab/lab-documentation/wiki/Google-Drive)
-* [[ Python Access to Google Drive | Python-Access-to-Google-Drive ]]
 * [[ Make computer go faster | Make-computer-go-faster ]]
-* [[ Remote Jupyter Notebook Access | Jupyter-Notebook-Remote-Access ]]
 * [[ Windows Python Setup | Windows-Python-Setup ]]
 
 ### [[Reimbursements and BearBuy|Reimbursements and BearBuy]]
