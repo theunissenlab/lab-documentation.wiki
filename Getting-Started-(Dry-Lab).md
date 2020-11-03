@@ -1,5 +1,3 @@
-# Getting Started in the Dry Lab
-
 Make sure you do everything in [onboarding](Onboarding) first to have your lab user account set up.
 
 ## How do I get remote access to the lab computers and data?
