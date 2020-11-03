@@ -177,7 +177,9 @@ To add a new entry, modify this template and create a new ldif file. Add the ldi
 
 One common problem you may encounter on Ubuntu is that you put in your password on the login screen and it looks like its logging you in but you come back to the login screen again. This is typically caused when the user's home folder is inaccessible for some reason.
 
-In all cases, the first thing to do is press **Ctrl-Alt-F1** to enter the command shell (You can return to the GUI with Ctrl-Alt-F7).
+In all cases, the first thing to do is press **Ctrl-Alt-F1** to enter the command shell (You can return to the GUI with Ctrl-Alt-F7), then follow the troubleshooting for [I can't see the shared data drives](Network-Admin#i-cant-see-the-shared-data-drives).
+
+## I can't see the shared data drives
 
 **Check if network or nashome is down**
 
@@ -205,17 +207,17 @@ sudo mount -t nfs nashome:/raid/data/_NAS_NFS_Exports_/homes/fethome /auto/fhome
 
 * First, can you `ping zebra`/`ping finch`? If you can't there is probably an issue with the network itself.
 
-* You can't SSH to *zebra* (or *finch*) normally with your username and password; your SSH public key [must be added to the host's list of authorized keys]() before it will accept your SSH connection.
+* You can't SSH to *zebra* (or *finch*) normally with your username and password; your SSH public key [must be added to the host's list of authorized keys](Network-Admin#adding-a-ssh-key-to-a-hosts-authorized-keys) before it will accept your SSH connection.
 
 * While you can connect to *zebra* as any user, *finch* only has two users: root and ubuntu. Make sure you are connecting with `ssh ubuntu@finch`, not just `ssh finch`.
 
-* Try connecting to *zebra* with its [external IP address](). Same for *finch*. If you can't, the server you are connecting to might be down. If you can connect with the external IP but not the internal IP / hostname, then the problem is probably in the network. In particular, [the link between *zebra* and *finch* may be down (see next section)]().
+* Try connecting to *zebra* with its [external IP address](Network-Architecture#i-network-diagram). Same for *finch*. If you can't, the server you are connecting to might be down. If you can connect with the external IP but not the internal IP / hostname, then the problem is probably in the network. In particular, [the link between *zebra* and *finch* may be down (see next section)](Network-Admin#i-cant-connect-to-zebra-from-finch-or-vice-versa).
 
 ## I can't connect to *zebra* from *finch* (or vice versa)
 
 Zebra and finch are connected by something called IPsec. If this connection is broken, users will not be able to log in (since zebra is in charge of authentication, and the workstations are connected to finch).
 
-To check this, [connect to finch as user ubuntu](). **(Note: as of Oct 2020, I'm not sure how to ssh into finch since my connections get rejected - Kevin)**. While connected, check the ipsec connection with `sudo ipsec status`.
+To check this, [connect to finch as user ubuntu](Network-Architecture#connecting-to-finch). **(Note: as of Oct 2020, I'm not sure how to ssh into finch since my connections get rejected - Kevin)**. While connected, check the ipsec connection with `sudo ipsec status`.
 
 You should see something like this
 
@@ -241,4 +243,4 @@ If there are issues with reading or writing files that other users (or yourself)
 
 A temporary fix is to add the correct permissions with `chmod` (for example `chmod 777 filename.txt` to give all permissions to everyone on `filename.txt`).
 
-However, a permanent fix may involve fixing the configuration on the NAS system. [Connect to *zdrive*'s Synology Assistant software in the browser](connect-to-zdrive). The configuration settings we have changed are [documented in this wiki](zdriveconfiguration) - if you solve this or change any other configuration, make sure to make a note of it there.
+However, a permanent fix may involve fixing the configuration on the NAS system. [Connect to *zdrive*'s Synology Assistant software in the browser](Network-Architecture#connect-in-browser-1). The configuration settings we have changed are [documented in this wiki](Network-Architecture#zdrives-configuration-synology) - if you solve this or change any other configuration, make sure to make a note of it there.
