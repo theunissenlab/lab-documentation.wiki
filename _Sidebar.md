@@ -9,6 +9,9 @@
 * [[Adding a new computer|Network-Admin#set-up-a-new-workstation]]
 * [[Network Administration (IT) Instructions | Network-Admin]]
 * [[Network Documentation | Network-Architecture]]
+
+######
+
   <details>
   <summary>Computing</summary>
 
