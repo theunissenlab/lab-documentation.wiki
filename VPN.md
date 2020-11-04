@@ -91,4 +91,4 @@ The `config.ovpn` file references the other files in the `KEYNAME_keys.tar.gz` p
 
 #### Cannot connect by hostnames on Windows
 
-Normally, when you connect to our VPN server, it tells you to use 10.0.2.1 as your DNS server (*finch*). This is a line in the `config.ovpn` file. On Windows OpenVPN Connect Client this doesn't seem to work. Not sure how to solve this but you can manually figure out how to add *finch* (AKA fet.neuro.berkeley.edu) as your DNS server, or connect to a host using its full name (e.g. corvus.fet.berkeley.edu).
+Normally, when you connect to our VPN server, it tells your computer to use 10.0.2.1 (*finch*) as its DNS server. This is a line in the `config.ovpn` file. On Windows' OpenVPN Connect Client this doesn't seem to work. Not sure how to solve this but you can manually figure out how to add *finch* (AKA fet.neuro.berkeley.edu) as your DNS server, or connect to a host using its full name (e.g. corvus.fet.berkeley.edu).
