@@ -110,17 +110,19 @@ To revoke a key
 
 ## Set up a new workstation
 
-   Do this when you build/buy a new computer and want to connect it to the lab network.
+   Do this when you build/buy a new computer and want to connect it to the lab network. These instructions apply to Ubuntu only - for Mac and/or Windows, you will need to solve (and document) the setup yourself, or simply use the VPN.
 
-   1. **Assign a desired hostname**
+   1. **Install Ubuntu**; our workstations are all on 16.04 as of Nov 2020, but should be upgraded to 20.04 in the near future.
 
-   2. **Plug the computer into an ethernet port on our internal network (LKS)**
+   2. **Assign a desired hostname**
 
-   3. **Copy the script `activate-netlogin.sh` from zebra (`/home/ubuntu/activate-netlogin.sh`) and run it with default responses**
+   3. **Plug the computer into an ethernet port on our internal network (LKS)**
 
-   4. **Set up SSH**: `sudo apt-get install ssh` and start it with `sudo service sshd start`
+   4. **Copy the script `activate-netlogin.sh` from zebra (`/home/ubuntu/activate-netlogin.sh`) and run it with default responses**
 
-   5. **Edit the lighdm config**: Write the following to the file `/etc/lightdm/lightdm.conf.d/50-manual-login.conf`
+   5. **Set up SSH**: `sudo apt-get install ssh` and start it with `sudo service sshd start`
+
+   6. **Edit the lighdm config**: Write the following to the file `/etc/lightdm/lightdm.conf.d/50-manual-login.conf`
 
       ```
       [Seat:*]
@@ -128,7 +130,7 @@ To revoke a key
       allow-guest=false
       ```
 
-   6. **Install vital software**: `ssh`, `screen`, `htop`, `git`
+   7. **Install vital software**: `ssh`, `screen`, `htop`, `git`
 
 
 ## Connecting by SSH to zebra
