@@ -103,7 +103,7 @@ There is a management interface in the browser (just go to 10.0.2.3 or nashome.f
 
 ##### Connect
 
-Connect to nashome using ssh with `ssh root@nashome`. The password is fff.
+Connect to nashome using ssh with `ssh root@nashome`. pass finchfinchfinch.
 
 ### tdrive (10.0.1.203)
 
@@ -117,7 +117,7 @@ NAS server for our data with 48 TB storage capacity. Runs Synology NAS software.
 
 ##### Connect in browser
 
-You can connect to the Synology Assistant NAS software running on *zdrive* when connected to the VPN at [https://zdrive.fet.berkeley.edu:5001](https://zdrive.fet.berkeley.edu:5001).
+You can connect to the Synology Assistant NAS software running on *zdrive* when connected to the VPN at [https://zdrive.fet.berkeley.edu:5001](https://zdrive.fet.berkeley.edu:5001). User theunissen, pass finchfinchfinch.
 
 ##### zdrive's configuration (Synology)
 
