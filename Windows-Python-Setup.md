@@ -1,3 +1,19 @@
+# On Ubuntu
+
+As of November 2020, our workstations are running Ubuntu 16.04 which has python3.5 installed by default. However, python3.5's end-of-life (EOL) has passed (no more security or bug fixes). Thus, if possible new projects should start with the latest Python (e.g. [python3.9, which should have an EOL date some time in 2025](https://devguide.python.org/#status-of-python-branches)), and existing projects should try to upgrade their python version if possible.
+
+Here is how to install python3.9 if is not already installed on your system. This installs 3.9 but does not replace the existing python installation(s) on your system. This is a good thing as many critical programs may require those older version.
+
+```
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt update
+sudo apt install python3.9
+```
+
+When creating a new python virtualenv for a project, use `virtualenv env -p python3.9`.
+
+# On Windows
+
 If you (god forbid) need to set up a Python/development environment on Windows, this is a page for any tips and tricks.
 
 ## Install Python 
