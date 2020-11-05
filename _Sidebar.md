@@ -30,7 +30,7 @@
 
   * [[ Read this first (zdrive and tdrive) ]]
   * [[ Shared Google Drive | Google-Drive  ]]
-  * [[ Python upload/download to Google Drive | Python-Access-to-Google-Drive ]]
+  * [[ Upload/download to Google Drive with Python | Python-Access-to-Google-Drive ]]
   </details>
   <details>
   <summary>Computing</summary>
