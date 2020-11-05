@@ -7,10 +7,10 @@ Here is how to install python3.9 if is not already installed on your system. Thi
 ```
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt update
-sudo apt install python3.9
+sudo apt install python3.9 python3.9-dev python3.9-venv
 ```
 
-When creating a new python virtualenv for a project, use `virtualenv env -p python3.9`.
+When creating a new python virtualenv for a project, use `python3.9 -m venv ENVNAME`.
 
 # On Windows
 
