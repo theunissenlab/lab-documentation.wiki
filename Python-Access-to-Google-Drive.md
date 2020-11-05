@@ -1,6 +1,20 @@
 Google Drive's web interface sucks and is terrible for uploading/downloading/browsing large datasets and files.
 
-You may find it easier to access google drive through Python. To do this, we will use pydrive, which lets you use python objects and functions. However, the way to get this set up is very annoying (setting up authentication). I will describe how to get this set up (tutorial good as of Jun 2019).
+You may find it easier to access google drive through Python.
+
+## Easy way
+
+Install the latest version of our custom python package [gdrive-access](https://github.com/theunissenlab/gdrive_python). Follow the link for installation and usage instructions.
+
+```
+pip install git+https://github.com/theunissenlab/gdrive_python@main
+```
+
+## Hard way
+
+Here are specific instructions on getting google drive API credentials if you want to do things yourself or need more functionality than gdrive-access is giving you (although you can always just add what you need to gdrive-access instead!).
+
+To do this, we will use pydrive, which lets you use python objects and functions. However, the way to get this set up is very annoying (setting up authentication). I will describe how to get this set up (tutorial good as of Jun 2019).
 
 **[Go here for a potentially streamlined version of the setup](https://github.com/theunissenlab/gdrive_python)**
 
@@ -8,11 +22,11 @@ You may find it easier to access google drive through Python. To do this, we wil
 3. Create local settings and credentials files (so you do not have to repeatedly give access whenever you run your code)
 2. Create Google API Credentials (your "app" that will access your drive data)
 
-## 1. Install pydrive
+### 1. Install pydrive
 
 `pip install pydrive`
 
-## 2. Create local settings and credentials files
+### 2. Create local settings and credentials files
 
 In your project folder (where you will run your python code from), create the following files
 
@@ -38,7 +52,7 @@ get_refresh_token: True
 
 (We will fill in the client_id and client_secret soon)
 
-## 3. Set up Google API Credentials
+### 3. Set up Google API Credentials
 
 The following instructions are copied from the pydrive documentation here: https://pythonhosted.org/PyDrive/quickstart.html
 
@@ -46,7 +60,7 @@ Its a little confusing, but at the end of this, you should have a `client_secret
 
 *When you download the client_secrets.json file, replace the empty file you created above, and copy the client_id and client_secret from that file into your settings.yaml file*
 
-### Authentication
+#### Authentication
 --------------
 Drive API requires OAuth2.0 for authentication. *PyDrive* makes your life much easier by handling complex authentication steps for you.
 
@@ -76,7 +90,7 @@ Create *quickstart.py* file and copy and paste the following code.
     gauth.LocalWebserverAuth() # Creates local webserver and auto handles authentication.
 ```
 
-## Almost done
+### Almost done
 
 Okay, so the above should have created a browser window, and the settings file should have made it so that your credentials are stored locally in credentials.json, so you do not have to repeatedly log in with the browser window anymore.
 
