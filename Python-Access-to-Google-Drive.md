@@ -7,16 +7,18 @@ You may find it easier to access google drive through Python.
 Install the latest version of our custom python package [gdrive-access](https://github.com/theunissenlab/gdrive_python). Follow the link for installation and usage instructions.
 
 ```
-pip install git+https://github.com/theunissenlab/gdrive_python@main
+pip install git+https://github.com/theunissenlab/gdrive_python@v0.0.1
 ```
+
+
+
+***
 
 ## Hard way
 
 Here are specific instructions on getting google drive API credentials if you want to do things yourself or need more functionality than gdrive-access is giving you (although you can always just add what you need to gdrive-access instead!).
 
 To do this, we will use pydrive, which lets you use python objects and functions. However, the way to get this set up is very annoying (setting up authentication). I will describe how to get this set up (tutorial good as of Jun 2019).
-
-**[Go here for a potentially streamlined version of the setup](https://github.com/theunissenlab/gdrive_python)**
 
 1. Install pydrive (lets you make requests to google API through python)
 3. Create local settings and credentials files (so you do not have to repeatedly give access whenever you run your code)
