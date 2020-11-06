@@ -125,7 +125,7 @@ Do this for each box:
   - Birds should not lose more than 10% of their initial weight and should never go below 10g. *Reach out immediately if a bird is in the range 10-11g*.
 
 5. For each box, run `pecking_test run BOXNUM`
-  - To mitigate the consequences of [the program crashing](), run it with `keepalive "pecking_test run BOXNUM"` instead to spawn a program that will continuously restart the test if it crashes.
+  - To mitigate the consequences of [the program crashing](Troubleshooting-the-Pecking-Test#3-pecking-test-crashing-spontaneously), run it with `keepalive "pecking_test run BOXNUM"` instead to spawn a program that will continuously restart the test if it crashes.
   - If preference testing is configured, run it with `keepalive "pecking_test run BOXNUM --preference"`. This will spontaneously play back the vocalizations saved in the preference test wav folder (defined in the yaml) with no reward contingency.
 
 
@@ -176,8 +176,8 @@ In [3]: b.feeder.up()
 In [4]: b.feeder.feed(30)
 ```
 9. Feed the bird that way 3 to 5 times waiting 1-2 min minimum between each feed
-10. Once the bird got that association, quit python (`quit()`) and run a regular shaping test with the reward stimulus set at 100% ([edit the yaml file]()). We now want the bird to come and peck on the bright key and hear the sound each time it pecks and get access to the feeder.
-11. Once the bird fed by itself 5-10 times then, introduce the non rewarded stimulus by [changing the weight on the yaml file]() to 20% of unrewarded stim (80% rewarded).
+10. Once the bird got that association, quit python (`quit()`) and run a regular shaping test with the reward stimulus set at 100% ([edit the yaml file](Pecking-Test-Documentation#yaml-file)). We now want the bird to come and peck on the bright key and hear the sound each time it pecks and get access to the feeder.
+11. Once the bird fed by itself 5-10 times then, introduce the non rewarded stimulus by [changing the weight on the yaml file](Pecking-Test-Documentation#yaml-file) to 20% of unrewarded stim (80% rewarded).
 12. Once the bird fed itself for 5-10 times increase the percentage of unrewarded stim to 50% (50% rewarded)
 13. Once it fed for 5 times, increase the percentage of unrewarded stim to 80% (20% rewarded).
 14. At this point we want a test where the subject is significantly interrupting nonrewarded stimuli compare to the reward. Use `pecking_test data` or check the Jupyter notebook to find out. When that test is significant, we can move forward!
