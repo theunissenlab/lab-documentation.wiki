@@ -109,7 +109,7 @@ Pages in progress:
   <summary>Pecking Test (NAF 125)</summary>
 
 
-  * [[Running the pecking test| Running-the-Pecking-Test]]
+  * [[How to run the pecking test| Running-the-Pecking-Test]]
   * [[System software and hardware documentation |Pecking-Test-Documentation]]
   * [[Troubleshooting | Troubleshooting-the-Pecking-Test]]
 
