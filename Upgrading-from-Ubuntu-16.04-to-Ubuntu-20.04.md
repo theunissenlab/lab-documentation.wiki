@@ -21,3 +21,89 @@ sudo apt-get autoremove   # removes dependencies of uninstalled applications
 sudo apt install update-manager-core
 sudo do-release-upgrade
 ```
+
+# Notes while upgrading *goats*
+
+## 1 sudo apt update
+
+Went smoothly 
+
+## 2 sudo apt upgrade
+
+This ran for quite a while and ended with an error:
+
+> ```
+> ...
+> Errors were encountered while processing:
+>  ubuntu-make
+> E: Sub-process /usr/bin/dpkg returned an error code (1)
+> ```
+
+And when rerunning the `sudo apt upgrade` command the cause was clearer (*register-python-argcomplete3: not found*):
+
+> ```
+> Setting up ubuntu-make (18.05~xenial1) ...
+> /var/lib/dpkg/info/ubuntu-make.postinst: 6: /var/lib/dpkg/info/ubuntu-make.postinst: register-python-argcomplete3: not found
+> dpkg: error processing package ubuntu-make (--configure):
+>  subprocess installed post-installation script returned error exit status 127
+> Errors were encountered while processing:
+>  ubuntu-make
+> E: Sub-process /usr/bin/dpkg returned an error code (1)
+> ```
+
+After some googling of what "ubuntu-make.postinst: register-python-argcomplete3" has to do with anything, it seems like there might be a version of python-argcomplete3 installed that did not come from the original ubuntu install. I [found some advice](https://github.com/ubuntu/ubuntu-make/issues/350) to find the ppa pointing to the wrong version and then `sudo apt install python3-argcomplete/xenial`. To list your ppas (where apt looks to install stuff)
+
+```shell
+grep -r --include '*.list' '^deb ' /etc/apt/sources.list /etc/apt/sources.list.d/
+```
+
+Part of my output was the following. neurodebian and mountainlab seemed like the most likely candidates.
+
+> ```
+> /etc/apt/sources.list.d/magland-ubuntu-mountainlab-xenial.list:deb http://ppa.launchpad.net/magland/mountainlab/ubuntu xenial main
+> /etc/apt/sources.list.d/google-chrome.list:deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main
+> /etc/apt/sources.list.d/ubuntu-desktop-ubuntu-ubuntu-make-xenial.list:deb http://ppa.launchpad.net/ubuntu-desktop/ubuntu-make/ubuntu xenial main
+> /etc/apt/sources.list.d/neurodebian.sources.list:deb http://neurodeb.pirsquared.org data main contrib non-free
+> /etc/apt/sources.list.d/neurodebian.sources.list:deb http://neurodeb.pirsquared.org xenial main contrib non-free
+> ```
+
+Next, running 
+
+```shell
+apt-cache policy python3-argcomplete
+```
+
+showed me that I have a version of python3-argcomplete (1.0.0-1) coming from the neurodebian ppa that is superceding ubuntus correct version (0.8.1).
+
+> ```
+> python3-argcomplete:
+>   Installed: 1.0.0-1~nd+1+nd16.04+1
+>   Candidate: 1.0.0-1~nd+1+nd16.04+1
+>   Version table:
+>  *** 1.0.0-1~nd+1+nd16.04+1 500
+>         500 http://neurodeb.pirsquared.org xenial/main amd64 Packages
+>         500 http://neurodeb.pirsquared.org xenial/main i386 Packages
+>         100 /var/lib/dpkg/status
+>      0.8.1-1ubuntu2 500
+>         500 http://us.archive.ubuntu.com/ubuntu xenial/universe amd64 Packages
+>         500 http://us.archive.ubuntu.com/ubuntu xenial/universe i386 Packages
+> ```
+
+I chose to simply remove the ppa file from `/etc/apt/sources.list.d` with 
+
+```shell
+sudo rm -i /etc/apt/sources.list.d/neurodebian.sources.list
+sudo apt install python3-argcomplete/xenial
+sudo apt autoremove
+```
+
+This worked and now the correct version of python3-argcomplete is installed. Note that if you need to keep the neurodebian ppa or whatever is causing you problems, there is a way to have apt prioritize the right one. But I didn't want to figure that out.
+
+Then `sudo apt upgrade` should be done.
+
+## sudo apt dist-upgrade
+
+
+
+
+
