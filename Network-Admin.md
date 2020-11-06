@@ -22,6 +22,8 @@ The following sections are instructions for managing computer and network issues
 
 8. Accessing the physical zebra, tdrive and zdrive servers
 
+- (Temporary) [Upgrading a workstation from Ubuntu 16.04 to 20.04](Upgrading-from-Ubuntu-16.04-to-Ubuntu-20.04)
+
 ## 1 Adding a new user account
 
 New users are added by modifying the ldap entries on our ldap server _zebra_ as ubuntu (super user).
