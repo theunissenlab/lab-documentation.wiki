@@ -1,15 +1,12 @@
-Google Drive's web interface sucks and is terrible for uploading/downloading/browsing large datasets and files.
-
-You may find it easier to access google drive through Python.
-
 ## Easy way
+
+Google Drive's web interface sucks and is terrible for uploading/downloading/browsing large datasets and files.
 
 Install the latest version of our custom python package [gdrive-access](https://github.com/theunissenlab/gdrive_python). Follow the link for installation and usage instructions.
 
 ```
 pip install git+https://github.com/theunissenlab/gdrive_python@v0.0.1
 ```
-
 
 
 ***
