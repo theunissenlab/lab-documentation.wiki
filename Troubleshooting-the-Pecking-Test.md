@@ -4,21 +4,21 @@ The common issues we see are:
 
 1. Can't run `pecking_test run BOX_NUM` or another command you need
 
-1. Pecking test crashing on program start (`OSError: [Errno 17] File exists`)
+2. Pecking test crashing on program start (`OSError: [Errno 17] File exists`)
 
-2. Pecking test crashing spontaneously
+3. Pecking test crashing spontaneously
 
-3. No sound coming from speakers
+4. No sound coming from speakers
 
-4. Trials starting without bird pecking
+5. Trials starting without bird pecking
 
-5. Double pecks (one peck triggering two trials in quick succession)
+6. Double pecks (one peck triggering two trials in quick succession)
 
-6. Preference test microphones out of battery
+7. Preference test microphones out of battery
 
 Many of the problems can be solved-ish by verifying that [`/etc/asound.conf` has the right contents](Pecking-Test-Documentation#alsa) and then [restarting the various audio softwares we are running]().
 
-7. Commands for restarting things
+8. Commands for restarting things
 
 ---
 
