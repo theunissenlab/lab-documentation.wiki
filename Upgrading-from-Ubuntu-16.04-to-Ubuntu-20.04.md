@@ -101,9 +101,14 @@ This worked and now the correct version of python3-argcomplete is installed. Not
 
 Then `sudo apt upgrade` should be done.
 
-## sudo apt dist-upgrade
+## 3 sudo apt dist-upgrade
 
+## 4 sudo apt-get autoremove
 
+## 5 sudo apt install update-manager-core
 
+Was already installed
 
+## 6 sudo do-release-upgrade
 
+Before I could run this, I had to reboot goats. The upgrader recommends to not do the upgrade over ssh since its harder to recover if something goes wrong. So obviously I have chickend out. Will continue to update once I have a chance to go in to lab and upgrade goats in person.
