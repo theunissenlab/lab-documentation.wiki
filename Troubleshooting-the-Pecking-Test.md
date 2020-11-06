@@ -1,0 +1,136 @@
+# Troubleshooting the Pecking Test
+
+The common issues we see are:
+
+1. Can't run `pecking_test run BOX_NUM` or another command you need
+
+1. Pecking test crashing on program start (`OSError: [Errno 17] File exists`)
+
+2. Pecking test crashing spontaneously
+
+3. No sound coming from speakers
+
+4. Trials starting without bird pecking
+
+5. Double pecks (one peck triggering two trials in quick succession)
+
+6. Preference test microphones out of battery
+
+Many of the problems can be solved-ish by verifying that [`/etc/asound.conf` has the right contents]() and then [restarting the various audio softwares we are running]().
+
+7. Commands for restarting things
+
+---
+
+## 1 Can't run `pecking_test run` or another command you need
+
+If you run into a documented command that is not working, first check for typos in the command (and in the instructions!). Other than that, if a command can't be run its possible the $PATH environment variable is not set correctly.
+
+Check that when you run `echo $PATH` that it [is correct]().
+
+## 2 Pecking test crashing on program start
+
+#### OSError: [Errno 17] File exists
+Error:
+```
+File "/home/fet/scripts/pecking_test", line 176, in <module>
+  args.func(args)
+File "/home/fet/scripts/pecking_test", line 15, in run
+  run_pecking_test(args)
+File "/home/fet/python_path/pyoperant/tlab/pecking_test.py", line 330, in run_pecking_test
+  os.symlink(parameters["experiment_path"], data_link)
+OSError: [Errno 17] File exists
+```
+
+The pecking test tries to make a helpful link from `~/data_box5` (or whichever box) to a specific folder for the subject/day. Its supposed to get cleared out each time but sometimes it remains for some reason. To clear it out:
+
+```shell
+cd /home/fet
+ls -l
+```
+
+You should see some lines that look like this:
+
+```shell
+lrwxrwxrwx 1 fet fet     33 Oct 1 11:01 data_Box2 -> /home/fet/data/GrePin7606M/011020
+lrwxrwxrwx 1 fet fet     33 Oct 1 11:03 data_Box3 -> /home/fet/data/BluYel0239F/011020
+```
+
+Here `data_Box2` and `data_Box3` are the symlinks (they may be `data_Box5` and `data_Box6` if you are on chubbyninja. Remove them with
+
+```shell
+rm data_Box2 data_Box3
+```
+
+## 3 Pecking test crashing spontaneously
+
+Pecking test crashing is often due to problems with the sound hardware and software.
+
+In depth debugging will require you to [understand the audio device configuration on chubbyninja and pumpkin](). But these are the first things to try:
+
+1. Check that the alsa config file `/etc/asound.conf` matches [this `asound.conf`](). If it doesn't, fix it and go to step 2. Most likely candidates for being wrong are the lines `pcm: "hw:Analog"` and `channels 2`.
+
+2. [Restart alsa]()
+
+3. [Restart pulseaudio]()
+
+4. [Restart udev]() (the lowest level of the bunch - this is the linux device manager that sees connected devices (e.g. soundcard) and maps it to a name "Analog" as seen in the alsa conf)
+
+## 4 No sound coming from speakers
+
+This can be caused by many things. Here are things to try that might lead you to a solution.
+
+1. Verify the problem with `pecking_test test_audio BOX_NUMBER`. If it raises an error like `pyoperant.errors.InterfaceError: could not find pyaudio device speaker1`, jump to step 4 (restarting things)
+
+2. Check sound test ("System settings") and test left and right audio. They should each come out of different operant boxes.
+
+3. Try playing sound out of each speaker independently from the command line with `aplay - D speaker0 ~/test_song.wav` (or speaker1).
+
+3. Open a browser window and play a video on YouTube to see if it is a hardware issue (sometimes browser will work and others cannot)
+
+4. Programs to investigate and reboot or reinstall (see previous section): alsa, pulseaudio, udev
+
+5. Check `/etc/asound.conf`, it should be referencing a device at hw:2,0. Sometimes this can be changed automatically I think.
+When the computers get restarted sometimes the devices get assigned hw:1,0 instead of hw:2,0. I can't currently remember how to find out where they are assigned, but you can try changing `asound.conf` to see if it fixes it.
+
+6. Try unplugging and replugging the physical sound card (and restarting all the audio software).
+
+7. Check all devices that can work as sound cards with `cat /proc/asound/cards`. To check the usb devices type `lsusb`
+
+## 5 Trials starting without bird pecking
+
+If trials are triggering themselves over and over without the bird pecking for them, the key is probably stuck. It is possible seeds may have gotten into the button's mechanism. You may need to unscrew the casing around the button to clean it out.
+
+## 6 Double pecks (one peck triggering two trials in quick succession)
+
+You may observe that sometimes one peck may trigger multiple trials in quick succession. Sometimes birds naturally will peck twice in quick succession but if you look closely you might see that the bird is only pecking once. This might mean the button is overly sensitive.
+
+While physically tightening the button (screwing it in more) might help, it is hard to tune without making the button too hard to press. Right now we currently just let it be and remove double pecks (with a threshold of about 200ms) - if a second peck comes in faster than this interval, we reject the preceding trial (code in [pecking_analysis repo]()).
+
+## 7 Preference test microphones out of battery
+
+Pick up new batteries at the [Barker storeroom]().
+
+## 8 Commands for restarting/reloading audio software
+
+#### Reload alsa
+```
+sudo /etc/init.d/alsa-utils stop
+sudo alsa force-reload
+sudo /etc/init.d/alsa-utils start
+```
+
+#### Restart pulseaudio
+```
+systemctl --user restart pulseaudio.service
+```
+
+#### Reload udev
+```
+udevadm control --reload-rules
+udevadm trigger
+```
+
+#### Unplug and replug soundcard
+
+Just physically unplug and replug the external soundcard from the usb port.
