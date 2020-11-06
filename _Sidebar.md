@@ -58,6 +58,19 @@
 
   </details>
 
+### Behavior
+
+  <details>
+  <summary>Pecking Test (NAF 125)</summary>
+
+
+  * [[How to run the pecking test| Running-the-Pecking-Test]]
+  * [[System software and hardware documentation |Pecking-Test-Documentation]]
+  * [[Troubleshooting | Troubleshooting-the-Pecking-Test]]
+
+  </details>
+
+
 ### [[Wetlab Stuff]]
 * [[Bird Care]]
 * [[OLAC Services]]
@@ -70,17 +83,6 @@
 * [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
 * [[Field Station]]
 
-### Behavior
-
-  <details>
-  <summary>Pecking Test (NAF 125)</summary>
-
-
-  * [[How to run the pecking test| Running-the-Pecking-Test]]
-  * [[System software and hardware documentation |Pecking-Test-Documentation]]
-  * [[Troubleshooting | Troubleshooting-the-Pecking-Test]]
-
-  </details>
 
 
 ### [[Electrophysiology]]
