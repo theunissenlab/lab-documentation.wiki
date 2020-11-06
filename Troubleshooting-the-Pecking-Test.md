@@ -18,7 +18,7 @@ The common issues we see are:
 
 Many of the problems can be solved-ish by verifying that [`/etc/asound.conf` has the right contents](Pecking-Test-Documentation#alsa) and then [restarting the various audio softwares we are running]().
 
-8. Commands for restarting things
+8. [Commands for restarting things](Troubleshooting-the-Pecking-Test#8-commands-for-restartingreloading-audio-software)
 
 ---
 
