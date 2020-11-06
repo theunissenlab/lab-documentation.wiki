@@ -102,3 +102,16 @@ Old pages:
 ***
 
 Pages in progress:
+
+### Behavior
+
+  <details>
+  <summary>Pecking Test (NAF 125)</summary>
+
+  <br>
+
+  * [[Running the pecking test| Running-the-Pecking-Test]]
+  * [[System software and hardware documentation |Pecking-Test-Documentation]]
+  * [[Troubleshooting | Pecking-Test-Troubleshooting]]
+
+  </details>
