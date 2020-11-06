@@ -23,6 +23,7 @@
   * [[Connecting to the VPN | VPN]]
   * [[Network Administration (IT) Instructions | Network-Admin]]
   * [[Network Documentation | Network-Architecture]]
+  * [[Troubleshooting | Troubleshooting-the-Network]]
   </details>
 
   <details>
