@@ -58,7 +58,7 @@
 
   </details>
 
-### Behavior
+### Behavior Experiments
 
   <details>
   <summary>Pecking Test (NAF 125)</summary>
