@@ -20,7 +20,7 @@ The following sections are instructions for managing computer and network issues
 
 8. Accessing the physical zebra, tdrive and zdrive servers
 
-9. [**Troubleshooting**](Network-Admin#Troubleshooting)
+9. [**Troubleshooting**](Network-Admin#9-Troubleshooting)
 
 For more detailed documentation about the lab network architecture, see the [Network Architecture](Network-Architecture) page.
 
