@@ -22,6 +22,15 @@ sudo apt install update-manager-core
 sudo do-release-upgrade
 ```
 
+## Upgrading to 20.04
+
+I'm assuming just do this again:
+
+```shell
+sudo apt install update-manager-core
+sudo do-release-upgrade
+```
+
 # Notes while upgrading *goats*
 
 ## 1 sudo apt update
