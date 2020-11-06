@@ -69,13 +69,20 @@
 * [[Inspections]]
 * [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
 * [[Field Station]]
-### [[Behavioral Conditioning]]
-* [[Webcam Notes]]
-* [[Arduino Notes]]
-* [[Pecking test computer configuration]]
-* [[Troubleshooting (pecking test)]]
-* [[Pumpkin's Sound Card]]
-* [[Preparing Stimuli | Preparing-Stimuli]]
+
+### Behavior
+
+  <details>
+  <summary>Pecking Test (NAF 125)</summary>
+
+
+  * [[How to run the pecking test| Running-the-Pecking-Test]]
+  * [[System software and hardware documentation |Pecking-Test-Documentation]]
+  * [[Troubleshooting | Troubleshooting-the-Pecking-Test]]
+
+  </details>
+
+
 ### [[Electrophysiology]]
 * [[Neurophys Pipeline| Neurophysiology Pipeline]]
 * [[Ephys Hardware]]
@@ -99,18 +106,15 @@ Old pages:
 * [[Printer| Printer]]
 * [[Setting up and connecting to VPN|Connecting-to-the-lab-VPN]]
 
+### [[Behavioral Conditioning]]
+* [[Webcam Notes]]
+* [[Arduino Notes]]
+* [[Pecking test computer configuration]]
+* [[Troubleshooting (pecking test)]]
+* [[Pumpkin's Sound Card]]
+* [[Preparing Stimuli | Preparing-Stimuli]]
+
 ***
 
 Pages in progress:
 
-### Behavior
-
-  <details>
-  <summary>Pecking Test (NAF 125)</summary>
-
-
-  * [[How to run the pecking test| Running-the-Pecking-Test]]
-  * [[System software and hardware documentation |Pecking-Test-Documentation]]
-  * [[Troubleshooting | Troubleshooting-the-Pecking-Test]]
-
-  </details>
