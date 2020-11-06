@@ -98,3 +98,7 @@ Old pages:
 * [[Computers in NAF| Computers#computers-in-naf]]
 * [[Printer| Printer]]
 * [[Setting up and connecting to VPN|Connecting-to-the-lab-VPN]]
+
+***
+
+Pages in progress:
