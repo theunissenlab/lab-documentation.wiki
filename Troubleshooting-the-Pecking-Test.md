@@ -16,7 +16,7 @@ The common issues we see are:
 
 6. Preference test microphones out of battery
 
-Many of the problems can be solved-ish by verifying that [`/etc/asound.conf` has the right contents]() and then [restarting the various audio softwares we are running]().
+Many of the problems can be solved-ish by verifying that [`/etc/asound.conf` has the right contents](Pecking-Test-Documentation#alsa) and then [restarting the various audio softwares we are running]().
 
 7. Commands for restarting things
 
@@ -26,7 +26,7 @@ Many of the problems can be solved-ish by verifying that [`/etc/asound.conf` has
 
 If you run into a documented command that is not working, first check for typos in the command (and in the instructions!). Other than that, if a command can't be run its possible the $PATH environment variable is not set correctly.
 
-Check that when you run `echo $PATH` that it [is correct]().
+Check that when you run `echo $PATH` that it [is correct](Pecking-Test-Documentation#path-and-pythonpath).
 
 ## 2 Pecking test crashing on program start
 
@@ -66,15 +66,15 @@ rm data_Box2 data_Box3
 
 Pecking test crashing is often due to problems with the sound hardware and software.
 
-In depth debugging will require you to [understand the audio device configuration on chubbyninja and pumpkin](). But these are the first things to try:
+In depth debugging will require you to [understand the audio device configuration on chubbyninja and pumpkin](Pecking-Test-Documentation#2-audio-software-and-hardware). But these are the first things to try:
 
-1. Check that the alsa config file `/etc/asound.conf` matches [this `asound.conf`](). If it doesn't, fix it and go to step 2. Most likely candidates for being wrong are the lines `pcm: "hw:Analog"` and `channels 2`.
+1. Check that the alsa config file `/etc/asound.conf` matches [this `asound.conf`](Pecking-Test-Documentation#alsa). If it doesn't, fix it and go to step 2. Most likely candidates for being wrong are the lines `pcm: "hw:Analog"` and `channels 2`.
 
-2. [Restart alsa]()
+2. [Restart alsa](Troubleshooting-the-Pecking-Test#8-commands-for-restartingreloading-audio-software)
 
-3. [Restart pulseaudio]()
+3. [Restart pulseaudio](Troubleshooting-the-Pecking-Test#8-commands-for-restartingreloading-audio-software)
 
-4. [Restart udev]() (the lowest level of the bunch - this is the linux device manager that sees connected devices (e.g. soundcard) and maps it to a name "Analog" as seen in the alsa conf)
+4. [Restart udev](Troubleshooting-the-Pecking-Test#8-commands-for-restartingreloading-audio-software) (the lowest level of the bunch - this is the linux device manager that sees connected devices (e.g. soundcard) and maps it to a name "Analog" as seen in the alsa conf)
 
 ## 4 No sound coming from speakers
 
@@ -90,7 +90,7 @@ This can be caused by many things. Here are things to try that might lead you to
 
 4. Programs to investigate and reboot or reinstall (see previous section): alsa, pulseaudio, udev
 
-5. Check `/etc/asound.conf`, it should be referencing a device at hw:2,0. Sometimes this can be changed automatically I think.
+5. Check `/etc/asound.conf`, (*This seems out of date*) it should be referencing a device at hw:2,0. Sometimes this can be changed automatically I think.
 When the computers get restarted sometimes the devices get assigned hw:1,0 instead of hw:2,0. I can't currently remember how to find out where they are assigned, but you can try changing `asound.conf` to see if it fixes it.
 
 6. Try unplugging and replugging the physical sound card (and restarting all the audio software).
@@ -105,7 +105,7 @@ If trials are triggering themselves over and over without the bird pecking for t
 
 You may observe that sometimes one peck may trigger multiple trials in quick succession. Sometimes birds naturally will peck twice in quick succession but if you look closely you might see that the bird is only pecking once. This might mean the button is overly sensitive.
 
-While physically tightening the button (screwing it in more) might help, it is hard to tune without making the button too hard to press. Right now we currently just let it be and remove double pecks (with a threshold of about 200ms) - if a second peck comes in faster than this interval, we reject the preceding trial (code in [pecking_analysis repo]()).
+While physically tightening the button (screwing it in more) might help, it is hard to tune without making the button too hard to press. Right now we currently just let it be and remove double pecks (with a threshold of about 200ms) - if a second peck comes in faster than this interval, we reject the preceding trial (code in [pecking_analysis repo](https://github.com/theunissenlab/pecking_analysis/tree/master/pecking_analysis)).
 
 ## 7 Preference test microphones out of battery
 
