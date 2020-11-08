@@ -6,6 +6,10 @@ If you learn something new while getting set up, or while following unclear inst
 
 Check out the items in the sidebar to get started --->
 
+## Covid times
+If you are going to work in LKS, [sign up on the LKS Schedule Theunissen calendar](https://calendar.google.com/calendar/embed?src=berkeley.edu_o75ad8u63simrjrpg3pai18ebo%40group.calendar.google.com&ctz=America%2FLos_Angeles). 
+LKS is in phase 3 of COVID reopening, and we can have two persons in our common space. 
+
 ## Weekly events
 
 * **Lab meeting**: Mondays @ 4 pm in ~~215 LKS~~ [https://berkeley.zoom.us/j/94212704983](https://berkeley.zoom.us/j/94212704983)
