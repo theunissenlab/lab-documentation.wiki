@@ -120,4 +120,6 @@ Was already installed
 
 ## 6 sudo do-release-upgrade
 
-Before I could run this, I had to reboot goats. The upgrader recommends to not do the upgrade over ssh since its harder to recover if something goes wrong. So obviously I have chickend out. Will continue to update once I have a chance to go in to lab and upgrade goats in person.
+Before I could run this, I had to reboot goats. The upgrader recommends to not do the upgrade over ssh since its harder to recover if something goes wrong. So I chickened out and ran the update in person.
+
+The download takes about 5 minutes. When the download finishes there's no turning back and you need to wait for the whole update process to complete.
