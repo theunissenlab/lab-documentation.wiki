@@ -4,7 +4,7 @@ The common issues we see are:
 
 1. Can't run `pecking_test run BOX_NUM` or another command you need
 
-2. Pecking test crashing on program start (`OSError: [Errno 17] File exists`)
+2. Pecking test crashing on program start (`OSError: [Errno 17] File exists`, `pyoperant.errors.InterfaceError`)
 
 3. Pecking test crashing spontaneously
 
@@ -33,14 +33,14 @@ Check that when you run `echo $PATH` that it [is correct](Pecking-Test-Documenta
 #### OSError: [Errno 17] File exists
 Error:
 ```
-File "/home/fet/scripts/pecking_test", line 176, in <module>
-  args.func(args)
-File "/home/fet/scripts/pecking_test", line 15, in run
-  run_pecking_test(args)
-File "/home/fet/python_path/pyoperant/tlab/pecking_test.py", line 330, in run_pecking_test
-  os.symlink(parameters["experiment_path"], data_link)
-OSError: [Errno 17] File exists
-```
+> File "/home/fet/scripts/pecking_test", line 176, in <module>
+>   args.func(args)
+> File "/home/fet/scripts/pecking_test", line 15, in run
+>   run_pecking_test(args)
+> File "/home/fet/python_path/pyoperant/tlab/pecking_test.py", line 330, in run_pecking_test
+>   os.symlink(parameters["experiment_path"], data_link)
+> OSError: [Errno 17] File exists
+> ```
 
 The pecking test tries to make a helpful link from `~/data_box5` (or whichever box) to a specific folder for the subject/day. Its supposed to get cleared out each time but sometimes it remains for some reason. To clear it out:
 
@@ -61,6 +61,18 @@ Here `data_Box2` and `data_Box3` are the symlinks (they may be `data_Box5` and `
 ```shell
 rm data_Box2 data_Box3
 ```
+
+### pyoperant.errors.InterfaceError
+
+The code may fail to start with an error that looks something like this (though the specific audio device may be different).
+
+> ```python
+> File "/home/fet/python_path/pyoperant/interfaces/pyaudio_.py", line 119, in open
+>     raise InterfaceError('could not find pyaudio device %s' % (self.device_name))
+> pyoperant.errors.InterfaceError: could not find pyaudio device ROCCAT Juke: USB Audio (hw:1,0)
+> ```
+
+Check the `local_tlab.py` file to make sure that the audio devices are correct. Try [restarting everything](), especially unplugging and replugging all usb devices.
 
 ## 3 Pecking test crashing spontaneously
 
