@@ -7,7 +7,7 @@
   <details>
   <summary>Office Stuff (Reserving rooms, reimbursements, ...)</summary>
 
-  * [[Office stuff (placeholder) | Office Stuff]]
+  * [[Calendars | Calendars]]
   * [[Reimbursements and BearBuy|Reimbursements and BearBuy]]
   * [[Reserving Conference Rooms]]
   </details>
@@ -100,6 +100,7 @@
 
 ### [[Contacts|Contacts]]
 
+### [[Missing pages and info | Missing-Pages-and-Info]]
 ***
 Old pages:
 
