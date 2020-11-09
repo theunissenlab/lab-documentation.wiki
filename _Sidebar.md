@@ -84,6 +84,8 @@
 * [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
 * [[Field Station]]
 
+### Equipment
+
   <details>
   <summary>Instructions for individual pieces of equipment.</summary>
 
