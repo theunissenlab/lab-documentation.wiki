@@ -66,7 +66,7 @@ rm data_Box2 data_Box3
 
 The code may fail to start with an error that looks something like this (though the specific audio device may be different).
 
-> ```python
+> ```
 > File "/home/fet/python_path/pyoperant/interfaces/pyaudio_.py", line 119, in open
 >     raise InterfaceError('could not find pyaudio device %s' % (self.device_name))
 > pyoperant.errors.InterfaceError: could not find pyaudio device ROCCAT Juke: USB Audio (hw:1,0)
