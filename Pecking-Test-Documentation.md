@@ -39,17 +39,23 @@ The relevant section of this file is
 
 #### PATH and PYTHONPATH
 
-These should normally be already set (they are set by XXX). Check them with the following commands. They should match the expected output.
+These should normally be already set (the relevant portions are set by `/home/fet/.bash_path`). Check them with the following commands. The majority of the path doesn't matter, what is important is that it includes the portions.
 
 ``` shell
 echo $PATH
-# expects: XXX
+# needs to include /home/fet/bin
 ```
 
 ``` shell
 echo $PYTHONPATH
-# expects: XXX
+# needs to include /home/fet/python_path
 ```
+
+Listing the contents of these relevant directories will show you why:
+
+  * First, `ls -alh /home/fet/python_path` shows you that this directory has a symlink directly to `/home/fet/code/pyoperant/pyoperant`, which is why you can import and run code for [operating pecking boxes for shaping]().
+
+  * Second, `ls -alh /home/fet/bin` includes the programs `pecking_test`, [which is used each day to run the pecking test](), and `keepalive`, which is used to [continuously restart a program if it crashes]().
 
 ### 2 Audio software and hardware
 
@@ -109,7 +115,7 @@ Audio is run out of the headphone jack where it connects to an amplifier. The am
 
 ### 3 Webcams
 
-Webcams are identified by their ID. The rules are indicated in webcam.rules and copied to  `/etc/udev/rules.d` on the computers. If one webcam was to be added, those files would need to be changed. And then you should check that the simulinks are correct under /dev: video_box# are indeed simulinks to the correct webcams!
+Webcams are identified by their ID. The rules are indicated in webcam.rules and copied to  `/etc/udev/rules.d` on the computers (`/etc/udev/rules.d/webcam.rules`). If one webcam was to be added, those files would need to be changed. And then you should check that the simulinks are correct under /dev: video_box# are indeed simulinks to the correct webcams!
 
 #### `mjpg_streamer` for webcams
 This command will start up a webserver on the specified port that shows a simple html page with an embedded video stream. The html page and associated javascript can be edited to provide whatever we want (and should!)
@@ -200,7 +206,7 @@ The boxes are interfaced with using an Arduino Uno hooked up to each chamber. Th
 - User must be added to the "dialout" group. This is done automatically when the Arduino software is run for the first time. You must log out and log back in before this takes effect.
 - Again, udev will initialize the Arduinos in arbitrary order, so custom rules should be applied. These rules will create a symbolic link in /dev that points from a consistent and interpretable name like "ttyArduino_box2" to the randomly given name like "ttyACM1".
 
-`what/file/is/this?`
+`/etc/udev/rules.d/arduino.rules`
 ```bash
 ### Box 2:
 SUBSYSTEM=="tty", SUBSYSTEMS=="usb", ATTRS{manufacturer}=="Arduino (www.arduino.cc)", ATTRS{serial}=="95232343733351909201", SYMLINK+="ttyArduino_box2"
