@@ -85,6 +85,10 @@
 * [[Field Station]]
 
 ### [[Equipment]]
+
+  <details>
+  <summary>Instructions for individual pieces of equipment.</summary>
+
 * [[Pipette Puller]]
 * [[Stereotax]]
 * [[Air Table]]
