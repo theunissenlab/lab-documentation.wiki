@@ -32,7 +32,7 @@ Check that when you run `echo $PATH` that it [is correct](Pecking-Test-Documenta
 
 #### OSError: [Errno 17] File exists
 Error:
-```
+> ```
 > File "/home/fet/scripts/pecking_test", line 176, in <module>
 >   args.func(args)
 > File "/home/fet/scripts/pecking_test", line 15, in run
