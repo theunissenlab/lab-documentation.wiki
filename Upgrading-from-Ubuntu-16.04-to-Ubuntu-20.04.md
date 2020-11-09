@@ -122,4 +122,6 @@ Was already installed
 
 Before I could run this, I had to reboot goats. The upgrader recommends to not do the upgrade over ssh since its harder to recover if something goes wrong. So I chickened out and ran the update in person.
 
-The download takes about 5 minutes. When the download finishes there's no turning back and you need to wait for the whole update process to complete.
+The download takes about 5 minutes. When the download finishes there's no turning back and you need to wait for the whole update process to complete. It took about an hour for me on goats.
+
+It also gave me a prompt to remove obsolete packages and that it could take several hours to do so. They were right - this took quite a long time. But I think its good to do so or else packages that are no longer needed in newer versions of Ubuntu will be taking up disk space later on.
