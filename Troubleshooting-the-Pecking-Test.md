@@ -72,7 +72,7 @@ The code may fail to start with an error that looks something like this (though 
 > pyoperant.errors.InterfaceError: could not find pyaudio device ROCCAT Juke: USB Audio (hw:1,0)
 > ```
 
-Check the `local_tlab.py` file to make sure that the audio devices are correct. Try [restarting everything](), especially unplugging and replugging all usb devices.
+Check the `local_tlab.py` file to make sure that the audio devices are correct. Try [restarting everything](Troubleshooting-the-Pecking-Test#8-commands-for-restartingreloading-audio-software), especially unplugging and replugging all usb devices.
 
 ## 3 Pecking test crashing spontaneously
 
