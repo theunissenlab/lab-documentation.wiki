@@ -8,7 +8,7 @@
 
 1. Get a user account and password on the lab network (currently only Frederic and Kevin knows how to do this?), and [[set up your VPN access|Connecting-to-the-lab-VPN]] for your own convenience if you want to connect from home.
 
-1. Ask Frederic or Julie for access to the lab's Google calendar.
+1. Ask Frederic or Julie for access to the [lab's Google calendar](https://github.com/theunissenlab/lab-documentation/wiki/Calendars).
 
 1. Ask Frederic to get added to lab email list.
 
