@@ -84,6 +84,9 @@
 * [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
 * [[Field Station]]
 * [[Pipette Puller]]
+* [[Stereotax]]
+* [[Air Table]]
+* [[Micromanipulators]]
 
 
 
