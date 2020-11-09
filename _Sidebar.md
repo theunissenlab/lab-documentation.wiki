@@ -93,6 +93,7 @@
 * [[Stereotax]]
 * [[Air Table]]
 * [[Micromanipulators]]
+* [[Isoflurane Machine]]
  
  </details>
 
