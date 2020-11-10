@@ -59,9 +59,12 @@
 
   </details>
 
-### Behavior Experiments
 
-  <details>
+
+
+### Wet lab
+
+  <details> Behavior Experiments
   <summary>Pecking Test (NAF 125)</summary>
 
 
@@ -71,12 +74,9 @@
 
   </details>
 
+  <details> Bird Care
+  * [[OLAC Services]]
 
-### Wet lab
-<details>
-
-* [[Bird Care]]
-* [[OLAC Services]]
 * [[Waste Management]]
 * [[Surgeries]]
 * [[Virus Stuff]]
