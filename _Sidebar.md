@@ -72,7 +72,7 @@
   </details>
 
 
-### [[Wet lab]]
+### Wet lab
 <details>
 
 * [[Bird Care]]
