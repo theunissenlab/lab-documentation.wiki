@@ -95,6 +95,14 @@
   * [[Spike sorting | Spike-sorting]]
   </details>
 
+  <details>
+  <summary> Instructions for individual pieces of equipment</summary>
+  * [[Pipette Puller|]]
+  * [[Stereotax|]]
+  * [[Air Table|]]
+  * [[Micromanipulators|]]
+  * [[Isoflurane Machine|]]
+  </details>
 
 * [[Inspections]]
 * [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
@@ -102,18 +110,7 @@
 
 </details>
 
-### Equipment
 
-  <details>
-  <summary>Instructions for individual pieces of equipment.</summary>
-
-* [[Pipette Puller]]
-* [[Stereotax]]
-* [[Air Table]]
-* [[Micromanipulators]]
-* [[Isoflurane Machine]]
- 
- </details>
 
 
 
