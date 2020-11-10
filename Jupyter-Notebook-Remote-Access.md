@@ -2,6 +2,50 @@ A convenient work pattern is to run code on the lab workstations running Jupyter
 
 **To configure these settings, check if you have a config file at `~/.jupyter/jupyter_notebook_config.py`. If you don't, generate it with `jupyter notebook --generate-config`.**
 
+## Sophisticated 
+
+https://juno.sh/ssl-self-signed-cert/
+
+1. Connect to zebra as ubuntu
+
+2. `cd openssl_certs`
+
+3. If the jupyter folder already exists, skip to step 7!
+
+4. Create key for your server
+
+```shell
+mkdir jupyter jupyter/csr jupyter/certs jupyter/private
+chmod 700 jupyter/private
+openssl genrsa -out jupyter/private/ssl.key.pem 2048
+chmod 400 jupyter/private/ssl.key.pem
+```
+
+5. Make request for certificate
+
+```
+openssl req -config openssl.cnf \
+    -key jupyter/private/ssl.key.pem \
+    -new -sha256 -out jupyter/csr/ssl.csr.pem
+```
+
+6. Issue server's certificate, signed by CA key
+
+```
+openssl ca -config openssl.cnf \
+    -extensions server_cert -days 825 -notext -md sha256 \
+    -in jupyter/csr/ssl.csr.pem \
+    -out jupyter/certs/ssl.cert.pem
+chmod 444 jupyter/certs/ssl.cert.pem
+```
+
+7. Upload the CA key (`ca/certs/ca.cert.pem`) to your browser as a trusted certificate authority.
+
+8. Now, copy the server key from `jupyter/private/ssl.key.pem` and the signed certificate from `jupyter/certs/ssl.cert.pem` to your workstation (e.g. corvus/aquila/tucana). And point the jupyter config file to them with `c.NotebookApp.keyfile` and `c.NotebookApp.certfile` respectively.
+
+
+## Old stuff
+
 ### TLDR
 
 1. Check that `~/.jupyter/jupyter_notebook_config.py` exists (generate it with `jupyter notebook --generate-config` if it doesn't exist).
