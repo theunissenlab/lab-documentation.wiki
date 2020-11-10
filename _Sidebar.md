@@ -80,6 +80,12 @@
 
   <details> Techniques 
   <summary> Protocols, techniques, and secrets  </summary>
+    <details> Electrophysiology
+    <summary> Hardware, software, and techniques for ephys </summary>
+    * [[Neurophys Pipeline| Neurophysiology Pipeline]]
+    * [[Ephys Hardware]]
+    * [[Spike sorting | Spike-sorting]]
+    </details>
 
   * [[Surgeries]]
   * [[Virus Stuff]]
@@ -108,10 +114,6 @@
  </details>
 
 
-### [[Electrophysiology]]
-* [[Neurophys Pipeline| Neurophysiology Pipeline]]
-* [[Ephys Hardware]]
-* [[Spike sorting | Spike-sorting]]
 
 ### [[Post-Mortem Imaging]]
 * [[Whole Brain Clearing]]
