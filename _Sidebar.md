@@ -89,19 +89,18 @@
 
   <details>
   <summary>Hardware, software, and techniques for ephys </summary>
-
   * [[Neurophys Pipeline| Neurophysiology Pipeline]]
   * [[Ephys Hardware]]
   * [[Spike sorting | Spike-sorting]]
   </details>
 
   <details>
-  <summary> Instructions for individual pieces of equipment</summary>
-  * [[Pipette Puller|]]
-  * [[Stereotax|]]
-  * [[Air Table|]]
-  * [[Micromanipulators|]]
-  * [[Isoflurane Machine|]]
+  <summary>Instructions for individual pieces of equipment</summary>
+  * [[Pipette Puller |test]]
+  * [[Stereotax |]]
+  * [[Air Table |]]
+  * [[Micromanipulators |]]
+  * [[Isoflurane Machine |]]
   </details>
 
 * [[Inspections]]
