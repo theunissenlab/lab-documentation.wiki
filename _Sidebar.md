@@ -56,11 +56,7 @@
 
   * [[Slack | ]]
 
-
   </details>
-
-
-
 
 ### Wet lab
 
@@ -79,12 +75,17 @@
 
   * [[Husbandry | Bird-Care]]
   * [[OLAC Services | OLAC-Services]]
+  * [[Field Station |]]
 
-* [[Waste Management]]
-* [[Surgeries]]
-* [[Virus Stuff]]
-* [[Histology]]
-* [[Fixatives]]
+  <details> Techniques </details>
+  <summary> Protocols, secrets, holy knowledge </summary>
+
+  * [[Surgeries]]
+  * [[Virus Stuff]]
+  * [[Histology]]
+  * [[Fixatives]]
+  * [[Waste Management]]
+
 * [[Inspections]]
 * [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
 * [[Field Station]]
