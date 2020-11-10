@@ -60,9 +60,8 @@
 
 ### Wet lab
 
-  <details> Behavior Experiments
+  <details>
   <summary>Pecking Test (NAF 125)</summary>
-
 
   * [[How to run the pecking test | Running-the-Pecking-Test]]
   * [[System software and hardware documentation | Pecking-Test-Documentation]]
@@ -70,7 +69,7 @@
 
   </details>
 
-  <details> Bird Care
+  <details>
   <summary>Husbandry, Who to call, Recordkeeping...</summary>
 
   * [[Husbandry | Bird-Care]]
@@ -78,14 +77,8 @@
   * [[Field Station |]]
   </details>
 
-  <details> Techniques 
-  <summary> Protocols, techniques, and secrets  </summary>
-    <details> Electrophysiology
-    <summary> Hardware, software, and techniques for ephys </summary>
-    * [[Neurophys Pipeline| Neurophysiology Pipeline]]
-    * [[Ephys Hardware]]
-    * [[Spike sorting | Spike-sorting]]
-    </details>
+  <details>
+  <summary>Protocols, techniques, and secrets  </summary>
 
   * [[Surgeries]]
   * [[Virus Stuff]]
@@ -93,6 +86,15 @@
   * [[Fixatives]]
   * [[Waste Management]]
   </details>
+
+  <details>
+  <summary>Hardware, software, and techniques for ephys </summary>
+
+  * [[Neurophys Pipeline| Neurophysiology Pipeline]]
+  * [[Ephys Hardware]]
+  * [[Spike sorting | Spike-sorting]]
+  </details>
+
 
 * [[Inspections]]
 * [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
