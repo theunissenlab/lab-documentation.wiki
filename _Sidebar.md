@@ -76,15 +76,17 @@
   * [[Husbandry | Bird-Care]]
   * [[OLAC Services | OLAC-Services]]
   * [[Field Station |]]
+  </details>
 
-  <details> Techniques </details>
-  <summary> Protocols, secrets, holy knowledge </summary>
+  <details> Techniques 
+  <summary> Protocols, techniques, and secrets  </summary>
 
   * [[Surgeries]]
   * [[Virus Stuff]]
   * [[Histology]]
   * [[Fixatives]]
   * [[Waste Management]]
+  </details>
 
 * [[Inspections]]
 * [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
