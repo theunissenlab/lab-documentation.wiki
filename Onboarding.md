@@ -2,7 +2,7 @@
 
 1. Get added to the [lab github](https://github.com/theunissenlab) by a current member. If you're reading this you probably already have access.
 
-1. Get added to [Slack](theunissenlab.slack.com). Ask Bill or Kevin or Lily. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
+1. Get added to [Slack](https://theunissenlab.slack.com). Ask Bill or Kevin or Lily. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
 
 1. Request [key card access to LKS](http://neuroscience.berkeley.edu/wp-content/uploads/2016/07/LKSC-Access-Request-Form.pdf). Ask for access to **Room 265** (bays 19 and 20), **basement**, and **floors 2 and 3** (for lab meetings). Fill out the form, have Bill or Frederic sign it, and bring it to the first floor to the building manager (Kris).
 
