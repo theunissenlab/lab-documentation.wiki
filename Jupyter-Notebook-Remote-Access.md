@@ -2,7 +2,9 @@ A convenient work pattern is to run code on the lab workstations running Jupyter
 
 **To configure these settings, check if you have a config file at `~/.jupyter/jupyter_notebook_config.py`. If you don't, generate it with `jupyter notebook --generate-config`.**
 
-## Sophisticated 
+As long as you are connecting through the VPN, setting this all up is relatively unnecessary (VPN traffic is already encrypted).
+
+## Set up HTTPS by creating a signed key and certificate for your jupyter notebook server
 
 https://juno.sh/ssl-self-signed-cert/
 
