@@ -72,7 +72,9 @@
   </details>
 
 
-### [[Wetlab Stuff]]
+### [[Wet lab]]
+<details>
+
 * [[Bird Care]]
 * [[OLAC Services]]
 * [[Waste Management]]
@@ -83,6 +85,8 @@
 * [[Inspections]]
 * [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
 * [[Field Station]]
+
+</details>
 
 ### Equipment
 
