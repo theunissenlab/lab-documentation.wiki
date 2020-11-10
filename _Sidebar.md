@@ -80,11 +80,11 @@
   <details>
   <summary>Protocols, techniques, and secrets  </summary>
 
-  * [[Surgeries]]
-  * [[Virus Stuff]]
-  * [[Histology]]
-  * [[Fixatives]]
-  * [[Waste Management]]
+  * [[Surgeries|]]
+  * [[Virus Stuff|]]
+  * [[Histology|]]
+  * [[Fixatives|]]
+  * [[Waste Management|]]
   </details>
 
   <details>
