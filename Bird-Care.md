@@ -8,7 +8,9 @@ They also give the birds lettuce and egg-food supplement once a week (on Fridays
 
 Someone from the lab should check on the birds every other day or so to make sure everything looks good. In particular the NAF staff never seems to keep the bedding containers full. Also important is that sometimes the water containers not work right and won't dispense water. If you see sick birds in a cage check the water bottles!
 
-We also keep notes of all the breeding ourselves, which is a fair amount of work. We keep the notes two google docs ([nest database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc) and [colony database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc)- available on the lab's google drives [here](https://github.com/theunissenlab/lab-documentation/wiki/Google-Drive)).
+## Breeding
+
+We keep notes of all the breeding ourselves, which is a fair amount of work. We keep the notes on two google docs ([nest database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc) and [colony database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc)- available on the lab's google drives [here](https://github.com/theunissenlab/lab-documentation/wiki/Google-Drive)). Nest boxes are labeled 1-10 on the big flight cages (A and B). They are numbered starting with the two boxes on the side wall (1 and 2) and then continuing on in a right-to-left direction along the top row (3, 4, 5, 6) and then the bottom row (7, 8, 9, 10). 
 
 We are trying to keep our big cages limited to between 10 and 20 birds. To maintain the proper number of birds we often remove eggs from nests so we don't have too many babies. If we don't do this, and we aren't using the birds fast enough, then we can try to [transfer birds](https://www.olac.berkeley.edu/transfer-request) to someone else if they want them, or we might have to euthanize extra animals, but hopefully not very often. 
 
