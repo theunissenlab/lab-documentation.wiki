@@ -44,10 +44,47 @@ We use operant conditioning boxes designed by which are housed in NAF 125. They 
 <br>
 
 <details>
-<summary>2. Preparing stimulus files</summary>
+<summary>3. Run the Test</summary>
 
 <br>
 
+1. Double-check the configuration files, the boxes have a water container, and the feeders have sufficient seed level
+
+2. Ensure that the webcams are on. If not, repeat the "Set up webcams" set from the [preparation](https://github.com/theunissenlab/lab-documentation/wiki/Preparing-the-Pecking-Test/).
+
+3. (Optional) Double-check the preference test microphones are in the proper boxes, local_tlab.py is [correctly configured]((https://github.com/theunissenlab/lab-documentation/wiki/Preparing-the-Pecking-Test/)), and the microphones are on. 
+
+4. Weigh the birds and seed w/ feeder, note all info in the notebook
+  - Birds should not lose more than 10% of their initial weight and should never go below 10g. *Reach out immediately if a bird is in the range 10-11g*.
+
+5. For each box, run `pecking_test run BOXNUM`
+  - To mitigate the consequences of [the program crashing](Troubleshooting-the-Pecking-Test#3-pecking-test-crashing-spontaneously), run it with `keepalive "pecking_test run BOXNUM"` instead to spawn a program that will continuously restart the test if it crashes.
+  - If preference testing is configured, run it with `keepalive "pecking_test run BOXNUM --preference"`. This will spontaneously play back the vocalizations saved in the preference test wav folder (defined in the yaml) with no reward contingency.
+
+
+6. Monitor subjects on the webcams and Jupyter notebook
+
+### Ending the test
+
+1. Stop the `pecking_test` code for all 4 boxes with Ctrl+C
+
+2. Make sure the scale is ready and zeroed, with a nest box with the main entrance taped over.
+
+3. One by one, remove the birds from their operant boxes, weigh them, and put them into their home cage(s). Note their weights and the change in weight in the notebook. I find that it helps to turn off the lights before this step so they are not as likely to fly around if they escape your clutches.
+
+4. For each box, weigh the uneaten seed. Sweep up seed that has fallen out around the feeder and weigh it along with the feeder, and note the total and daily change.
+
+5. (If the birds will be run tomorrow) If the birds did not eat enough or are losing too much weight, weigh out the amount of seed you need to supplement them. [See our current AUP for guidelines]() - they should eat about 2g of seed per day. This is only typically necessary during shaping since when they get good at this task they usually eat enough to stay at a healthy weight.
+
+6. (If the birds will be run tomorrow) **Sign the yellow cage card** with your initials and today's date. This is required to notify OLAC that the birds are supposed to be fasted.
+
+7. (If the birds will not be run tomorrow) Place a feeder in each subject's cage.
+
+6. Return the subjects to the colony room
+
+5. (If you ran preference tests) Remember to turn off the preference test microphones to save battery
+
+6. (If end of week) Clean the pecking test boxes
 Do the following on your workstation (not ideal to do this in 125).
 
 1. Acquire MATLAB code in [this github project](https://github.com/theunissenlab/operant/tree/master/pecking). The file is `Stim_CreaterFET.m`.  We'll update this to python... someday. (TODO: also, run apply_filt first?)
