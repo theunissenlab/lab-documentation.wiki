@@ -109,7 +109,7 @@ Do this for each box:
 
 
 
-## 3 Shaping (initial training of birds on the task)
+## 2 Shaping (initial training of birds on the task)
 
 The shaping procedure originall developed by Julie works quite nicely and takes about 1-2 weeks. Nearly every subject will successfully learn the task (though we've seen that males seem to be slower to explore at the beginning). The [original documentation is on Google Drive](https://docs.google.com/document/d/1Y8LoRRMVmlmyogwoNkdUpcGMJc_ZwLDHiJvbEAQT7zE/edit).
 
