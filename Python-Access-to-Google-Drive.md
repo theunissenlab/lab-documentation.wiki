@@ -5,7 +5,7 @@ Google Drive's web interface sucks and is terrible for uploading/downloading/bro
 Install the latest version of our custom python package [gdrive-access](https://github.com/theunissenlab/gdrive_python). Follow the link for installation and usage instructions.
 
 ```
-pip install git+https://github.com/theunissenlab/gdrive_python@v0.0.1
+pip install git+https://github.com/theunissenlab/gdrive_python@v0.0.2
 ```
 
 
