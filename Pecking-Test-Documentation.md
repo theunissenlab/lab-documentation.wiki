@@ -53,9 +53,9 @@ echo $PYTHONPATH
 
 Listing the contents of these relevant directories will show you why:
 
-  * First, `ls -alh /home/fet/python_path` shows you that this directory has a symlink directly to `/home/fet/code/pyoperant/pyoperant`, which is why you can import and run code for [operating pecking boxes for shaping]().
+  * First, `ls -alh /home/fet/python_path` shows you that this directory has a symlink directly to `/home/fet/code/pyoperant/pyoperant`, which is why you can import and run code for [operating pecking boxes for shaping](Running-the-Pecking-Test#3-shaping-initial-training-of-birds-on-the-task).
 
-  * Second, `ls -alh /home/fet/bin` includes the programs `pecking_test`, [which is used each day to run the pecking test](), and `keepalive`, which is used to [continuously restart a program if it crashes]().
+  * Second, `ls -alh /home/fet/bin` includes the programs `pecking_test`, [which is used each day to run the pecking test](), and `keepalive`, which is used to [continuously restart a program if it crashes](Troubleshooting-the-Pecking-Test#3-pecking-test-crashing-spontaneously).
 
 ### 2 Audio software and hardware
 
