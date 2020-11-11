@@ -128,7 +128,7 @@ On a daily basis, you need to do three things:
 
 1. Put the microphone in the appropriate box and turn it on in the morning and off at night.
 
-2. Tell pyoperant which box has a microphone. You do this by commenting out or in the appropriate line of code in local_tlab.py:
+2. Tell pyoperant which box has a microphone. You do this by commenting out or in the appropriate line of code in /home/fet/code/pyoperant/pyoperant/tlab/local_tlab.py: # Roccat line of code goes here (TODO)
 
 3. Add '--preference' to the end of the command to invoke the pecking test.
 
