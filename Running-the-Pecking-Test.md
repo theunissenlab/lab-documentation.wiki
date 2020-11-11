@@ -144,7 +144,7 @@ class Box5(Panel125):
         super(Box5, self).__init__(name="Box 5",
                                    arduino="/dev/ttyArduino_box5",
                                    speaker="speaker0",
-**                                #    mic="ROCCAT Juke: USB Audio (hw:2,0)",**
+                                #    mic="ROCCAT Juke: USB Audio (hw:2,0)",
                                    *args, **kwargs)
 
 
@@ -154,7 +154,7 @@ class Box6(Panel125):
         super(Box6, self).__init__(name="Box 6",
                                    arduino="/dev/ttyArduino_box6",
                                    speaker="speaker1",
-**                                   mic="ROCCAT Juke: USB Audio (hw:2,0)",**
+                                   mic="ROCCAT Juke: USB Audio (hw:2,0)",
                                    *args, **kwargs)
 
 3. Add '--preference' to the end of the command to invoke the pecking test.
