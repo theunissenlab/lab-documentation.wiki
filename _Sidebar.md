@@ -78,7 +78,7 @@
   </details>
 
   <details>
-  <summary>Protocols, techniques, and secrets  </summary>
+  <summary>Protocols, techniques, and recipes</summary>
 
   * [[Surgeries|]]
   * [[Virus Stuff|Virus-Stuff]]
