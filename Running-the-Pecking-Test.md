@@ -135,7 +135,27 @@ On a daily basis, you need to do three things:
 
 1. Put the microphone in the appropriate box and turn it on in the morning and off at night.
 
-2. Tell pyoperant which box has a microphone. You do this by commenting out or in the appropriate line of code in /home/fet/code/pyoperant/pyoperant/tlab/local_tlab.py: # Roccat line of code goes here (TODO)
+2. Tell pyoperant which box has a microphone. You do this by commenting out or in the appropriate line of code in /home/fet/code/pyoperant/pyoperant/tlab/local_tlab.py.
+For instance, to switch the mic between Box 5 and Box 6 you would access local_tlab.py (usually usuing Atom) on ChubbyNinja (computer monitor on left, which controls box 5 and 6). The line with the ROCCAT mic should either be commented out in Box5 (add a '#') or Box6. The configuration below would be to run the preference test on Box 6:
+ 
+class Box5(Panel125):
+
+    def __init__(self, *args, **kwargs):
+        super(Box5, self).__init__(name="Box 5",
+                                   arduino="/dev/ttyArduino_box5",
+                                   speaker="speaker0",
+**                                #    mic="ROCCAT Juke: USB Audio (hw:2,0)",**
+                                   *args, **kwargs)
+
+
+class Box6(Panel125):
+
+    def __init__(self, *args, **kwargs):
+        super(Box6, self).__init__(name="Box 6",
+                                   arduino="/dev/ttyArduino_box6",
+                                   speaker="speaker1",
+**                                   mic="ROCCAT Juke: USB Audio (hw:2,0)",**
+                                   *args, **kwargs)
 
 3. Add '--preference' to the end of the command to invoke the pecking test.
 
