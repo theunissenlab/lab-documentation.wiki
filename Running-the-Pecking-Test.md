@@ -19,13 +19,26 @@ These are instructions for running an experiment using the operant boxes for sou
 We use operant conditioning boxes designed by which are housed in NAF 125. They are controlled by two linux boxes and interface with the boxes via arduinos.
 
 <details>
-<summary>1. Preparing boxes and testing the box functions are working</summary>
+<summary>1. Preparing boxes </summary>
 
 <br>
 
-* Make sure the operant boxes are clean. Prepare a water container for each one.
+* Make sure the operant boxes are clean. 
+* Make sure each box has a clean water.
+* Weigh the food hopper for each box and record the value (on both the lab notebook and the google sheet). TODO: link google sheet
+* Test that each box is working. 
 
-* For each box, open up a terminal and type `pecking_test test 2`. Replace 2 with all boxes you need to test (remember one computer is in charge of only boxes 2 and 3, and the other in charge of 5 and 6).
+</details>
+
+<details>
+<summary>2. Testing boxes </summary>
+
+<br>
+
+* For each box, go to the yaml file (Box2.yaml) and change the subject name to 'test'. 
+* Type 'pecking_test run 2' (for box 2), or 'pecking_test run 2 --preference', as appropriate.
+* Verify you can hear the audio, the button works, and the hopper goes up and down.
+* Change the yaml files back to the appropriate subject names. 
 
 </details>
 <br>
