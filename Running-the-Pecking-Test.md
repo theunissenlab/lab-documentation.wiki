@@ -6,7 +6,7 @@ These are instructions for running an experiment using the operant boxes for sou
 
 ## Table of Contents
 
-1. Preparing for an experiment
+1. Preparing for an experiment (daily chores)
 
 2. Day to day operation
 
