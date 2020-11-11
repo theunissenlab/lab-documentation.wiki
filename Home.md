@@ -1,4 +1,4 @@
-## Welcome to the Theunissen Lab wiki
+## Welcome to the Theunissen Lab wiki (งツ)ว
 
 If you're new, **[[start here|Onboarding]]**.
 
