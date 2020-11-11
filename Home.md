@@ -10,7 +10,7 @@ If you learn something new while getting set up, or while following unclear inst
 2. On the results page, select the Wikis section to filter to results from the wiki.
 
 
-<img src="https://github.com/theunissenlab/lab-documentation/blob/master/SearchingTheWiki.gif " data-canonical-src="https://github.com/theunissenlab/lab-documentation/blob/master/SearchingTheWiki.gif " width="535" height="310" />
+<img src="https://github.com/theunissenlab/lab-documentation/blob/master/SearchingTheWiki.gif " data-canonical-src="https://github.com/theunissenlab/lab-documentation/blob/master/SearchingTheWiki.gif " width="536" height="315" />
 
 ## Weekly events
 
