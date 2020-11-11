@@ -74,31 +74,31 @@
 
   * [[Husbandry | Bird-Care]]
   * [[OLAC Services | OLAC-Services]]
-  * [[Field Station |]]
+  * [[Field Station | Field-Station]]
   </details>
 
   <details>
   <summary>Protocols, techniques, and secrets  </summary>
 
   * [[Surgeries|]]
-  * [[Virus Stuff|]]
+  * [[Virus Stuff|Virus-Stuff]]
   * [[Histology|]]
   * [[Fixatives|]]
-  * [[Waste Management|]]
+  * [[Waste Management|Waste-Management]]
   </details>
 
   <details>
   <summary>Hardware, software, and techniques for ephys </summary>
 
-  * [[Neurophys Pipeline| Neurophysiology Pipeline]]
-  * [[Ephys Hardware]]
+  * [[Neurophys Pipeline| Neurophysiology-Pipeline]]
+  * [[Ephys Hardware|Ephys-Hardware]]
   * [[Spike sorting | Spike-sorting]]
   </details>
 
   <details>
   <summary>Instructions for individual pieces of equipment</summary>
 
-  * [[Pipette Puller |test]]
+  * [[Pipette Puller |Pipette-Puller]]
   * [[Stereotax |]]
   * [[Air Table |]]
   * [[Micromanipulators |]]
