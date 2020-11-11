@@ -6,7 +6,9 @@ If you learn something new while getting set up, or while following unclear inst
 
 ## Searching the Wiki
 
-To search for a topic, use GitHub's built in search function in the top left and search "in this repository". When you get to the results page, select ["Wikis"](https://github.com/theunissenlab/lab-documentation/search?q=&type=wikis) on the results page that appears.
+1. Use GitHub's built in search in the top left and choose "In this repository"
+
+2. On the results page, select the Wikis section to filter to results from the wiki.
 
 ## Weekly events
 
