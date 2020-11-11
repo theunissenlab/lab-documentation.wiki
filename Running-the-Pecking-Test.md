@@ -8,7 +8,7 @@ These are instructions for running an experiment using the operant boxes for sou
 
 ## Table of Contents
 
-1. Preparing for an experiment (daily chores)
+1. Preparing for an experiment (before bringing the birds in)
 
 2. Run the Test
 
@@ -58,11 +58,16 @@ We use operant conditioning boxes designed by which are housed in NAF 125. They 
 2. (Optional) Double-check the preference test microphones are in the proper boxes, local_tlab.py is [correctly configured]((https://github.com/theunissenlab/lab-documentation/wiki/Preparing-the-Pecking-Test/)), and the microphones are on. 
 
 3. Weigh the birds and seed w/ feeder, note all info in the notebook
+  - Bring the birds in from the colony room on a cart.
+  - Tare the scale with the nest box on it, with the lid on and tape across the front opening.
+  - To help catch the birds, turn the lights off in room 125, which settles the birds. It may be necessary to turn the monitors off as well to get the room dark enough for them to stop trying to fly.
+  - Weight the bird in the nest box, then put it in the appropriate cage.
+  - Immediately after putting each bird in his or her box run the program (step 4). Ideally birds will never be in the boxes without the program running. But you also don't want the program running without a bird in the box, especially if you're doing preference tests.
   - Birds should not lose more than 10% of their initial weight and should never go below 10g. *Reach out immediately if a bird is in the range 10-11g*.
 
 4. For each box, run `pecking_test run BOXNUM`
-  - To mitigate the consequences of [the program crashing](Troubleshooting-the-Pecking-Test#3-pecking-test-crashing-spontaneously), run it with `keepalive "pecking_test run BOXNUM"` instead to spawn a program that will continuously restart the test if it crashes. As of 11/20 this hasn't been working.
-  - If preference testing is configured, run it with `keepalive "pecking_test run BOXNUM --preference"`. This will spontaneously play back the vocalizations saved in the preference test wav folder (defined in the yaml) with no reward contingency.
+  - To mitigate the consequences of [the program crashing](Troubleshooting-the-Pecking-Test#3-pecking-test-crashing-spontaneously), run it with `keepalive "pecking_test run BOXNUM"` instead to spawn a program that will continuously restart the test if it crashes. **As of 11/20 this hasn't been working.**
+  - If preference testing is configured, run it with `keepalive "pecking_test run BOXNUM --preference"`. This will spontaneously play back the vocalizations saved in the preference test wav folder (defined in the yaml) with no reward contingency. See Preference Test Instructions at the end of this document as well.
 
 
 5. Monitor subjects on the webcams and Jupyter notebook. 
@@ -71,7 +76,7 @@ We use operant conditioning boxes designed by which are housed in NAF 125. They 
 
 ## 3 Ending the test
 
-1. Stop the `pecking_test` code for all 4 boxes with Ctrl+C
+1. Stop the `pecking_test` code for all 4 boxes with Ctrl+C. If you used the keepalive command you may have to force quit the program, which you can do by closing the terminal window. IMPORTANT: If you force quit the program you need to check if the process is still running in the background. To do this search for processes with the keyword 'pecking' by using the command TODO WHAT IS THE COMMAND. Ignore processes that are jupyter notebooks, but if you find ghost processes you kill them with the command TODO DETAIL THIS MUCH BETTER.
 
 2. Make sure the scale is ready and zeroed, with a nest box with the main entrance taped over.
 
