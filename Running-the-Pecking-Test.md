@@ -1,4 +1,4 @@
-# Running the pecking test
+# Day to day operation of the pecking test
 
 **[Jump straight to Troubleshooting](Troubleshooting-the-Pecking-Test)** if something's broken and you are trying to fix it. Detailed notes of the setup and configuration of the pecking test in NAF 125 is [here](Pecking-Test-Documentation).
 
