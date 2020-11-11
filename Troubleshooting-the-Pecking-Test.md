@@ -88,6 +88,8 @@ In depth debugging will require you to [understand the audio device configuratio
 
 4. [Restart udev](Troubleshooting-the-Pecking-Test#8-commands-for-restartingreloading-audio-software) (the lowest level of the bunch - this is the linux device manager that sees connected devices (e.g. soundcard) and maps it to a name "Analog" as seen in the alsa conf)
 
+5. Unplug all usb devices and plug them back in. Retry previous steps and/or reboot the entire computer.
+
 ## 4 No sound coming from speakers
 
 This can be caused by many things. Here are things to try that might lead you to a solution.
