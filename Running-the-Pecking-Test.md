@@ -127,9 +127,9 @@ In [4]: b.feeder.feed(30)
 
 ## 5 Preference Tests
 
-We typically run preference tests at the same time as the operant conditioning pecking tests. This means we play distance calls periodically into the box and record audio for a few seconds afterwards (TODO exactly how many seconds?). Only one box from each computer can run a preference test at a time (either Box 2 OR Box 3, and either Box 5 OR Box 6).
+We typically run preference tests at the same time as the operant conditioning pecking tests. This means we play distance calls periodically into the box and record audio for a few seconds afterwards (TODO exactly how many seconds?). Only one box from each computer can run a preference test at a time (either Box 2 OR Box 3, and either Box 5 OR Box 6), and thus we typically switch from box to box each day.
 
-For detailed instructions on how to initially set the preference test and stimuli up, go to: LINK HERE
+For detailed instructions on how to initially set up the preference test and stimuli up, go to: [Preparing the pecking test](https://github.com/theunissenlab/lab-documentation/wiki/Preparing-the-Pecking-Test)
 
 On a daily basis, you need to do three things:
 
@@ -159,4 +159,4 @@ class Box6(Panel125):
 
 3. Add '--preference' to the end of the command to invoke the pecking test.
 
-Audio files get saved into the data folder and you can look at them to make sure the mic is working.
+Audio files get saved into the data folder (for instance: /home/fet/data/GreWhi2703M/031120/audio_recordings/GreWhi2703M_trialdata_20201103095214/trial1.wav) and you can look at them to make sure the mic is working. 
