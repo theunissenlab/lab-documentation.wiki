@@ -4,6 +4,8 @@
 
 These are instructions for running an experiment using the operant boxes for sound discrimination in zebra finches, as see in previous work from the lab such as [this one by Julie](https://www.ncbi.nlm.nih.gov/pubmed/30279497). The [original version of this page is on our Google Drive.](https://docs.google.com/document/d/1Y8LoRRMVmlmyogwoNkdUpcGMJc_ZwLDHiJvbEAQT7zE/edit)
 
+[Preparing the pecking test](https://github.com/theunissenlab/lab-documentation/wiki/Preparing-the-Pecking-Test)has more information about how to set up the hardware and software at the beginning of an experiment.
+
 ## Table of Contents
 
 1. Preparing for an experiment (daily chores)
