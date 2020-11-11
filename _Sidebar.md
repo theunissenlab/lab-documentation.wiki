@@ -64,6 +64,7 @@
   <summary>Pecking Test (NAF 125)</summary>
 
   * [[How to run the pecking test | Running-the-Pecking-Test]]
+  * [[How to set up the pecking test | Preparing-the-Pecking-Test
   * [[System software and hardware documentation | Pecking-Test-Documentation]]
   * [[Troubleshooting | Troubleshooting-the-Pecking-Test]]
 
