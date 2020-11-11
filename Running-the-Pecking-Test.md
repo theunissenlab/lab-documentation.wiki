@@ -14,6 +14,8 @@ These are instructions for running an experiment using the operant boxes for sou
 
 4. Shaping (initial training of birds on the task)
 
+5. Preference Test Instructions
+
 ---
 
 ## 1 Preparing for an experiment
@@ -115,3 +117,19 @@ In [4]: b.feeder.feed(30)
 12. Once the bird fed itself for 5-10 times increase the percentage of unrewarded stim to 50% (50% rewarded)
 13. Once it fed for 5 times, increase the percentage of unrewarded stim to 80% (20% rewarded).
 14. At this point we want a test where the subject is significantly interrupting nonrewarded stimuli compare to the reward. Use `pecking_test data` or check the Jupyter notebook to find out. When that test is significant, we can move forward!
+
+## 5 Preference Tests
+
+We typically run preference tests at the same time as the operant conditioning pecking tests. This means we play distance calls periodically into the box and record audio for a few seconds afterwards (TODO exactly how many seconds?). Only one box from each computer can run a preference test at a time (either Box 2 OR Box 3, and either Box 5 OR Box 6).
+
+For detailed instructions on how to initially set the preference test and stimuli up, go to: LINK HERE
+
+On a daily basis, you need to do three things:
+
+1. Put the microphone in the appropriate box and turn it on in the morning and off at night.
+
+2. Tell pyoperant which box has a microphone. You do this by commenting out or in the appropriate line of code in local_tlab.py:
+
+3. Add '--preference' to the end of the command to invoke the pecking test.
+
+Audio files get saved into the data folder and you can look at them to make sure the mic is working.
