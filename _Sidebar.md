@@ -63,6 +63,17 @@
 
 ### Wet lab
 
+#### Animal Care
+
+  <details>
+  <summary>Husbandry, Who to call, Recordkeeping...</summary>
+
+  * [[Husbandry | Bird-Care]]
+  * [[OLAC Services | OLAC-Services]]
+  * [[Field Station | Field-Station]]
+  * [[Inspections]]
+  </details>
+
 #### Behavior
 
   <details>
@@ -73,17 +84,6 @@
   * [[System software and hardware documentation | Pecking-Test-Documentation]]
   * [[Troubleshooting | Troubleshooting-the-Pecking-Test]]
 
-  </details>
-
-#### Animal Care
-
-  <details>
-  <summary>Husbandry, Who to call, Recordkeeping...</summary>
-
-  * [[Husbandry | Bird-Care]]
-  * [[OLAC Services | OLAC-Services]]
-  * [[Field Station | Field-Station]]
-  * [[Inspections]]
   </details>
 
 #### Surgeries, Histology, Imaging
