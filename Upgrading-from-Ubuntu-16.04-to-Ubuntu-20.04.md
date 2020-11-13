@@ -125,3 +125,7 @@ Before I could run this, I had to reboot goats. The upgrader recommends to not d
 The download takes about 5 minutes. When the download finishes there's no turning back and you need to wait for the whole update process to complete. It took about an hour for me on goats.
 
 It also gave me a prompt to remove obsolete packages and that it could take several hours to do so. They were right - this took quite a long time. But I think its good to do so or else packages that are no longer needed in newer versions of Ubuntu will be taking up disk space later on.
+
+When this was finished a reboot was in order.
+
+Unfortunately, after rebooting I got a login window with the main ubuntu user and a "slurm" user. I think the slurm thing is fine, but when trying to log in as myself I reached a [login loop](Troubleshooting-the-Network#i-cant-log-in-on-my-ubuntu-workstation--login-loop). But after Ctrl-Alt-F3 I could log in as myself and saw that the remote drives were successfully mounted. So its seems most likely to be a display manager compatibility issue.
