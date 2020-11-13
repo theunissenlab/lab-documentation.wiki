@@ -40,6 +40,9 @@
   * [[Set up MATLAB | ]]
   * [[Using savio (computing cluster) | Using-Savio ]]
   * [[Connecting to our network from savio|Using-Savio#accessing-the-lab-network-from-savio]]
+  * [[ Useful guides | Useful-guides ]]
+  * [[ GPU/multiprocessing info | Make-computer-go-faster ]]
+
   </details>
 
   <details>
@@ -60,6 +63,8 @@
 
 ### Wet lab
 
+#### Behavior
+
   <details>
   <summary>Pecking Test (NAF 125)</summary>
 
@@ -70,13 +75,18 @@
 
   </details>
 
+#### Animal Care
+
   <details>
   <summary>Husbandry, Who to call, Recordkeeping...</summary>
 
   * [[Husbandry | Bird-Care]]
   * [[OLAC Services | OLAC-Services]]
   * [[Field Station | Field-Station]]
+  * [[Inspections]]
   </details>
+
+#### Surgeries, Histology, Imaging
 
   <details>
   <summary>Protocols, techniques, and recipes</summary>
@@ -89,14 +99,6 @@
   </details>
 
   <details>
-  <summary>Hardware, software, and techniques for ephys </summary>
-
-  * [[Neurophys Pipeline| Neurophysiology-Pipeline]]
-  * [[Ephys Hardware|Ephys-Hardware]]
-  * [[Spike sorting | Spike-sorting]]
-  </details>
-
-  <details>
   <summary>Instructions for individual pieces of equipment</summary>
 
   * [[Pipette Puller |Pipette-Puller]]
@@ -106,9 +108,26 @@
   * [[Isoflurane Machine |]]
   </details>
 
-* [[Inspections]]
+  <details>
+  <summary>Imaging</summary>
+
+  * [[Post-Mortem Imaging]]
+  * [[Whole Brain Clearing]]
+  </details>
+
+### Other resources
+
 * [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
-* [[Field Station]]
+
+### Data analysis
+
+  <details>
+  <summary>Hardware, software, and techniques for ephys </summary>
+
+  * [[Neurophys Pipeline| Neurophysiology-Pipeline]]
+  * [[Ephys Hardware|Ephys-Hardware]]
+  * [[Spike sorting | Spike-sorting]]
+  </details>
 
 </details>
 
@@ -116,12 +135,7 @@
 
 
 
-### [[Post-Mortem Imaging]]
-* [[Whole Brain Clearing]]
-### [[Software|Software]]
-* [[ Useful guides | Useful-guides ]]
-* [[ Make computer go faster | Make-computer-go-faster ]]
-* [[ Windows Python Setup | Windows-Python-Setup ]]
+
 
 ### [[Contacts|Contacts]]
 
