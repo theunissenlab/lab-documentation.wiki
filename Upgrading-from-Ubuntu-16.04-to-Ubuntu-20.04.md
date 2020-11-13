@@ -148,5 +148,5 @@ Before you can do the next step, you'll probably need to reboot.
 
 Finally, you can run the update. There are couple prompts, including confirming that "some third party entries in your sources.list were disabled" as well as another prompt confirming the download (2GB) which should take about 2 minutes on the lab network, and then the upgrade process which will take a much longer time. This takes at most 4 hours but potentially much less (I left the computer to do a surgery).
 
-There will be one more prompt once the upgrade is completed to remove obsolete packages. It warns you it may take a while (like last time). I hit yes at 2:04pm.
+There will be one more prompt once the upgrade is completed to remove obsolete packages. It warns you it may take a while (like last time). This actually went quite fast, probably because they were mostly removed in the first upgrade.
 
