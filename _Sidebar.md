@@ -104,6 +104,7 @@
   <summary>Instructions for individual pieces of equipment</summary>
 
   * [[Pipette Puller |Pipette-Puller]]
+  * [[Nanoject |]]
   * [[Stereotax |]]
   * [[Air Table |]]
   * [[Micromanipulators |]]
