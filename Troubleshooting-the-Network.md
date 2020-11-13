@@ -20,7 +20,7 @@ In all cases, the first thing to do is press **Ctrl-Alt-F1** (Ctrl-Alt-F2 or F3 
 
 * If you can't log in as yourself, there is probably a problem with the network, zebra, or the local ldap config (since your user account is stored on the ldap server which is zebra). Try logging in as the local user "ubuntu" to continue debugging.
 
-* If you log in, see if the shared data drives are available (`ls /auto/fhome/`, `ls /auto/zdrive/`, `ls /auto/tdrive`. If they aren't there (especially `/auto/fhome/`), follow the troubleshooting for [I can't see the shared data drives](Network-Admin#i-cant-see-the-shared-data-drives).
+* If you log in, see if the shared data drives are available (`ls /auto/fhome/`, `ls /auto/zdrive/`, `ls /auto/tdrive`. If they aren't there (especially `/auto/fhome/`), follow the troubleshooting for [I can't see the shared data drives](Troubleshooting-the-Network#i-cant-see-the-shared-data-drives).
 
 * If you log in and the shared drives are there, it may be a problem with the display manager. It is likely caused by some software that had been installed at some point, and also occurred for me when upgrading from Ubuntu version 16.04 to 18.04. You can [try switching the display manager](https://vitux.com/some-common-ubuntu-display-managers-and-how-to-switch-between-them/) and see if that fixes the problem. `cat /etc/X11/default-display-manager` will show you your current display manager.
 
@@ -58,7 +58,7 @@ sudo mount -t nfs nashome:/raid/data/_NAS_NFS_Exports_/homes/fethome /auto/fhome
 
 * While you can connect to *zebra* as any user, *finch* only has two users: root and ubuntu. Make sure you are connecting with `ssh ubuntu@finch`, not just `ssh finch`.
 
-* Try connecting to *zebra* with its [external IP address](Network-Architecture#i-network-diagram). Same for *finch*. If you can't, the server you are connecting to might be down. If you can connect with the external IP but not the internal IP / hostname, then the problem is probably in the network. In particular, [the link between *zebra* and *finch* may be down (see next section)](Network-Admin#i-cant-connect-to-zebra-from-finch-or-vice-versa).
+* Try connecting to *zebra* with its [external IP address](Network-Architecture#i-network-diagram). Same for *finch*. If you can't, the server you are connecting to might be down. If you can connect with the external IP but not the internal IP / hostname, then the problem is probably in the network. In particular, [the link between *zebra* and *finch* may be down (see next section)](Troubleshooting-the-Network#i-cant-connect-to-zebra-from-finch-or-vice-versa).
 
 ## I can't connect to *zebra* from *finch* (or vice versa)
 
