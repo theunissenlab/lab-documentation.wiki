@@ -1,6 +1,6 @@
 ## Contents
-### [[1 Home | Home]]
-### [[2 Onboarding | Onboarding]]
+### [[Home | Home]]
+### [[Onboarding | Onboarding]]
 
 ### General
 
@@ -12,7 +12,7 @@
    * [[Reserving Conference Rooms]]
    </details>
 
-### 4 Dry lab
+### Dry lab
 
   <details>
   <summary>Getting connected to the lab network</summary>
@@ -61,7 +61,7 @@
 
   </details>
 
-### 5 Wet lab
+### Wet lab
 
 #### Animal Care
 
