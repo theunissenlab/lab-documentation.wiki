@@ -146,3 +146,5 @@ Before you can do the next step, you'll probably need to reboot.
 
 ## 7 sudo do-release-upgrade
 
+Finally, you can run the update. There are couple prompts, including confirming that "some third party entries in your sources.list were disabled" as well as another prompt confirming the download (2GB) which should take about 2 minutes on the lab network, and then the upgrade process which will take a much longer time. Started at 10:10am... will come back to check when it ends.
+
