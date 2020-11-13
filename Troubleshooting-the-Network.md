@@ -22,7 +22,7 @@ In all cases, the first thing to do is press **Ctrl-Alt-F1** (Ctrl-Alt-F2 or F3 
 
 * If you log in, see if the shared data drives are available (`ls /auto/fhome/`, `ls /auto/zdrive/`, `ls /auto/tdrive`. If they aren't there (especially `/auto/fhome/`), follow the troubleshooting for [I can't see the shared data drives](Troubleshooting-the-Network#i-cant-see-the-shared-data-drives).
 
-* If you log in and the shared drives are there, it may be a problem with the display manager. It is likely caused by some software that had been installed at some point, and also occurred for me when upgrading from Ubuntu version 16.04 to 18.04. You can [try switching the display manager](https://vitux.com/some-common-ubuntu-display-managers-and-how-to-switch-between-them/) and see if that fixes the problem. `cat /etc/X11/default-display-manager` will show you your current display manager.
+* If you log in and the shared drives are there, it may be a problem with the display manager. It is likely caused by some software that had been installed at some point, and also occurred for me when upgrading from Ubuntu version 16.04 to 18 and 20. You can [try switching the display manager](https://vitux.com/some-common-ubuntu-display-managers-and-how-to-switch-between-them/) and see if that fixes the problem. `cat /etc/X11/default-display-manager` will show you your current display manager. `sudo dpkg-reconfigure gdm3` gives a window with the option of switching the default display manager. If just upgraded to 20.04, try switching to lightdm?
 
 * Finally, you could [try these solutions](https://www.maketecheasier.com/fix-ubuntu-login-loop/).
 
