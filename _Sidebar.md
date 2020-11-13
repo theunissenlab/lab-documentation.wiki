@@ -1,18 +1,18 @@
 ## Contents
-### [[Home | Home]]
-### [[ Onboarding | Onboarding]]
+### [[1 Home | Home]]
+### [[2 Onboarding | Onboarding]]
 
 ### General
 
-  <details>
-  <summary>Office Stuff (Reserving rooms, reimbursements, ...)</summary>
+   <details>
+   <summary>Office Stuff (Reserving rooms, reimbursements, ...)</summary>
 
-  * [[Calendars | Calendars]]
-  * [[Reimbursements and BearBuy|Reimbursements and BearBuy]]
-  * [[Reserving Conference Rooms]]
-  </details>
+   * [[Calendars | Calendars]]
+   * [[Reimbursements and BearBuy|Reimbursements and BearBuy]]
+   * [[Reserving Conference Rooms]]
+   </details>
 
-### Dry lab
+### 4 Dry lab
 
   <details>
   <summary>Getting connected to the lab network</summary>
@@ -61,7 +61,7 @@
 
   </details>
 
-### Wet lab
+### 5 Wet lab
 
 #### Animal Care
 
@@ -91,6 +91,8 @@
   <details>
   <summary>Protocols, techniques, and recipes</summary>
 
+  * [[ How to do a surgery ]]
+  * [[ How to do a perfusion ]]
   * [[Surgeries|]]
   * [[Virus Stuff|Virus-Stuff]]
   * [[Histology|]]
@@ -115,11 +117,15 @@
   * [[Whole Brain Clearing]]
   </details>
 
-### Other resources
+#### Electrophysiology
 
-* [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
+  <details>
+  <summary>Instructions</summary>
 
-### Data analysis
+  * [[How to do an acute recording]]
+  * [[How to do a chronic recording]]
+
+  </details>
 
   <details>
   <summary>Hardware, software, and techniques for ephys </summary>
@@ -128,6 +134,12 @@
   * [[Ephys Hardware|Ephys-Hardware]]
   * [[Spike sorting | Spike-sorting]]
   </details>
+
+
+### Other resources
+
+* [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
+
 
 </details>
 
