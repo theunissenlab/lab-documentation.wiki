@@ -128,4 +128,4 @@ It also gave me a prompt to remove obsolete packages and that it could take seve
 
 When this was finished a reboot was in order.
 
-Unfortunately, after rebooting I got a login window with the main ubuntu user and a "slurm" user. I think the slurm thing is fine, but when trying to log in as myself I reached a [login loop](Troubleshooting-the-Network#i-cant-log-in-on-my-ubuntu-workstation--login-loop). But after Ctrl-Alt-F3 I could log in as myself and saw that the remote drives were successfully mounted. So its seems most likely to be a display manager compatibility issue.
+Unfortunately, after rebooting I got a login window with the main ubuntu user and a "slurm" user. I think the slurm thing is fine, but when trying to log in as myself I reached a [login loop](Troubleshooting-the-Network#i-cant-log-in-on-my-ubuntu-workstation--login-loop). But after Ctrl-Alt-F3 I could log in as myself and saw that the remote drives were successfully mounted. So its seems most likely to be a display manager compatibility issue. Not sure if I should try to fix this or just keep the upgrade going to 20.04...
