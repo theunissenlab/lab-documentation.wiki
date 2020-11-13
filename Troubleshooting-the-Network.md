@@ -16,7 +16,15 @@ To add a new entry, modify this template and create a new ldif file. Add the ldi
 
 One common problem you may encounter on Ubuntu is that you put in your password on the login screen and it looks like its logging you in but you come back to the login screen again. This is typically caused when the user's home folder is inaccessible for some reason.
 
-In all cases, the first thing to do is press **Ctrl-Alt-F1** to enter the command shell (You can return to the GUI with Ctrl-Alt-F7), then follow the troubleshooting for [I can't see the shared data drives](Network-Admin#i-cant-see-the-shared-data-drives).
+In all cases, the first thing to do is press **Ctrl-Alt-F1** (Ctrl-Alt-F2 or F3 on Ubuntu 18.04) to enter the command shell (You can return to the GUI with Ctrl-Alt-F7) and try to log in.
+
+* If you can't log in as yourself, there is probably a problem with the network, zebra, or the local ldap config (since your user account is stored on the ldap server which is zebra). Try logging in as the local user "ubuntu" to continue debugging.
+
+* If you log in, see if the shared data drives are available (`ls /auto/fhome/`, `ls /auto/zdrive/`, `ls /auto/tdrive`. If they aren't there (especially `/auto/fhome/`), follow the troubleshooting for [I can't see the shared data drives](Network-Admin#i-cant-see-the-shared-data-drives).
+
+* If you log in and the shared drives are there, it may be a problem with the display manager. It is likely caused by some software that had been installed at some point, and also occurred for me when upgrading from Ubuntu version 16.04 to 18.04. You can [try switching the display manager](https://vitux.com/some-common-ubuntu-display-managers-and-how-to-switch-between-them/) and see if that fixes the problem. `cat /etc/X11/default-display-manager` will show you your current display manager.
+
+* Finally, you could [try these solutions](https://www.maketecheasier.com/fix-ubuntu-login-loop/).
 
 ## I can't see the shared data drives
 
