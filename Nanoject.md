@@ -2,7 +2,7 @@ We inject viruses and tracers and other agents into the brain using our Nanoject
 
 Only use Drummond replacement tubes for injection pipettes. The diameter is crucial.
 
-Back fill the pipette with oil. Slide the pipette onto the nanoject. You have to get it past an O-ring- you should feel pressure, push harder, and it will slip 1mm further. 
+Back fill the pipette with oil. Slide the pipette onto the nanoject. You have to get it past an O-ring- you should feel pressure, push harder, and it will slip 1mm further. Then place the tip of the pipette into your solution and use the 'fill' button to suck up the solution. If it won't go up, and bubbles start coming out the back of the pipette, it means it's either clogged or your tip is too small. Cut the tip and try again.
 
 The tubes are 1.14mm O.D. x 3.5" length x .53mm I.D. 
 **This means each 1mm of travel equals 220 microliters. The meniscus appears to be about .5mm. This gives you an idea if it's working and how much is injecting. **
