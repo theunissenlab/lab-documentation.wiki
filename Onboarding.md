@@ -1,12 +1,14 @@
 # Things to do to get set up in the lab
 
-1. Get added to the [lab github](https://github.com/theunissenlab) by a current member. If you're reading this you probably already have access.
+1. Create a GitHub account if you don't have one and get added to the [lab github](https://github.com/theunissenlab) by a current member. If you're reading this you probably already have access.
+
+1. Bookmark this wiki: [https://github.com/theunissenlab/lab-documentation/wiki](https://github.com/theunissenlab/lab-documentation/wiki)
 
 1. Get added to [Slack](https://theunissenlab.slack.com). Ask Bill or Kevin or Lily. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
 
 1. Request [key card access to LKS](http://neuroscience.berkeley.edu/wp-content/uploads/2016/07/LKSC-Access-Request-Form.pdf). Ask for access to **Room 265** (bays 19 and 20), **basement**, and **floors 2 and 3** (for lab meetings). Fill out the form, have Bill or Frederic sign it, and bring it to the first floor to the building manager (Kris).
 
-1. Get a user account and password on the lab network (currently only Frederic and Kevin knows how to do this?), and [[set up your VPN access|Connecting-to-the-lab-VPN]] for your own convenience if you want to connect from home.
+1. Get a user account and password on the lab network. Get someone with zebra access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] for your own convenience if you want to connect from home.
 
 1. Ask Frederic or Julie for access to the [lab's Google calendar](https://github.com/theunissenlab/lab-documentation/wiki/Calendars).
 
