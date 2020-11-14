@@ -1,6 +1,6 @@
-Make sure you do everything in [onboarding](Onboarding) first to have your lab user account set up.
-
 ## How do I get remote access to the lab computers and data?
+
+1. Get a user account. Have someone with admin access (Frederic, Kevin, Lily, Bill, Logan) [follow these instructions to set up your account](Network-Admin#1-adding-a-new-user-account).
 
 1. [Set up your VPN access](VPN#connecting-to-the-vpn)
 
@@ -8,8 +8,9 @@ Make sure you do everything in [onboarding](Onboarding) first to have your lab u
 
 3. Connect to a workstation via [SSH](), [remote desktop](), or [Jupyter Lab]().
 
-
 ## Working on a project in Python
+
+This is not complete yet
 
 1. [Read these before you start]()
 
