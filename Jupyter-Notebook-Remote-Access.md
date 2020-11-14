@@ -53,7 +53,7 @@ chmod 400 jupyter/private/ssl.key.pem
 
 5. Make request for certificate
 
-```
+```shell
 openssl req -config openssl.cnf \
     -key jupyter/private/ssl.key.pem \
     -new -sha256 -out jupyter/csr/ssl.csr.pem
@@ -61,7 +61,7 @@ openssl req -config openssl.cnf \
 
 6. Issue server's certificate, signed by CA key. The ca password is "secure openssl password"
 
-```
+```shell 
 openssl ca -config openssl.cnf \
     -extensions server_cert -days 825 -notext -md sha256 \
     -in jupyter/csr/ssl.csr.pem \
