@@ -58,6 +58,8 @@
   <summary>Other Services</summary>
 
   * [[Slack | ]]
+  * [[Lab website | ]]
+  * [[Lab twitter | ]]
 
   </details>
 
