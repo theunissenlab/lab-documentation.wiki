@@ -58,8 +58,8 @@
   <summary>Other Services</summary>
 
   * [[Slack | ]]
-  * [[Lab website | ]]
-  * [[Lab twitter | ]]
+  * [[Lab website | http://theunissen.berkeley.edu/ ]]
+  * [[Lab twitter (@TheunissenLab) | ]]
 
   </details>
 
