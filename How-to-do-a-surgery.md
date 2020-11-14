@@ -1,3 +1,5 @@
+# This page is not complete
+
 A fairly detailed set of instructions for chronic array implantation is [on our Google Drive](https://docs.google.com/document/d/1Lgprnw_9v8puzl9t5OgefKsmClXG-Jd4EbpVeugO-FA). Some info may be out of date and specific to chronic array implantation.
 
 Before you can do a surgery on your own, you must be [certified](Surgery-Certification)
