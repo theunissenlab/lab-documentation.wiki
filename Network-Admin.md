@@ -6,23 +6,23 @@ For network or account troubleshooting, go to [**Troubleshooting**](Troubleshoot
 
 The following sections are instructions for managing computer and network issues in the lab. They are organized roughly in descending order of how frequently the tasks are needed.
 
-1. Adding a new user account
+1. [[ Adding a new user account | Network-Admin#1-adding-a-new-user-account]]
 
-2. Setting up a user's VPN credentials
+2. [[ Setting up a user's VPN credentials |Network-Admin#2-setting-up-a-users-vpn-credentials]]
 
-3. Revoking VPN keys
+3. [[ Revoking VPN keys | Network-Admin#3-revoking-vpn-keys]]
 
-4. Set up a new workstation
+4. [[ Set up a new workstation | Network-Admin#4-set-up-a-new-workstation ]]
 
-5. Connecting by SSH to zebra
+5. [[ Connecting by SSH to zebra | Network-Admin#5-connecting-by-ssh-to-zebra ]]
 
-6. Generate SSH Keys
+6. [[ Generate SSH Keys | Network-Admin#6-generate-ssh-keys]]
 
-7. Adding a SSH key to a host's authorized keys
+7. [[ Adding a SSH key to a host's authorized keys | Network-Admin#7-adding-a-ssh-key-to-a-hosts-authorized-keys]]
 
-8. Accessing the physical zebra, tdrive and zdrive servers
+8. [[ Accessing the physical zebra, tdrive and zdrive servers | Network-Admin#8-accessing-the-physical-zebra-tdrive-and-zdrive-servers ]]
 
-- (Temporary) [Upgrading a workstation from Ubuntu 16.04 to 20.04](Upgrading-from-Ubuntu-16.04-to-Ubuntu-20.04)
+* (Temporary) [Upgrading a workstation from Ubuntu 16.04 to 20.04](Upgrading-from-Ubuntu-16.04-to-Ubuntu-20.04)
 
 ## 1 Adding a new user account
 
