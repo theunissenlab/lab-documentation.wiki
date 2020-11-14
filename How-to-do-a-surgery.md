@@ -9,7 +9,6 @@ Before you can do a surgery on your own, you must be [certified](Surgery-Certifi
 4. Injections or Electrode Placement
 5. Finished the Surgery
 6. Recovery and Post-operative care
-7. Certification
 
 ## 1 Preparation
 
