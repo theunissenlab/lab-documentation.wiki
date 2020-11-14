@@ -95,7 +95,6 @@
 
   * [[ How to do a surgery ]]
   * [[ How to do a perfusion ]]
-  * [[Surgeries|]]
   * [[Virus Stuff|Virus-Stuff]]
   * [[Histology|]]
   * [[Fixatives|]]
@@ -155,7 +154,13 @@
 ### [[Contacts|Contacts]]
 
 ### [[Missing pages and info | Missing-Pages-and-Info]]
+
 ***
+
+***
+
+***
+
 Old pages:
 
 
@@ -172,6 +177,9 @@ Old pages:
 * [[Pumpkin's Sound Card]]
 * [[Preparing Stimuli | Preparing-Stimuli]]
 
+
+### Wetlab
+  * [[Surgeries|]]
 ***
 
 Pages in progress:
