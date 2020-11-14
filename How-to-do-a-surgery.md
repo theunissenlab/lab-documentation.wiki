@@ -14,7 +14,7 @@ TODO make an autoclave page and link to it.
 The surgical room should be clean before starting any surgery. The stereotax and surgical area should be wiped down with alcohol. If you will be using biological hazards (viruses, for instance) you need to flip the sign on the door to indicate so. 
 
 2 Anesthesia
-For isoflurane anesthesia, see the isoflurane machine page. It is generally advisable to have two people helping during every surgery, where the second person't job is to basically monitor anesthesia level to make sure that the animal doesn't die from an overdose.
+For isoflurane anesthesia, see the [isoflurane machine page](https://github.com/theunissenlab/lab-documentation/wiki/Isoflurane-Machine). It is generally advisable to have two people helping during every surgery, where the second person't job is to basically monitor anesthesia level to make sure that the animal doesn't die from an overdose.
 For urethane surgeries, TODO make a urethane page. There may be an old google doc somewhere documenting this.
 
 6 Certification
