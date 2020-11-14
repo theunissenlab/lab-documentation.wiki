@@ -10,7 +10,7 @@
 
 1. Get a user account and password on the lab network. Get someone with zebra access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] for your own convenience if you want to connect from home.
 
-1. Ask Frederic or Julie for access to the [lab's Google calendar](https://github.com/theunissenlab/lab-documentation/wiki/Calendars).
+1. Ask Frederic or Bill for access to the [lab's Google calendar](https://github.com/theunissenlab/lab-documentation/wiki/Calendars).
 
 1. Ask Frederic to get added to lab email list.
 
