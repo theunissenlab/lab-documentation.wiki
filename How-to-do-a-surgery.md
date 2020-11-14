@@ -6,6 +6,8 @@ Before you can do a surgery on your own, you must be [certified](Surgery-Certifi
 
 ## Contents
 1. Preparation
+  i. Day before
+  ii. 1 hour before surgery
 2. Anesthesia
 3. Stereotax
 4. Injections or Electrode Placement
