@@ -4,7 +4,8 @@
 2. I can't log in on my Ubuntu workstation / login loop
 3. I can't see the shared data drives
 4. I can't SSH to *zebra* and/or *finch*
-5. I can't read or save to files (or directories) on zdrive or tdrive that I should be able to
+5. I can't read or save to files (or directories) on zdrive or tdrive that I should be able to'
+6. I can't create new files
 
 ## I can't access one of the lab's shared data drives (tdrive, zdrive, fhome, ...)
 
@@ -26,7 +27,7 @@ In all cases, the first thing to do is press **Ctrl-Alt-F1** (Ctrl-Alt-F2 or F3 
 
 * I tried this too:
 
-```
+```shell
 # sudo apt-get install xserver-xorg-legacy
 # Edit /etc/X11/Xwrapper.config
 allowed_users=anybody   # used to be console?
@@ -53,7 +54,7 @@ If `/auto/fhome` is still not visible, see if you can locate the `activate-netlo
 
 If none of the above worked (or you didn't find the `actiavte-netlogin.sh` script), you can manually run the commands to mount the remote drives. If they don't exist already, you might need to `mkdir /auto/zdrive`, `mkdir /auto/tdrive`, and `mkdir /auto/fhome` before running these commands:
 
-```
+```shell
 sudo mount -t nfs zdrive:/volume1/zdrive /auto/zdrive
 sudo mount -t nfs tdrive:/mnt/NAS/tdrive/tdrive /auto/tdrive
 sudo mount -t nfs nashome:/raid/data/_NAS_NFS_Exports_/homes/fethome /auto/fhome
@@ -77,19 +78,19 @@ To check this, [connect to finch as user ubuntu](Network-Architecture#connecting
 
 You should see something like this
 
-```
-Security Associations (1 up, 0 connecting):
-   tlab-lab[1]: ESTABLISHED 2 minutes ago, 169.229.146.178[169.229.146.178]...169.229.219.169[169.229.219.169]  
-   tlab-lab{1}:  INSTALLED, TUNNEL, reqid 1, ESP in UDP SPIs: c2eb3265_i c82afb2f_o  
-   tlab-lab{1}:   10.0.2.0/24 === 10.0.1.0/24
-```
+> ```
+> Security Associations (1 up, 0 connecting):
+>    tlab-lab[1]: ESTABLISHED 2 minutes ago, 169.229.146.178[169.229.146.178]...169.229.219.169[169.229.219.169]  
+>    tlab-lab{1}:  INSTALLED, TUNNEL, reqid 1, ESP in UDP SPIs: c2eb3265_i c82afb2f_o  
+>    tlab-lab{1}:   10.0.2.0/24 === 10.0.1.0/24
+> ```
 
 If you instead see
 
-```
-Security Associations (0 up, 0 connecting):    
-   none
-```
+> ```
+> Security Associations (0 up, 0 connecting):    
+>    none
+> ```
 
 you should restart the tunnel using the command `sudo ipsec restart`. The other end should automatically reconnect.
 
@@ -100,3 +101,13 @@ If there are issues with reading or writing files that other users (or yourself)
 A temporary fix is to add the correct permissions with `chmod` (for example `chmod 777 filename.txt` to give all permissions to everyone on `filename.txt`).
 
 However, a permanent fix may involve fixing the configuration on the NAS system. [Connect to *zdrive*'s Synology Assistant software in the browser](Network-Architecture#connect-in-browser-1). The configuration settings we have changed are [documented in this wiki](Network-Architecture#zdrives-configuration-synology) - if you solve this or change any other configuration, make sure to make a note of it there.
+
+## I can't create new files
+
+If you are getting errors related to trying to create new files, or if things are inexplicably in the middle of a script that writes to a new file, it is possible that the disk you are writing to is running out of space. This is most likely to happen on fhome, which has 1TB of space and is shared across all users. This is why all data should be saved on *zdrive* or *tdrive*.
+
+List the size of our shared drives with 
+
+```shell
+df | (read header; echo "$header"; grep /auto)
+```
