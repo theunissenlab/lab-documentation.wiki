@@ -138,7 +138,7 @@ To revoke a key
 
    3. **Plug the computer into an ethernet port on our internal network (LKS)**
 
-   4. **Copy the script `activate-netlogin.sh` from zebra (`/home/ubuntu/activate-netlogin.sh`) and run it with default responses**
+   4. **Copy the script `activate-netlogin.sh` (found [here](https://github.com/theunissenlab/lab-documentation/blob/master/system_files/activate-netlogin.sh) or on zebra at `/home/ubuntu/activate-netlogin.sh`) and run it with default responses**
 
    5. **Set up SSH**: `sudo apt-get install ssh` and start it with `sudo service sshd start`
 
