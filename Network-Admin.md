@@ -130,7 +130,7 @@ To revoke a key
 
 ## 4 Set up a new workstation
 
-   Do this when you build/buy a new computer and want to connect it to the lab network. These instructions apply to Ubuntu only - for Mac and/or Windows, you will need to solve (and document) the setup yourself, or simply use the VPN.
+   Do this when you build/buy a new computer and want to connect it to the lab network. This will give you access to the [features](Network-Architecture#lab-network-architecture) of our lab network, such as login with your lab account and auto-mount of shared data drives. These instructions apply to Ubuntu only - for Mac and/or Windows, you will need to solve (and document) the setup yourself, or simply use the VPN.
 
    1. **Install Ubuntu**; our workstations are all on 16.04 as of Nov 2020, but should be upgraded to 20.04 in the near future.
 
