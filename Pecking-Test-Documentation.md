@@ -3,7 +3,7 @@
 ## Table of Contents
 
 1. Pecking test code
-2. Audio software and hardware
+2. Sound input and output
 3. Webcams
 4. Computers and network
 5. Data syncing
