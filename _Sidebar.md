@@ -76,6 +76,15 @@
   * [[Inspections]]
   </details>
 
+  <details>
+  <summary>Bird care links</summary>
+
+  * [Nest database](https://docs.google.com/open?id=1ZLwoDCmC1pJviPLsr5mUloil3exbIGu05LAYSmoFiqM)
+  * [Colony database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc)
+  * [Bird care google drive folder](https://drive.google.com/open?id=0B-CiWlYlhqceTDhIQ2RWaU0zU2c)
+  </details>
+
+
 #### Behavior
 
   <details>
