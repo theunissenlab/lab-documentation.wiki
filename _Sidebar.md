@@ -139,23 +139,15 @@
   * [[Spike sorting | Spike-sorting]]
   </details>
 
+### Other
 
-### Other resources
+#### [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
 
-* [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
+#### [[How to edit the wiki| Editing-the-wiki]]
 
+#### [[Lab Contact Info|Contacts]]
 
-</details>
-
-
-
-
-
-
-
-### [[Contacts|Contacts]]
-
-### [[Missing pages and info | Missing-Pages-and-Info]]
+#### [[Wiki TODOs| Missing-Pages-and-Info]]
 
 ***
 
