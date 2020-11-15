@@ -96,6 +96,7 @@
   * [[ How to do a surgery ]]
   * [[ How to do a perfusion ]]
   * [[Virus Stuff|Virus-Stuff]]
+  * [[Lesions|]]
   * [[Histology|]]
   * [[Fixatives|]]
   * [[Waste Management|Waste-Management]]
