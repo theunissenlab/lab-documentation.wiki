@@ -155,7 +155,8 @@
   <details>
   <summary>User training</summary>
 
-  * [[fMRI | fMRI]]
+  * [[User training | User training]]
+  * [[Scanning | Scanning]]
 
   </details>
 
