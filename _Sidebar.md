@@ -165,12 +165,14 @@
 
   <details>
   <summary> Preprocessing </summary>
+
   * [[Preprocessing | Preprocessing]]
 
   </details>
 
   <details>
   <summary> Modeling </summary>
+
   * [[Modeling | Modeling]]
 
   </details>
