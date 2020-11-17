@@ -1,4 +1,4 @@
-There are multiple inspections per year, from multiple agencies. There are the OLAC/IACUC and AAALAC inspections, the BUA inspection, and the EH&S inspections. This page is an overview- see these pages for instructions:
+There are multiple inspections per year, from multiple agencies. There are the OLAC/IACUC and AAALAC inspections, the BUA inspection, and the EH&S inspections. This page is an overview- see these individual pages for instructions:
 
 [How to pass the ACUC or AAALAC inspection](https://github.com/theunissenlab/lab-documentation/wiki/How-to-Pass-the-ACUC-Inspection)
 
