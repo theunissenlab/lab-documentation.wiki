@@ -148,6 +148,12 @@
   * [[Spike sorting | Spike-sorting]]
   </details>
 
+### fMRI
+
+#### Data Collection
+
+#### Data Analysis
+
 ### Other
 
 #### [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
