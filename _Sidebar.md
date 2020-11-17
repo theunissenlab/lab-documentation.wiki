@@ -152,6 +152,14 @@
 
 #### Data Collection
 
+  <details>
+  <summary>User training</summary>
+
+  * [[fMRI | fMRI]]
+
+  </details>
+
+
 #### Data Analysis
 
 ### Other
