@@ -155,7 +155,7 @@
   <details>
   <summary>User training</summary>
 
-  * [[User training | User training]]
+  * [[User qualifying | User qualifying]]
   * [[How to scan | How to scan]]
 
   </details>
@@ -163,8 +163,17 @@
 
 #### Data Analysis
 
+  <details>
+  <summary> Preprocessing </summary>
   * [[Preprocessing | Preprocessing]]
-  * [[Scanning | Scanning]]
+
+  </details>
+
+  <details>
+  <summary> Modeling </summary>
+  * [[Modeling | Modeling]]
+
+  </details>
 
 ### Other
 
