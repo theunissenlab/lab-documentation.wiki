@@ -1,25 +1,11 @@
 There are multiple inspections per year, from multiple agencies. There are the OLAC/IACUC and AAALAC inspections, the BUA inspection, and the EH&S inspections. This page is an overview- see these pages for instructions:
 
 [How to pass the ACUC or AAALAC inspection](https://github.com/theunissenlab/lab-documentation/wiki/How-to-Pass-the-ACUC-Inspection)
-How to prepare for the EH&S inspection
+
+How to pass the EH&S inspection
 
 ## EH&S inspection is the general lab safety stuff. 
 Includes making sure everyone is up to date on trainings, that the lab roster is current, and that proper safety signs are posted, among other things. 
-List of safety courses you must take:
-Things get added, and some courses have to be repeated yearly. Some are online and some are in  person. Courses are accessed from the University of California Learning Center. The list and status of all laboratory personnel is accessed from the EH&S website, Labs@Berkeley roster tool. 
-
-Includes: 
-
-Lab Safety Fundamentals
-
-Hazardous Waste Program
-
-Spill Response
-
-Workplace Safety Program (EH&S 502)
-
-Biosafety 201 (if working with viruses)
-
 
 ## Biological Use Authorization (BUA):
 
