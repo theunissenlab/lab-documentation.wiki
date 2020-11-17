@@ -1,1 +1,0 @@
-How to do experiments with fMRI
