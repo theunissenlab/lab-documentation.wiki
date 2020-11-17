@@ -1,7 +1,6 @@
 There are multiple inspections per year, from multiple agencies. There are the OLAC/IACUC and AAALAC inspections, the BUA inspection, and the EH&S inspections. This page is an overview- see these pages for instructions:
 
-How to prepare for the ACUC or AAALAC inspection
-
+[How to pass the ACUC or AAALAC inspection](https://github.com/theunissenlab/lab-documentation/wiki/How-to-Pass-the-ACUC-Inspection)
 How to prepare for the EH&S inspection
 
 ## EH&S inspection is the general lab safety stuff. 
@@ -36,26 +35,5 @@ The bleach in the spill kit goes bad ~yearly, it needs to be replaced on this ti
 
 ## ACUC and AAALAC Inspections:
 
-AAALAC inspections are the big ones. ACUC inspections are basically just tests to get ready for the AAALAC inspection, but they are all important.
+AAALAC inspections are the big inspections, done by an outside body from UC Berkeley. ACUC inspections are basically just tests to get ready for the AAALAC inspection, but that doesn't mean you should take them any less seriously.
 
-The biggest things to be aware of are:
-
-1. Anything with an expiration date must be current, if it's expired throw it out (surgical supplies as well as animal food and supplements).
-
-1. Cleaning records must be up to date (sweeping, mopping, cleaning solution expiration dates).
-
-1. Training Records must be up to date. This includes the training records associated with our AUP, the Chemical Hygiene book, and the BUA.
-
-1. Rooms and cages must be clean.
-
-1. Cages must have appropriate cage cards.
-
-1. Surgery records and old cage cards should be organized and filled out.
-
-1. They don't like tape in animal rooms (can't be sterilized).
-
-1. They don't like cardboard in animal rooms (can't be sterilized).
-
-1. They don't like heavy things above the surgical area. 
-
-1. There is usually some new thing they care about each year, read the email they send carefully.
