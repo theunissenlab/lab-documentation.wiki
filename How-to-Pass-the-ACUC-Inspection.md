@@ -12,7 +12,7 @@
 
 1. Cages must have appropriate cage cards.
 
-1. Surgery records and old cage cards should be organized and filled out.
+1. Surgerical records and old cage cards should be organized and filled out. Our surgical records are just a stack of all the blue surgical cage cards, kept in a drawer in 131. Make sure to collect any cards you find and put them there. 
 
 1. They don't like tape in animal rooms (can't be sterilized).
 
