@@ -1,4 +1,20 @@
-# Starting up the scanner
+## Table of Contents
+
+1. Starting up the scanner 
+
+2. Setting up peripherals
+
+3. Sequence of getting the subject ready
+
+4. While scanning
+
+5. Localizer Scanning Protocol 
+
+6. Shutting down the scanner
+
+
+
+## Starting up the scanner
 If you are the first person of the day: 
 1. Press the blue “System Start” button. This will start the Siemens console as well. No need to start the desktop!
     1. MrVCheck message: Findings occurred, check logfile. [OK]
@@ -10,7 +26,7 @@ If you are the first person of the day:
     4. Add the two sequences (localizer, something else) using << and scanning will start automatically.
     5. Remember to note that you did the Startup QA scan in the notebook. 
 
-# Shutting down the scanner
+## Shutting down the scanner
 If you are the last person of the day:
 1. QA scan of the phantom using the 12 ch head-coil
     1. PatientName: `User_QA_Shutdown_[your name]_YYYYMMDD`
@@ -24,7 +40,7 @@ If you are the last person of the day:
 4. Turn-off the scanner 
     1. Press the blue button “System Shutdown”
 
-# Setting up peripherals
+## Setting up peripherals
 1. Connect the stimulus computer
     1. VGA for projector
         1. **2019 note:** You have to use an adapter because the VGA port on stimmy is not working
@@ -68,12 +84,12 @@ If you are the last person of the day:
 8. Make sure **FORP Power Cycle is turned on.**
 
 
-# Important Note
+### Important Note
 Laptop TTL should only be connected after the subject is in the machine and should always be connected to one of the **front** USB ports
 - the back USB ports are connected to BIOS stuff and sometimes the Laptop TTL USB sends over random signals related to magnet hardware (but not TTL) and this causes stimmy to get stuck on the BIOS page for a long, long time
   - This only occurs if you plug it into BIOS update USB port (I think) that is clearly marked -TZ
 
-# Sequence of getting the subject ready
+## Sequence of getting the subject ready
 1. Have them put in earplugs
     1. If you are playing sound, red is right ear and blue is left ear. Also go and play a sound from stimmy to make sure 1. everything works and 2. it’s loud enough. **Make sure you ask the subject if it’s loud enough.**
 2. While they do this, put the 32 channel coil in place and put their headcase in position
@@ -116,7 +132,7 @@ Laptop TTL should only be connected after the subject is in the machine and shou
     3. Another one of the lens rings adjusts screen focus. 
 18. Make sure they are ok! Then tell them you’re talking to them from the outside. 
 
-# While scanning
+## While scanning
 1. Ask subject to test the squeezeball through the speaker. 
 2. Tell the subject that you are setting things up
 3. Preferred way to communicate is to type text at them and have them respond using the button box
@@ -132,7 +148,7 @@ Laptop TTL should only be connected after the subject is in the machine and shou
     1. Start eyetracking on stimmy and then turn off physio to avoid collecting the eyetracking TTL pulse. 
     2. Then once eyetracking has started up smoothly, start sending data over. :( 
     
-# Localizer Scanning Protocol 
+## Localizer Scanning Protocol 
 ### (From Fatma's Localizer Scanning Document)
 1. Register subject
     1. Patientname: SS
@@ -278,7 +294,7 @@ Laptop TTL should only be connected after the subject is in the machine and shou
             - COPY FIELD MAP PARAMETERS on FIELD MAP and a APPLY to the EPIs!
             - SHARED/localizers/ep2d_neuro_Base20120312_AVreps (APPLY)
 
-# Settings:
+## Settings:
 ### Biopac Settings should be as below:
 ![Biopac Settings](biopac_settings.jpg "Biopac Settings")
 
