@@ -177,6 +177,15 @@
 
   </details>
 
+### Theory
+
+#### Modulations
+
+#### STRFs
+
+#### Model Validations
+
+
 ### Other
 
 #### [Machine Shop](https://github.com/theunissenlab/lab-documentation/wiki/Cory-Hall-Machine-Shop)
