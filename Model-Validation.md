@@ -1,6 +1,6 @@
-#Model Validation.
+# Model Validation.
 
-# 1. Convolution Theorem
+## 1. Convolution Theorem
 The convolution of a time series x(t) with a filter h(t) to yield y(t) is given by:
 y(t)=x*h=∫_0^T▒x(t-τ)h(τ)dτ
 Here h is causal and finite (up to time T).  In discrete form this operation is written as:
@@ -12,7 +12,7 @@ Y(f)=X(f)∙H(f)
 Where we use H(f) to denote the Fourier Transform of h(t).  Note that the Fourier Transforms of x, h and of their convolution y are all complex numbers.  
 The convolution theorem does not play a role in our signal to noise analysis but it is useful to present it here to compare it and contrast it to the correlation theorem.
 
-# 2. The Correlation Theorem
+## 2. The Correlation Theorem
 The correlation between two time series x(t) and y(t) is defined as the average of  the cross product of x and y for different delays :
 C_xy (τ)=1/T ∫_0^T▒〖x^* (t)y(t+τ)dt〗
 Here we are averaging over the entire duration of the signals x and y: T.  If the signal length’s are infinite the correlation can be written mathematically as :
@@ -28,7 +28,7 @@ When x=y, the cross-correlation function becomes the auto-correlation function a
 S_xx=FT[C_xx ]=〈X^* (f)X(f)〉=〈|X(f)|^2 〉
 
 Add notes on where to find this code in our python toolboxes.
-# 3.  Signal and Noise
+## 3.  Signal and Noise
 If the noise is additive, the noise corrupted response ,R,  can be written as a sum of signal, S, and noise, N :
 R(t)=S(t)+N(t)
 By averaging responses obtained to the same stimulus, one can obtain an estimate of the underlying signal:
@@ -50,13 +50,13 @@ N_tot=∑_f▒‖N(f)‖^2
 
 In the following sections, I will use the notation |N|^2 and |S|^2 to designate noise power or signal power either at a particular frequency, or overall, meaning averaging (or summing but using the same number of points) in time or in frequency.   The equations are identical.  Similarly, the equations for the coherence at a particular frequency are also valid for the square of the correlation coefficient.
 
-# 4. The coherency and the coherence.
+## 4. The coherency and the coherence.
 The coherence is used to normalize the cross-spectrum of two time series.  The coherency is the cross-spectrum normalized by the squareroot of the psd.  The coherency is the equivalent of the correlation coefficient for time series (r).  The coherency is a function of frequency and is a complex number.  Its inverse Fourier Transform can be taken to obtain a normalized cross-correlation function in the time domain.  The coherency is:
 γ_(x,y=S_xy/√(S_xx S_yy ))
 The coherence is the absolute value square of the coherency. The coherence is therefore a real function (of frequency) bounded between 0 and 1.  The coherence can be thought of as the square of the Pearson correlation coefficient, r^2 , for time series. 
 γ^2=|S_xy |^2/(S_xx S_yy )
 
-# 5. The coherence and SNR.
+## 5. The coherence and SNR.
 The coherence between a single trial response (R=S+N) and the signal (S) is function of signal to noise.  Using the fact that the noise is uncorrelated to the signal, it can easily be shown that:
 γ_(R,S)^2=〈S^2 〉/(〈S^2 〉+〈N^2 〉 )
 Equivalently:
@@ -65,7 +65,8 @@ The information capacity can therefore be rewritten as:
 I_Capacity=∫_0^∞▒〖〖-log〗_2 (1-γ_(R,S)^2 )df〗
 More generally, the coherence measures the degree of the linear relationship between two time-series.  If time series y, can be obtained by convolving time series x with a filter and adding Gaussian noise the actual mutual information between x and y is also given by:
 I_Linear=∫_0^∞▒〖〖-log〗_2 (1-γ_(x,y)^2 )df〗
-6. Bias-free estimations of signal and noise.
+
+## 6. Bias-free estimations of signal and noise.
 We noted that  R ̅≅S and N_est=R-R ̅≅N.  If we are using this averaging technique to estimate the signal and noise, do we obtain a bias free estimate of the SNR? To answer this question we can calculate the power-spectral densities of our estimates of signal and noise and assess whether we are under or over estimating these quantities.  In the following section, I have stopped using <> to show averaging but all quantities shown are expectation values.  M is the number of trials (repetitions) used to estimate the mean response. The noise across trials is uncorrelated.
 The power of the average response is then:
 |R ̅ |^2=|S|^2+|N|^2⁄M
@@ -77,7 +78,7 @@ The |N(1-1/M)|^2term comes from the noise in the average that is the same than t
 |N_est |^2=|N|^2 [(M-1)/M]
 We are therefore under estimating the noise by M-1/M.  To obtain bias free estimates of the SNR one could therefore correct the  noise estimate by the factor M/(M-1)  and then use the bias free noise estimate to correct the signal estimate by removing |N|^2⁄M.  In Hsu, Borst and Theunissen (2004), we show how to obtain bias free estimates of these signal to noise ratio using the coherence function.  Our approach uses the same algebra as in this derivation but it also allows one to obtain bias-free estimates of model predictions.
 
-# 7. The explainable variance as defined in the Gallant Lab.
+## 7. The explainable variance as defined in the Gallant Lab.
 
 The gallant lab code uses the term residual for our noise.  Res(t)≅N(t).  Res(t) is obtained by subtracting the mean response from single responses (called repeats).  The variance of Res(t) is therefore the biased noise power:
 |Res(t)|^2=|N|^2 ((M-1)/M)
@@ -96,7 +97,8 @@ ev_c=|S|^2+|N|^2/M-|N|^2 ((M-1)/M)(1/(M-1))
 ev_c=|S|^2
 
 The explainable variance is the signal power.
-# 8. Estimating SNR directly from coherence or correlation coefficients.
+
+## 8. Estimating SNR directly from coherence or correlation coefficients.
 The unbiased estimates of signal power and noise power describe above can be used to calculate the coherence and for model validation compare the predicted signal power to the actual signal power.  These calculations can also be performed by splitting the data into two halves as shown in Hsu, Borst and Theunissen (2004).  More specifically the coherence between signal+noise and signal can be obtained with:
 1/(γ_(S,S+N)^2 )-1=M/2 (-1+√(1/(γ_(M/2)^2 ))) ,
 Where (γ_M^2)/2 is the coherence obtained between half of the trials (or repeats) and the other half.  When one has 2 trials:
@@ -109,7 +111,7 @@ In model validation, we are interested in comparing γ_(P,S+N)^2 to the ceiling 
 
 These same equations apply to correlation coefficients.
 
-# 9. The Jackknife resampling technique.
+## 9. The Jackknife resampling technique.
 The Jackknife is a statistical technique that enables one to generate bias free estimates of power, coherence, etc by extrapolating the results to infinite data size. Moreover, as for other resampling techniques, the Jackknife gives you an estimate of the error in your estimate.  If is the estimate of our parameter (e.g. coherence) for all the data of size n=N and θ_i ̂ is the estimate obtained after deleting the ith trial, then one can obtain a pseudo-value pi given by a 1/n extrapolation to infinite data size. 
  
 The pseudo-value can be shown to be:
