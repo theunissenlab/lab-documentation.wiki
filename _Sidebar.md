@@ -16,7 +16,7 @@
 
    * [[Grants, fund numbers, chartstring|Lab-grants,-fund-numbers,-chartstring]]
    * [[Reimbursements and BearBuy|Reimbursements and BearBuy]]
-   * [[Ordering drugs|Ordering Drugs]]
+   * [[Ordering drugs|OLAC-Services#ordering-drugs]]
    </details>
 
 ### Dry lab
