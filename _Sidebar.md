@@ -5,11 +5,17 @@
 ### General
 
    <details>
-   <summary>Office Stuff (Reserving rooms, reimbursements, ...)</summary>
+   <summary>Calendars and scheduling</summary>
 
    * [[Calendars | Calendars]]
-   * [[Reimbursements and BearBuy|Reimbursements and BearBuy]]
    * [[Reserving Conference Rooms]]
+   </details>
+
+   <details>
+   <summary>Lab purchases</summary>
+
+   * [[Reimbursements and BearBuy|Reimbursements and BearBuy]]
+   * [[Ordering Drugs]]
    </details>
 
 ### Dry lab
@@ -90,17 +96,17 @@
   <details>
   <summary>Pecking Test (NAF 125)</summary>
 
-  * [[How to run the pecking test | Running-the-Pecking-Test]]
-  * [[How to set up the pecking test | Preparing-the-Pecking-Test]]
+  * [[How to run the pecking test (day to day) | Running-the-Pecking-Test]]
+  * [[How to prepare a pecking test experiment | Preparing-the-Pecking-Test]]
   * [[System software and hardware documentation | Pecking-Test-Documentation]]
   * [[Troubleshooting | Troubleshooting-the-Pecking-Test]]
 
   </details>
 
 #### Surgeries, Histology, Imaging
-
+  
   <details>
-  <summary>Protocols, techniques, and recipes</summary>
+  <summary>Protocols, "how to"s, techniques, and recipes</summary>
 
   * [[ How to do a surgery ]]
   * [[ How to do a perfusion ]]
@@ -150,31 +156,19 @@
 
 ### fMRI
 
-#### Data Collection
-
   <details>
-  <summary>User training</summary>
+  <summary>Data Collection</summary>
 
   * [[User qualifying | User qualifying]]
   * [[How to scan | How to scan]]
 
   </details>
 
-
-#### Data Analysis
-
   <details>
-  <summary> Preprocessing </summary>
+  <summary>Data Analysis </summary>
 
   * [[Preprocessing | Preprocessing]]
-
-  </details>
-
-  <details>
-  <summary> Modeling </summary>
-
   * [[Modeling | Modeling]]
-
   </details>
 
 ### Theory
