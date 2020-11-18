@@ -16,6 +16,8 @@
 
 1. Surgical records and old cage cards should be organized and filled out. Our surgical records are just a stack of all the blue surgical cage cards, kept in a drawer in 131. Make sure to collect any cards you find and put them there. 
 
+1. [Autoclave](https://github.com/theunissenlab/lab-documentation/wiki/Autoclave) surgical instruments (this should be done on a regular basis but inspections are a good excuse to do it anyway). 
+
 1. They don't like tape in animal rooms (can't be sterilized).
 
 1. They don't like cardboard in animal rooms (can't be sterilized).
