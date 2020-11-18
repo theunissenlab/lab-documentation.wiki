@@ -14,7 +14,7 @@ You will need to enter daily expenses as well as airfare and ground transportati
 
 ## 2 Buying directly off [BearBuy](http://blu.berkeley.edu/) Suppliers
 
-By the way, BearBuy tends to go down or get really slow *quite a lot*. If its not loading, just try again later I guess.
+To connect to BearBuy you must be on a campus computer or connect to the *campus VPN* (for some reason it doesn't work if you are only connected to the lab VPN). For instructions on connecting to the *campus VPN*, go to [https://www.lib.berkeley.edu/using-the-libraries/vpn](https://www.lib.berkeley.edu/using-the-libraries/vpn).
 
 1. To purchase directly off of [BearBuy](42mRieL4w6DPhe), go to the website and select a supplier from the main page. They will usually open a pop-out (it might get blocked by the browser, so you might need to manually let it through).
 Add items to your cart - when you check out, they will be added to your cart in BearBuy. Repeat this for each supplier you want to order from.
