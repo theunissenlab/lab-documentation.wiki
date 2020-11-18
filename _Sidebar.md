@@ -12,10 +12,11 @@
    </details>
 
    <details>
-   <summary>Lab purchases</summary>
+   <summary>Lab funds and purchases</summary>
 
+   * [[Grants, fund numbers, chartstring|Lab-grants,-fund-numbers,-chartstring]]
    * [[Reimbursements and BearBuy|Reimbursements and BearBuy]]
-   * [[Ordering Drugs]]
+   * [[Ordering drugs|Ordering Drugs]]
    </details>
 
 ### Dry lab
