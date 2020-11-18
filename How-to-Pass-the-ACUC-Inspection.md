@@ -4,7 +4,9 @@
 
 1. Anything with an expiration date must be current, if it's expired throw it out (surgical supplies as well as animal food and supplements). Don't forget to order more.
 
-1. Cleaning records must be up to date (sweeping, mopping, cleaning solution expiration dates). Pretty much every room in NAF has cleaning records posted by the door. NPD must be made fresh- see instructions here: TODO MAKE THIS PAGE.
+1. Cleaning records must be up to date (sweeping, mopping, cleaning solution expiration dates). Pretty much every room in NAF has cleaning records posted by the door. 
+
+1. NPD must be made fresh- as of 11/2020 OLAC is supplying a freshly made carboy of NPD at the bottom of the stairs in NAF. All you have to do is fill a spray bottle and update the date on it. And then spray stuff with it, of course.
 
 1. Training Records must be up to date. This includes the training records associated with our AUP, the Chemical Hygiene book, and the BUA. TODO: Write exactly where these are all located.
 
