@@ -1,24 +1,25 @@
 OLAC (Office of Laboratory Animal Care) provides us with many services. If you have questions contact a veterinarian, they tend to be really helpful.
-The website is pretty good, too. https://www.olac.berkeley.edu/
+The website is pretty good, too. [https://www.olac.berkeley.edu](https://www.olac.berkeley.edu).
 
 ## Interacting with veterinary staff for birdcare:
 
-Currently we are using slack (ucbolac.slack.com), with our own channel (theunissen-lab-olac) for most interactions.
+Currently we are using slack ([ucbolac.slack.com](ucbolac.slack.com)), with our own channel "theunissen-lab-olac" for most interactions.
 
 They also sometimes send emails via the OASIS DB. Frederic can add people to this list.
 
-If you really need to find a vet just go upstairs in the NAF and knock on their office doors, but they also respond quickly to slack.
+If you really need to find a vet just go upstairs in the NAF and knock on their office doors, but they also respond quickly to slack. The vet staff email is vetstaff@lists.berkeley.edu.
 
 ## Ordering Drugs:
-Fill out a pharmacy purchase request: https://www.olac.berkeley.edu/pharmacy-purchase-request
 
-You don't need to know exactly where to buy it, they seem to just find it for you (in my (Bill's) experience)
+1. Fill out a pharmacy purchase request: [https://www.olac.berkeley.edu/pharmacy-purchase-request](https://www.olac.berkeley.edu/pharmacy-purchase-request)
 
-Information you'll need:
+  * You don't need to know exactly where to buy it, they seem to just find it for you (in my (Bill's) experience)
 
-* Animal Use Protocol: 2016-09-9157
-* Fund: 60314
-* Org: 26697
+2. Fill in the requested information. This includes some numbers for the current [animal use protocol](Animal-Use-Protocol) and [grant](Lab-grants%2C-fund-numbers%2C-chartstring). As of Nov 2020 these numbers are:
+
+  * Animal Use Protocol: 2016-09-9157
+  * Fund: 60314
+  * Org: 26697
 
 ## Carcass Disposal:
 
