@@ -17,8 +17,7 @@ Before you can do a surgery on your own, you must be [certified](Surgery-Certifi
 ## 1 Preparation
 
 ### Day before
-All surgical tools should be sterilized in the autoclave on the 2nd floor of LKS before each surgery. If you are doing multiple surgeries in a row it is admissable to use alcohol and the glass bead sterilizer between animals. Other tools that may be good to sterilize are cotton tipped pipettes and kimwipe twists. 
-TODO make an autoclave page and link to it.
+All surgical tools should be [sterilized in the autoclave](https://github.com/theunissenlab/lab-documentation/wiki/Autoclave) on the 2nd floor of LKS before each surgery. If you are doing multiple surgeries in a row it is admissable to use alcohol and the glass bead sterilizer between animals. Other tools that may be good to sterilize are cotton tipped pipettes and kimwipe twists. 
 
 The surgical room should be clean before starting any surgery. The stereotax and surgical area should be wiped down with alcohol. If you will be using biological hazards (viruses, for instance) you need to flip the sign on the door to indicate so.
 
