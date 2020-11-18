@@ -14,6 +14,8 @@ You will need to enter daily expenses as well as airfare and ground transportati
 
 ## 2 Buying directly off [BearBuy](http://blu.berkeley.edu/) Suppliers
 
+By the way, BearBuy tends to go down or get really slow *quite a lot*. If its not loading, just try again later I guess.
+
 1. To purchase directly off of [BearBuy](42mRieL4w6DPhe), go to the website and select a supplier from the main page. They will usually open a pop-out (it might get blocked by the browser, so you might need to manually let it through).
 Add items to your cart - when you check out, they will be added to your cart in BearBuy. Repeat this for each supplier you want to order from.
 
