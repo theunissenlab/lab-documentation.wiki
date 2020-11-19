@@ -76,7 +76,7 @@ We use operant conditioning boxes designed by which are housed in NAF 125. They 
 
 ## 3 Ending the test
 
-1. Stop the `pecking_test` code for all 4 boxes with Ctrl+C. If you used the keepalive command you may have to force quit the program, which you can do by closing the terminal window. IMPORTANT: If you force quit the program you need to check if the process is still running in the background. To do this search for processes with the keyword 'pecking' by using the command `ps -ef | grep pecking`. Ignore processes that are jupyter notebooks, but if you find ghost processes you kill them with the command TODO DETAIL THIS MUCH BETTER.
+1. Stop the `pecking_test` code for all 4 boxes with Ctrl+C. If you used the keepalive command you may have to force quit the program, which you can do by closing the terminal window. IMPORTANT: If you force quit the program you need to check if the process is still running in the background. To do this search for processes with the keyword 'pecking' by using the command `ps -ef | grep pecking`. Ignore processes that are jupyter notebooks, but if you find ghost processes you kill them with the command `kill`.
 
 2. Make sure the scale is ready and zeroed, with a nest box with the main entrance taped over.
 
