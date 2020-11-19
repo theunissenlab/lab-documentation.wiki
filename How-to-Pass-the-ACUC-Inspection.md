@@ -1,8 +1,10 @@
 1. Email the lab and enlist everyone's help. Even if you don't work with animals you should help, it's crucial for the lab!
 
-1. Organize and clean everything, tidy up and make sure all spaces are presentable. (NAF 123, 125, 131, histology room, and LKS).
+1. Organize and clean everything, tidy up and make sure all spaces are presentable. (NAF 123D and E, 125, 131, histology room, and LKS). Clean all glassware and surgical tools. We haven't had a field station inspection yet.
 
-1. Anything with an expiration date must be current, if it's expired throw it out (surgical supplies as well as animal food and supplements). Don't forget to order more.
+1. Sweep and mop the floors. Scrub the counters. Replace the white counter covers with fresh ones. 
+
+1. Anything with an expiration date must be current, if it's expired throw it out (surgical supplies as well as animal food and supplements). Don't forget to order more. This goes for bird seed as well.
 
 1. Cleaning records must be up to date (sweeping, mopping, cleaning solution expiration dates). Pretty much every room in NAF has cleaning records posted by the door. 
 
@@ -18,11 +20,9 @@
 
 1. [Autoclave](https://github.com/theunissenlab/lab-documentation/wiki/Autoclave) surgical instruments (this should be done on a regular basis but inspections are a good excuse to do it anyway). 
 
-1. They don't like tape in animal rooms (can't be sterilized).
+1. They don't like tape in animal rooms (can't be sterilized), and they don't like cardboard in animal rooms (can't be sterilized), so get rid of any excess tape and cardboard.
 
-1. They don't like cardboard in animal rooms (can't be sterilized).
-
-1. They don't like heavy things above the surgical area. 
+1. They don't like heavy things above the surgical area, so look for heavy things that could potentially fall on the animal and relocate if appropriate.
 
 1. It feels like there is often some new thing they care about each year, read the email they send carefully.
 
