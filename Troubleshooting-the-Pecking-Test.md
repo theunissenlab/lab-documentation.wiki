@@ -20,6 +20,8 @@ Many of the problems can be solved-ish by verifying that [`/etc/asound.conf` has
 
 8. [Commands for restarting things](Troubleshooting-the-Pecking-Test#8-commands-for-restartingreloading-audio-software)
 
+9. If boxes have crashed there may be ghost processes running. You will want to kill them.
+
 ---
 
 ## 1 Can't run `pecking_test run` or another command you need
@@ -148,3 +150,7 @@ udevadm trigger
 #### Unplug and replug soundcard
 
 Just physically unplug and replug the external soundcard from the usb port.
+
+## 9. Kill ghost processes. 
+
+If you force quit the program you need to check if the process is still running in the background. To do this search for processes with the keyword 'pecking' by using the command `ps -ef | grep pecking`. Ignore processes that are jupyter notebooks, but if you find ghost processes you kill them with the command `kill`.
