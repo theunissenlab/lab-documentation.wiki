@@ -18,7 +18,7 @@ For travel, you will need to enter daily expenses as well as airfare and ground 
 
 To connect to BearBuy you must be on a campus computer or connect to the *campus VPN* (for some reason it doesn't work if you are only connected to the lab VPN). For instructions on connecting to the *campus VPN*, go to [https://www.lib.berkeley.edu/using-the-libraries/vpn](https://www.lib.berkeley.edu/using-the-libraries/vpn).
 
-1. To purchase directly off of [BearBuy](42mRieL4w6DPhe), go to the website and select a supplier from the main page (e.g. Amazon Business, Fisher Scientific, etc). They will usually open a pop-out (it might get blocked by the browser, so you might need to manually let it through).
+1. To purchase directly off of [BearBuy](http://blu.berkeley.edu/), go to the website and select a supplier from the main page (e.g. Amazon Business, Fisher Scientific, etc). They will usually open a pop-out (it might get blocked by the browser, so you might need to manually let it through).
 Add items to your cart - when you check out, they will be added to your cart in BearBuy. Repeat this for each supplier you want to order from.
 
 1. Once your cart is finished, click the "View Cart Details" button.
