@@ -102,12 +102,13 @@ This can be caused by many things. Here are things to try that might lead you to
 
 3. Try playing sound out of each speaker independently from the command line with `aplay - D speaker0 ~/test_song.wav` (or speaker1).
 
-3. Open a browser window and play a video on YouTube to see if it is a hardware issue (sometimes browser will work and others cannot)
+3. Open a browser window and play a video on YouTube to see if it is a hardware issue (sometimes browser will work and others cannot). If browser works and pecking test doesn't it is probably number 5 below.
 
 4. Programs to investigate and reboot or reinstall (see previous section): alsa, pulseaudio, udev
 
-5. Check `/etc/asound.conf`, (*This seems out of date*) it should be referencing a device at hw:2,0. Sometimes this can be changed automatically I think.
-When the computers get restarted sometimes the devices get assigned hw:1,0 instead of hw:2,0. I can't currently remember how to find out where they are assigned, but you can try changing `asound.conf` to see if it fixes it.
+5. Check `/etc/asound.conf`, it should be referencing the address of the Roccat soundcard, which is usually either hw:2,0 or hw:1,0. Sometimes asound.conf seems to change automatically, which we don't understand. But when the computer reboots the address gets assigned automatically and you have to manually change asound.conf to match.
+First type lsusb to find the audio.
+Then /cat/proc/asound/cards to see which address it is at, then change `asound.conf` to match.
 
 6. Try unplugging and replugging the physical sound card (and restarting all the audio software).
 
