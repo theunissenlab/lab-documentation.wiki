@@ -15,7 +15,7 @@
    <summary>Lab funds and purchases</summary>
 
    * [[Grants, fund numbers, chartstring|Lab-grants,-fund-numbers,-chartstring]]
-   * [[Reimbursements and BearBuy|Reimbursements and BearBuy]]
+   * [[Reimbursements and buying from BearBuy|Reimbursements and BearBuy]]
    * [[Ordering drugs|OLAC-Services#ordering-drugs]]
    </details>
 
