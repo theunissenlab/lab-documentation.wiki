@@ -16,10 +16,10 @@ For travel, you will need to enter daily expenses as well as airfare and ground 
 
 ## 2 Buying directly off [BearBuy](http://blu.berkeley.edu/) Suppliers
 
-To connect to BearBuy you must be on a campus computer or connect to the *campus VPN* (for some reason it doesn't work if you are only connected to the lab VPN). For instructions on connecting to the *campus VPN*, go to [https://www.lib.berkeley.edu/using-the-libraries/vpn](https://www.lib.berkeley.edu/using-the-libraries/vpn).
+To connect to BearBuy you must be on a campus computer or connect to the *campus VPN* (for some reason it doesn't work if you are only connected to the lab VPN). For instructions on connecting to the *campus VPN*, go to [https://www.lib.berkeley.edu/using-the-libraries/vpn](https://www.lib.berkeley.edu/using-the-libraries/vpn). I find that BearBuy often goes down for maintenance, usually on weekends, so if you can't connect sometimes you can just try again later / the next day.
 
 1. To purchase directly off of [BearBuy](http://blu.berkeley.edu/), go to the website and select a supplier from the main page (e.g. Amazon Business, Fisher Scientific, etc). They will usually open a pop-out (it might get blocked by the browser, so you might need to manually let it through).
-Add items to your cart - when you check out, they will be added to your cart in BearBuy. Repeat this for each supplier you want to order from.
+Add items to your cart - when you check out on the external site, they will be added to your cart in BearBuy. Repeat this for each supplier you want to order from.
 
 1. Once your cart is finished, click the "View Cart Details" button.
 
@@ -42,8 +42,10 @@ United States
 
 5. Check back into BearBuy in 1 or 2 days. It might not have worked.
 
+6. Packages will be received by LKS Receiving (1st floor) but they will bring it up to our lab area on the 2nd floor.
+
 ## 3 Buying from Barker Storeroom
 
 You can walk right into the Barker storeroom (basement floor of Barker Hall), grab what you need and write down our lab name + the quantity of items you are grabbing.
 
-They can also order things for you. Its generally faster than BearBuy (and easier to communicate with them about your order) but a bit more expensive. The website for the Barker Storeroom is [http://mcb.berkeley.edu/barker/storeroom/](http://mcb.berkeley.edu/barker/storeroom/). [Instructions for making an order](http://mcb.berkeley.edu/barker/storeroom/order.html#). 
+They can also order things for you. Its generally faster than BearBuy (and easier to communicate with them about your order) but a bit more expensive. The website for the Barker Storeroom is [http://mcb.berkeley.edu/barker/storeroom/](http://mcb.berkeley.edu/barker/storeroom/). [Instructions for making an order](http://mcb.berkeley.edu/barker/storeroom/order.html#). They charge a 15% markup on all items.
