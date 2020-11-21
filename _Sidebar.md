@@ -75,13 +75,13 @@
 #### Animal Care
 
   <details>
-  <summary>Husbandry, Who to call, Recordkeeping...</summary>
+  <summary>Husbandry, who to call, recordkeeping</summary>
 
   * [[Husbandry | Bird-Care]]
   * [[OLAC Services | OLAC-Services]]
   * [[Field Station | Field-Station]]
   * [[Inspections]]
-  * [Animal Protocols](https://drive.google.com/drive/folders/1xSFlXVsGtfDR4F9BRiPoS-YQU7mWfy6T)
+  * [[Animal protocols and training records | Animal-Use-Protocol]]
   </details>
 
   <details>
