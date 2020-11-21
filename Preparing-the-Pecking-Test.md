@@ -58,6 +58,8 @@ Do the following on your workstation (not ideal to do this in 125).
 <br>
 
 * Edit the file `/home/fet/code/pyoperant/pyoperant/tlab/pecking_test.yaml`
+* Edit the file `/home/fet/drive/Pecking_test/PychonConfig/experment_pumpkin/configs/Box2.yaml` 
+*
 
 </details>
 <br>
