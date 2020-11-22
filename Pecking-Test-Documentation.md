@@ -155,14 +155,27 @@ you can now go to your internet browser and visualize the webcam streaming using
 
 As of November 2020: The pecking test is set up in room NAF 125 in Boxes 2, 3, 5, and 6. There are 2 computers both [Intel NUCs](http://www.intel.com/content/www/us/en/nuc/products-overview.html) with nearly identical setup, each is responsible for the control of 2 boxes. (Product #BOXD34010WYKH1) and connected to the WiFi router set up in room 123E.
 
-| Host | Boxes | External IP | Local IP |
-|------|-------|-------------|----------|
-|chubbyninja|5, 6|192.168.0.112|10.42.0.1|
-|pumpkin|2, 3|192.168.0.102|10.42.0.23|
+| Host | Boxes | External IP | Local IP | SSH |
+|------|-------|-------------|----------|-----|
+|chubbyninja|5, 6|192.168.0.112|10.42.0.1|`ssh fet@169.229.251.200 -p 65454`|
+|pumpkin|2, 3|192.168.0.102|10.42.0.23|`ssh fet@169.229.251.200 -p 65455`|
 
 * NWAF Network IP: 192.168.0.1
 
 * Incoming data is redirected by the router on *chubbyninja* (which acts as a virtual server, as the router itself cannot interpret incoming commands). Chubbyninja listens for incoming ssh connections on port 65454, which must be enabled in the file `/etc/sshd_config`. After adding the port the computer should listen to in this file, the ssh daemon must be restarted with `sudo ssh service restart`.
+
+* To ssh to the computers remotely, use `ssh fet@169.229.251.200 -p 65455` for pumpkin and `ssh fet@169.229.251.200 -p 65454` for chubbyninja. You can configure these in your own computer's ssh config file:
+
+```
+Host pumpkin
+  HostName 169.229.251.200
+  Port 65455
+  User fet
+Host chubbyninja
+  HostName 169.229.251.200
+  Port 65454
+  User fet
+```
 
 ([old notes from Tyler](https://github.com/theunissenlab/lab-documentation/wiki/Arduino-Notes)). Here's an old description of the hardware from Tyler, and [here is a similar description in google doc format](https://docs.google.com/document/d/1io7bAm9S9cYM2xtPfxZPExuNg3CnF8rqVNJPnGYP5Ew/edit?usp=sharing) which may be slightly more current.
 
