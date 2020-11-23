@@ -164,7 +164,7 @@ As of November 2020: The pecking test is set up in room NAF 125 in Boxes 2, 3, 5
 
 * Incoming data is redirected by the router on *chubbyninja* (which acts as a virtual server, as the router itself cannot interpret incoming commands). Chubbyninja listens for incoming ssh connections on port 65454, which must be enabled in the file `/etc/sshd_config`. After adding the port the computer should listen to in this file, the ssh daemon must be restarted with `sudo ssh service restart`.
 
-* To ssh to the computers remotely, use `ssh fet@169.229.251.200 -p 65455` for pumpkin and `ssh fet@169.229.251.200 -p 65454` for chubbyninja. You can configure these in your own computer's ssh config file:
+* To ssh to the computers remotely, use `ssh fet@169.229.251.200 -p 65455` for pumpkin and `ssh fet@169.229.251.200 -p 65454` for chubbyninja. You can configure these in your own computer's ssh config file, which for windows would be in C:\Users\USERNAME\.ssh\config:
 
 ```
 Host pumpkin
