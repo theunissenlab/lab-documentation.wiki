@@ -47,7 +47,7 @@
   * [[Set up MATLAB | ]]
   * [[Using savio (computing cluster) | Using-Savio ]]
   * [[Connecting to our network from savio|Using-Savio#accessing-the-lab-network-from-savio]]
-  * [[ Useful guides | Useful-guides ]]
+  * [[ Useful software guides | Useful-software-guides ]]
   * [[ GPU/multiprocessing info | Make-computer-go-faster ]]
 
   </details>
