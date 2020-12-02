@@ -6,6 +6,7 @@
 ## SSH to chubbyninja or pumpkin
 
 1. Add this to your ssh config file (or create one, see below):
+
 `Host pumpkin
   HostName 169.229.251.200
   Port 65455
