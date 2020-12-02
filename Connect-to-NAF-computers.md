@@ -7,14 +7,14 @@
 
 1. Add this to your ssh config file (or create one, see below):
 
-`Host pumpkin
+<pre>Host pumpkin
   HostName 169.229.251.200
   Port 65455
   User fet
 Host chubbyninja
   HostName 169.229.251.200
   Port 65454
-  User fet`
+  User fet</pre>
 
 - On Windows this should be C:/Users/USERNAME/.ssh/config
    - You can edit and rename another config file in notepad and it will save as the right file type 
