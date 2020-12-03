@@ -25,5 +25,13 @@ Host chubbyninja
 
 ## SSH to them so you can view their Jupyter Notebook
 
-To do this you have to 
+- To do this you have to 
 ssh -fN -L 8889:localhost:8888 chubbyninja
+or
+ssh -fN -L 8888:localhost:8888 pumpkin
+
+
+- access chubbyninja via http://localhost:8889/?token=f4d0311bf6decef7707fd3c4a0e6bcad4237fdf51011cf1b
+or - access pumpkin via: http://localhost:8888/?token=218682ce8890f59cc6323620ddd01d53fe8bf71be822f3ce
+
+- update those tokens if you restart the computers (current as of 12/20)
