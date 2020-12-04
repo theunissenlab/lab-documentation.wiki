@@ -16,6 +16,8 @@ The common issues we see are:
 
 7. Preference test microphones out of battery
 
+8. Computer out of space. restart webcams and run `truncate -s 0 /home/fet/.cache/upstart/unity7.log`
+
 Many of the problems can be solved-ish by verifying that [`/etc/asound.conf` has the right contents](Pecking-Test-Documentation#alsa) and then [restarting the various audio softwares we are running]().
 
 8. [Commands for restarting things](Troubleshooting-the-Pecking-Test#8-commands-for-restartingreloading-audio-software)
