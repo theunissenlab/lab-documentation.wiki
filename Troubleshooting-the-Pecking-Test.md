@@ -109,9 +109,9 @@ This can be caused by many things. Here are things to try that might lead you to
 4. Programs to investigate and reboot or reinstall (see previous section): alsa, pulseaudio, udev
 
 5. Check `/etc/asound.conf`, it should be referencing the address of the Roccat soundcard, which is usually either hw:2,0 or hw:1,0. Sometimes asound.conf seems to change automatically, which we don't understand. But when the computer reboots the address gets assigned automatically and you have to manually change asound.conf to match.
-First type lsusb to find the audio.
-Then /cat/proc/asound/cards to see which address it is at, then change `asound.conf` to match.
-If you are running preference tests you will also need to change local_tlab.py: `mic="ROCCAT Juke: USB Audio (hw:1,0)" to match as well, under the appropriate boxes. (~ lines 250 and 260)
+First type `cat /proc/asound/cards` to find the address of the Roccat soundcard. `lsusb` may be helpful too.
+Then change `asound.conf` to match. 
+You will also need to change local_tlab.py: `mic="ROCCAT Juke: USB Audio (hw:1,0)" to match as well, under the appropriate boxes. (~ lines 250 and 260)
 
 6. Try unplugging and replugging the physical sound card (and restarting all the audio software).
 
