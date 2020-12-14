@@ -40,6 +40,12 @@ I modified `~/.asoundrc` to create a virtual device "split", locating the audio 
 
 TODO: put asoundrc contents here
 
+* We also want to prevent this interface from ever becoming the default audio output of the system (we dont want the birds hearing random error sounds or notifications).
+
+To do this `pactl list short sinks`
+
+Edit `/etc/pulse/default.pa`, comment out all lines with `switch` in them.
+
 ## Setting up arduinos
 
 Like the webcams, the arduino devices are by default mapped to `/dev/ttyACM0`, `/dev/ttyACM1`, etc but the order is not always consistent. We create rules in `/etc/udev/rules.d/arduino.rules` to detect Arduino's with the known serial numbers to their boxes using symlinks `/dev/ttyArduino_Box5`, etc.
@@ -68,9 +74,7 @@ Go to router config at 192.168.0.1, go to advanced > virtual server, and map pri
 
 TODO: incloud
 
-### Setting up jupyter notbeook 
-
-## Code
+## Downloading code
 
 * Cloned theunissenlab/pyoperant to /home/fet/code/pyoperant
 
@@ -81,3 +85,9 @@ TODO: incloud
 * Copied scripts/pecking_test from chubbyninja to /home/fet/scripts/pecking_test
 
 * Modifying scripts/pecking_test to have a debug_audio command
+
+## Setting up jupyter notebook
+
+In the pecking_analysis environment (`cd ~/code/pecking_analysis && source env/bin/activate`), install dependencies (`pip install -r requirements.txt`) and then run a notebook with `jupyter notebook --ip 0.0.0.0 --port 8888`. Or `jupyter lab --ip 0.0.0.0 --port 8888`.
+
+TODO: connect to notebook remotely through ssh? dont want to have a notebook publicly accessible
