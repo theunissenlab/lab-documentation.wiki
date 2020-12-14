@@ -2,9 +2,9 @@ We are transitioning to running all pecking test boxes in 125 on one computer. M
 
 ## OS
 
-hostname: plump
-user: fet
-pw: finchfinchfin
+* hostname: plump
+* user: fet
+* pw: finchfinchfin
 
 Upgraded from Ubuntu 18.04 to 20.04
 
@@ -64,4 +64,20 @@ To give the computer a fixed ip address on the network, go to the router admin p
 
 Go to router config at 192.168.0.1, go to advanced > virtual server, and map private port 22 to public port 65456.
 
-##
+## Setting up Google Drive Syncing
+
+TODO: incloud
+
+### Setting up jupyter notbeook 
+
+## Code
+
+* Cloned theunissenlab/pyoperant to /home/fet/code/pyoperant
+
+* Cloned theunissenlab/pecking_analysis to /home/fet/code/pecking_analysis
+
+* Created separate environments for each with `python3.9 -m venv env`
+
+* Copied scripts/pecking_test from chubbyninja to /home/fet/scripts/pecking_test
+
+* Modifying scripts/pecking_test to have a debug_audio command
