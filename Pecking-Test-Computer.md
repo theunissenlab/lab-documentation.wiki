@@ -46,6 +46,8 @@ To do this `pactl list short sinks`
 
 Edit `/etc/pulse/default.pa`, comment out all lines with `switch` in them.
 
+Added Startup Application called Set default audio.
+
 ## Setting up arduinos
 
 Like the webcams, the arduino devices are by default mapped to `/dev/ttyACM0`, `/dev/ttyACM1`, etc but the order is not always consistent. We create rules in `/etc/udev/rules.d/arduino.rules` to detect Arduino's with the known serial numbers to their boxes using symlinks `/dev/ttyArduino_Box5`, etc.
