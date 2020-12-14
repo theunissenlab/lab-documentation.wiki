@@ -56,7 +56,40 @@ The UMC404HD interface has 4 playback outputs. In surround sound they correspond
 
 I modified `~/.asoundrc` to create a virtual device "split", locating the audio interface device with `hw surround40:u192K`. This seems to identify the audio interface reliably. Then it creates virtual devices `speaker2`, `speaker3`, `speaker5` and `speaker6` for each channel.
 
-TODO: put asoundrc contents here
+```
+pcm.split {
+  type dmix
+  ipc_key 2048
+  slave {
+    pcm "surround40:U192k"
+    channels 4
+  }
+}
+
+pcm.speaker2 {
+  type plug
+  slave.pcm "split"
+  ttable.0.0 1
+}
+
+pcm.speaker3 {
+  type plug
+  slave.pcm "split"
+  ttable.0.1 1
+}
+
+pcm.speaker5 {
+  type plug
+  slave.pcm "split"
+  ttable.0.2 1
+}
+
+pcm.speaker6 {
+  type plug
+  slave.pcm "split"
+  ttable.0.3 1
+}
+```
 
 * We also want to prevent this interface from ever becoming the default audio output of the system (we dont want the birds hearing random error sounds or notifications).
 
