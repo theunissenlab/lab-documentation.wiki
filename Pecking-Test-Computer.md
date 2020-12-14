@@ -1,5 +1,23 @@
 We are transitioning to running all pecking test boxes in 125 on one computer. Most things will be similar to the old setup. We will be using the Behringer UMC404HD audio interface for audio in/out.
 
+## TODOs
+
+Getting everything running
+
+1. Set up insync data syncing with Google Drive
+2. Acquire audio adapters for UMC404HD playback outputs (1/4" or RCA -> banana plugs?)
+3. Test that the pecking test data notebook works
+4. Configure audio input via UMC404HD (both alsa config and python?)
+
+Improvements
+
+1. Set PATH and PYTHONPATH correctly (and set PYTHONPATH per code base)
+2. Mount remote drive zdrive (under whose/which credentials?)
+3. Desktop shortcuts to launch webcams
+4. Get a new USB pci card that is compatible with Ubuntu 20.04 (linux kernel 5.4)
+5. Timestamp and Trial info overlay on webcam feeds
+6. Periodic uploads to zdrive
+
 ## OS
 
 * hostname: plump
