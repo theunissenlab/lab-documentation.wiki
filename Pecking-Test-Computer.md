@@ -1,0 +1,67 @@
+We are transitioning to running all pecking test boxes in 125 on one computer. Most things will be similar to the old setup. We will be using the Behringer UMC404HD audio interface for audio in/out.
+
+## OS
+
+hostname: plump
+user: fet
+pw: finchfinchfin
+
+Upgraded from Ubuntu 18.04 to 20.04
+
+## Installed software
+
+* python3.9 `sudo apt install python3.9-dev`
+
+* git `sudo apt install git`
+
+* portaudio `sudo apt install portaudio19-dev` (needed for pecking test pyaudio)
+
+* nodejs and npm `sudo apt install nodejs npm` (needed only for jupyterlab extensions)
+
+* vlc (installed from .deb file)
+
+* slack
+
+* nettools `sudo apt install nettools`
+
+## Setting up webcams
+
+When devices udev gives them a file descriptor in /dev. For webcam devices, they are mapped to /dev/video0, /dev/video1, etc. The order is not consistent, so we want to recognize which webcam corresponds to which box and assign it to a static path /dev/video_box2, etc.
+
+To do this, you can interrogate the device attributes with `udevadm /dev/video{idx}`. For the webcams, we can see that each device has a serial number. You can figure out which serial number then corresponds to each box, and add a udev rule that identifies the device by serial number (`ATTRS{serial}==`), and then assigns that device to a symlink (`SYMLINK+=video_box{box}`).
+
+TODO: vlc stuff, streaming stuff
+
+## Setting up audio interface
+
+The UMC404HD interface has 4 playback outputs. In surround sound they correspond to front left, front right, rear left, rear right, and are numbered 1, 2, 3, and 4 respectively. To output to these channels we typically would output 4-channel surround sound, but we want individual control over each output.
+
+I modified `~/.asoundrc` to create a virtual device "split", locating the audio interface device with `hw surround40:u192K`. This seems to identify the audio interface reliably. Then it creates virtual devices `speaker2`, `speaker3`, `speaker5` and `speaker6` for each channel.
+
+TODO: put asoundrc contents here
+
+## Setting up arduinos
+
+Like the webcams, the arduino devices are by default mapped to `/dev/ttyACM0`, `/dev/ttyACM1`, etc but the order is not always consistent. We create rules in `/etc/udev/rules.d/arduino.rules` to detect Arduino's with the known serial numbers to their boxes using symlinks `/dev/ttyArduino_Box5`, etc.
+
+TODO udev rules
+
+## Setting up 4TB storage drive
+
+We ordered the computer to come with a 4TB HDD. I formatted as exFAT. However, the drive must be mounted to read/write from it. To set it up to automatically mount the drive (to /data) when you start the computer, you can make the mountpoint with `sudo mkdir /data`, give the fet user ownership of it with `sudo chown -R fet:fet /data`, find the UUID of the drive with `sudo blkid`, and then edit `/etc/fstab` with a line that tells fstab to automount the drive.
+
+TODO: relevant line in /etc/fstab
+
+## Set up remote access
+
+The computer is connected to our wireless network 123E.
+
+To give the computer a fixed ip address on the network, go to the router admin page at 192.168.0.1, Setup > Network Settings > Add DHCP reservation and map this computer plump -> 192.168.0.X.
+
+### Setting up ssh
+
+`sudo apt install ssh && sudo service sshd start`
+
+Go to router config at 192.168.0.1, go to advanced > virtual server, and map private port 22 to public port 65456.
+
+##
