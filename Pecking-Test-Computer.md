@@ -88,6 +88,8 @@ TODO: incloud
 
 * Modifying scripts/pecking_test to have a debug_audio command
 
+* Add ~/scripts to PATH and ~/code to PYTHONPATH in ~/.bashrc
+
 ## Setting up jupyter notebook
 
 In the pecking_analysis environment (`cd ~/code/pecking_analysis && source env/bin/activate`), install dependencies (`pip install -r requirements.txt`) and then run a notebook with `jupyter notebook --ip 0.0.0.0 --port 8888`. Or `jupyter lab --ip 0.0.0.0 --port 8888`.
