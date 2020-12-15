@@ -54,6 +54,8 @@ I got a startech usb pci expansion card but unfortunately it seems to only be co
 
 * libxcb-xinerama0 (this was needed for multiple mics test gui to work)
 
+* screen
+
 ## Setting up webcams
 
 When devices udev gives them a file descriptor in /dev. For webcam devices, they are mapped to /dev/video0, /dev/video1, etc. The order is not consistent, so we want to recognize which webcam corresponds to which box and assign it to a static path /dev/video_box2, etc.
