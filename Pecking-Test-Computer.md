@@ -48,6 +48,8 @@ I got a startech usb pci expansion card but unfortunately it seems to only be co
 
 * slack
 
+* atom
+
 * nettools `sudo apt install nettools`
 
 * libxcb-xinerama0 (this was needed for multiple mics test gui to work)
