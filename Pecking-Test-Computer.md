@@ -49,6 +49,8 @@ I got a startech usb pci expansion card but unfortunately it seems to only be co
 
 * nettools `sudo apt install nettools`
 
+* libxcb-xinerama0 (this was needed for multiple mics test gui to work)
+
 ## Setting up webcams
 
 When devices udev gives them a file descriptor in /dev. For webcam devices, they are mapped to /dev/video0, /dev/video1, etc. The order is not consistent, so we want to recognize which webcam corresponds to which box and assign it to a static path /dev/video_box2, etc.
@@ -105,7 +107,57 @@ pcm.speaker6 {
   slave.pcm "split"
   ttable.0.3 1
 }
+
+pcm_slave.umc_in {
+  pcm "hw:U192k"
+  rate 48000
+  format S32_LE
+  channels 4
+}
+
+pcm.mic2 {
+  type plug
+  slave.pcm {
+    type dsnoop
+    ipc_key 1232
+    slave umc_in
+    bindings.0 0
+  }
+}
+
+pcm.mic3 {
+  type plug
+  slave.pcm {
+    type dsnoop
+    ipc_key 1232
+    slave umc_in
+    bindings.0 1
+  }
+}
+
+pcm.mic5 {
+  type plug
+  slave.pcm {
+    type dsnoop
+    ipc_key 1232
+    slave umc_in
+    bindings.0 2
+  }
+}
+
+pcm.mic6 {
+  type plug
+  slave.pcm {
+    type dsnoop
+    ipc_key 1232
+    slave umc_in
+    bindings.0 3
+  }
+}
+
 ```
+
+The second half of this is my first attempt to split the microphone channels. When using the multiple mics test recording there is a weird lag... I don't know if that is reflected in the recorded audio data yet.
 
 * We also want to prevent this interface from ever becoming the default audio output of the system (we dont want the birds hearing random error sounds or notifications).
 
