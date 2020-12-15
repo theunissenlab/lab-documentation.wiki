@@ -1,4 +1,4 @@
-We are transitioning to running all pecking test boxes in 125 on one computer. Most things will be similar to the old setup. We will be using the Behringer UMC404HD audio interface for audio in/out.
+We are transitioning to running all pecking test boxes in 125 on one computer ([Dell Optiplex 5080 Small form factor](https://www.dell.com/en-us/work/shop/desktops-all-in-one-pcs/optiplex-5080-tower-and-small-form-factor/spd/optiplex-5080-desktop)). Most things will be similar to the old setup. We will be using the Behringer UMC404HD audio interface for audio in/out.
 
 ## TODOs
 
