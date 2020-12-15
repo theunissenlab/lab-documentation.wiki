@@ -7,8 +7,9 @@ Getting everything running
 1. Set up insync data syncing with Google Drive
 2. Acquire audio adapters for UMC404HD playback outputs (1/4" or RCA -> banana plugs?)
 3. Test that the pecking test data notebook works
-4. Configure audio input via UMC404HD (both alsa config and python?)
+4. [Kevin: I tried to modify ~/.asoundrc to split the mic inputs.. not sure if it works yet] Configure audio input via UMC404HD (both alsa config and python?)
 5. Turn off (on the router) the virtual server for notebook and find a better way to serve the notebook remotely
+6. Debug mysterious computer freezing/crashing
 
 Improvements
 
