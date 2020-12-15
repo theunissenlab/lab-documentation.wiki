@@ -101,6 +101,7 @@
   * [[How to run the pecking test (day to day) | Running-the-Pecking-Test]]
   * [[How to prepare a pecking test experiment | Preparing-the-Pecking-Test]]
   * [[System software and hardware documentation | Pecking-Test-Documentation]]
+  * [[New Optiplex computer (merge into documentation page when finished) | Pecking-Test-Computer]]
   * [[Troubleshooting | Troubleshooting-the-Pecking-Test]]
 
   </details>
