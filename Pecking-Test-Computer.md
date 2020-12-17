@@ -7,7 +7,7 @@ Getting everything running
 1. Set up insync data syncing with Google Drive
 4. [Kevin: I tried to modify ~/.asoundrc to split the mic inputs.. not sure if it works yet] Configure audio input via UMC404HD (both alsa config and python?)
 5. Turn off (on the router) the virtual server for notebook and find a better way to serve the notebook remotely
-6. Debug mysterious computer freezing/crashing
+6. [Kevin: might be an issue with gnome appindicator... updated it hopefully its fixed] Debug mysterious computer freezing/crashing
 7. Copy/upload all data from chubby and pumpkin
 8. Transfer data from windows computer (call/song recordings mostly?)
 
@@ -15,12 +15,14 @@ Improvements
 
 1. Set PATH and PYTHONPATH correctly (and set PYTHONPATH per code base)
 2. Mount remote drive zdrive (under whose/which credentials?) + periodic syncing jobs
-3. Desktop shortcuts to launch webcams
+3. Desktop shortcuts to launch webcams?
 4. Get a new USB pci card that is compatible with Ubuntu 20.04 (linux kernel 5.4)
 5. Timestamp and Trial info overlay on webcam feeds
 6. Periodic uploads to zdrive
-7. Clean up cables
+7. Clean up cables - create new labels for cables
 8. Get Displayport -> VGA cable to hookup 2nd (and 3rd??) monitor. The optiplex only has 1 hdmi and 2 display port.
+
+
 
 ## OS
 
@@ -50,13 +52,15 @@ I got a startech usb pci expansion card but unfortunately it seems to only be co
 
 * slack
 
+* insync (for syncing to google drive)
+
 * atom
 
 * nettools `sudo apt install nettools`
 
 * libxcb-xinerama0 (this was needed for multiple mics test gui to work)
 
-* screen
+* screen, htop, memtest
 
 ## Setting up webcams
 
