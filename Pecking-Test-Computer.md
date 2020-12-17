@@ -4,7 +4,7 @@ We are transitioning to running all pecking test boxes in 125 on one computer ([
 
 Getting everything running
 
-1. [Kevin: installed, needed to upgrade to a insync prime plan] Set up insync data syncing with Google Drive
+1. [Kevin: installed, needed to upgrade to a insync prime plan. not sure if they syncing is working though] Set up insync data syncing with Google Drive
 4. [Kevin: I tried to modify ~/.asoundrc to split the mic inputs.. not sure if it works yet] Configure audio input via UMC404HD (both alsa config and python?)
 5. Turn off (on the router) the virtual server for notebook and find a better way to serve the notebook remotely
 6. [Kevin: might be an issue with gnome appindicator... updated it hopefully its fixed] Debug mysterious computer freezing/crashing
