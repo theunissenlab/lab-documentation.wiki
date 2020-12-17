@@ -5,20 +5,22 @@ We are transitioning to running all pecking test boxes in 125 on one computer ([
 Getting everything running
 
 1. Set up insync data syncing with Google Drive
-2. Acquire audio adapters for UMC404HD playback outputs (1/4" or RCA -> banana plugs?)
-3. Test that the pecking test data notebook works
 4. [Kevin: I tried to modify ~/.asoundrc to split the mic inputs.. not sure if it works yet] Configure audio input via UMC404HD (both alsa config and python?)
 5. Turn off (on the router) the virtual server for notebook and find a better way to serve the notebook remotely
 6. Debug mysterious computer freezing/crashing
+7. Copy/upload all data from chubby and pumpkin
+8. Transfer data from windows computer (call/song recordings mostly?)
 
 Improvements
 
 1. Set PATH and PYTHONPATH correctly (and set PYTHONPATH per code base)
-2. Mount remote drive zdrive (under whose/which credentials?)
+2. Mount remote drive zdrive (under whose/which credentials?) + periodic syncing jobs
 3. Desktop shortcuts to launch webcams
 4. Get a new USB pci card that is compatible with Ubuntu 20.04 (linux kernel 5.4)
 5. Timestamp and Trial info overlay on webcam feeds
 6. Periodic uploads to zdrive
+7. Clean up cables
+8. Get Displayport -> VGA cable to hookup 2nd (and 3rd??) monitor. The optiplex only has 1 hdmi and 2 display port.
 
 ## OS
 
