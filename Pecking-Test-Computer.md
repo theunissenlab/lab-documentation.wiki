@@ -22,11 +22,18 @@ Improvements
 7. Clean up cables - create new labels for cables
 8. Get Displayport -> VGA cable to hookup 2nd (and 3rd??) monitor. The optiplex only has 1 hdmi and 2 display port.
 
-## OS
+## Logging in
 
 * hostname: plump
 * user: fet
 * pw: finchfinchfin
+* static ip on 123E network: 192.168.0.110
+
+### Connecting remotely 
+
+`ssh fet@169.229.251.200 -p 65456`
+
+(The router's static ip is 169.229.251.200 and maps its port 65456 to port 22 for ssh on plump)
 
 ## plump important files and locations
 
@@ -195,49 +202,38 @@ pcm_slave.umc_in {
   pcm "hw:U192k"
   rate 48000
   format S32_LE
+  buffer_size 4096
+  period_size 1024
   channels 4
 }
 
 pcm.mic2 {
-  type plug
-  slave.pcm {
-    type dsnoop
-    ipc_key 1232
-    slave umc_in
-    bindings.0 0
-  }
+  type dsnoop
+  ipc_key 1232
+  slave umc_in
+  bindings.0 0
 }
 
 pcm.mic3 {
-  type plug
-  slave.pcm {
-    type dsnoop
-    ipc_key 1232
-    slave umc_in
-    bindings.0 1
-  }
+  type dsnoop
+  ipc_key 1232
+  slave umc_in
+  bindings.0 1
 }
 
 pcm.mic5 {
-  type plug
-  slave.pcm {
-    type dsnoop
-    ipc_key 1232
-    slave umc_in
-    bindings.0 2
-  }
+  type dsnoop
+  ipc_key 1232
+  slave umc_in
+  bindings.0 2
 }
 
 pcm.mic6 {
-  type plug
-  slave.pcm {
-    type dsnoop
-    ipc_key 1232
-    slave umc_in
-    bindings.0 3
-  }
+  type dsnoop
+  ipc_key 1232
+  slave umc_in
+  bindings.0 3
 }
-
 ```
 
 The second half of this is my first attempt to split the microphone channels. When using the multiple mics test recording there is a weird lag... I don't know if that is reflected in the recorded audio data yet.
