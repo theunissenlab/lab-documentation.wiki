@@ -22,6 +22,11 @@ Improvements
 7. Clean up cables - create new labels for cables
 8. Get Displayport -> VGA cable to hookup 2nd (and 3rd??) monitor. The optiplex only has 1 hdmi and 2 display port.
 
+## OS
+
+* hostname: plump
+* user: fet
+* pw: finchfinchfin
 
 ## plump important files and locations
 
@@ -70,7 +75,7 @@ List audio cards with `cat /proc/asound/cards`, and list all audio devices with 
   pecking_test/ 
     stimuli/                    # Stimulus wav files
     behavior/                   # Base experiment directory with folders by subject
-    vocalization_recordings/    # Base folder for all vocalization recordings (not necessarily part of pecking test)
+  vocalization_recordings/      # Base folder for all vocalization recordings (not necessarily part of pecking test)
 /home/
   fet/
     data                        # Symlink to /data
@@ -105,11 +110,7 @@ List audio cards with `cat /proc/asound/cards`, and list all audio devices with 
 
 
 
-## OS
 
-* hostname: plump
-* user: fet
-* pw: finchfinchfin
 
 Upgraded from Ubuntu 18.04 to 20.04
 
