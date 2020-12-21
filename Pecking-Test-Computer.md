@@ -37,7 +37,7 @@ Improvements
       webcam.rules              # Identify and symlink webcams by serial num
 /home/
   fet/
-    .asoundrc                   # Split ins and outs on UMC404 to separate virtual devices (mic2..mic6, speaker2..speaker6)
+    .asoundrc                   # Split ins and outs on UMC404 to separate virtual devices
     .bashrc                     # Set PATH and PYTHONPATH
 ```
 
