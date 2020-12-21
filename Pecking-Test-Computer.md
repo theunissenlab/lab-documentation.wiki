@@ -23,6 +23,87 @@ Improvements
 8. Get Displayport -> VGA cable to hookup 2nd (and 3rd??) monitor. The optiplex only has 1 hdmi and 2 display port.
 
 
+## plump important files and locations
+
+### System Configuration Files
+
+```
+/etc/
+  pulse/default.pa              # Prevent UMC404 from becoming computer's main audio
+  fstab                         # Auto-mounting of 4TB HD
+  udev/
+    rules.d/
+      arduino.rules             # Identify and symlink Arduinos by serial num
+      webcam.rules              # Identify and symlink webcams by serial num
+/home/
+  fet/
+    .asoundrc                   # Split ins and outs on UMC404 to separate virtual devices (mic2..mic6, speaker2..speaker6)
+    .bashrc                     # Set PATH and PYTHONPATH
+```
+
+### Devices
+
+Interrogate udev attributes of a device in /dev with `udevadm info -q all -a /dev/$DEVICE_NAME`
+
+List audio cards with `cat /proc/asound/cards`, and list all audio devices with `aplay -L`
+
+```
+/dev/
+  ttyArduino_box2               # Symlinks to arduino devices
+  ttyArduino_box3
+  ttyArduino_box5
+  ttyArduino_box6
+  video_box2                    # Symlinks to webcam devices
+  video_box3
+  video_box5
+  video_box6
+/proc/
+  asound/
+    cards                       # Lists all soundcards
+```
+
+### Data Locations
+```
+/data/
+  drive/
+    Pecking_test/               # Synced to fet_lab Google Drive (Insync)
+  pecking_test/ 
+    stimuli/                    # Stimulus wav files
+    behavior/                   # Base experiment directory with folders by subject
+    vocalization_recordings/    # Base folder for all vocalization recordings (not necessarily part of pecking test)
+/home/
+  fet/
+    data                        # Symlink to /data
+    data_Box2                   # Symlink to /data/$SUBJECT/$DATE folder
+    data_Box3                   #   based on configuration files in /home/fet/configs
+    data_Box5
+    data_Box6
+```
+
+### Code Locations
+```
+/home/
+  fet/
+    configs/                    # Configuration files per subject
+      Box2.yaml
+      Box3.yaml
+      Box5.yaml
+      Box6.yaml
+    code/
+      pyoperant/                # Main pecking test code
+      pecking_analysis/         # Data notebook code
+      multiple_mics_test/       # Mic recording software
+      webcam_viewer/            # Launch webcams under one process
+    scripts/
+      pecking_test              # Entrypoint to running pecking_test commands
+```
+
+## Running code
+
+
+
+
+
 
 ## OS
 
@@ -40,26 +121,16 @@ I got a startech usb pci expansion card but unfortunately it seems to only be co
 
 ## Installed software
 
-* python3.9 `sudo apt install python3.9-dev`
-
+* python3.9 `sudo apt install python3.9 python3.9-dev python3.9-venv`
 * git `sudo apt install git`
-
 * portaudio `sudo apt install portaudio19-dev` (needed for pecking test pyaudio)
-
 * nodejs and npm `sudo apt install nodejs npm` (needed only for jupyterlab extensions)
-
 * vlc (installed from .deb file)
-
 * slack
-
 * insync (for syncing to google drive)
-
 * atom
-
 * nettools `sudo apt install nettools`
-
 * libxcb-xinerama0 (this was needed for multiple mics test gui to work)
-
 * screen, htop, memtest
 
 ## Setting up webcams
