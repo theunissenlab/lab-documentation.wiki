@@ -2,25 +2,77 @@ We are transitioning to running all pecking test boxes in 125 on one computer ([
 
 ## TODOs
 
-Getting everything running
+```
+/data/
+  drive/   <-   synced Google Drive folders
+    Pecking_test/    <- a folder on gdrive
+    pecking_test_data/
+      behavior/       <- base exp dir   -> 
+        GreBla0101M/
+          101020/
+          ...
+      stimuli/        
+        SovsSo_8v8_d2/
 
-1. [Kevin: installed, needed to upgrade to a insync prime plan. not sure if they syncing is working though] Set up insync data syncing with Google Drive
-4. [Kevin: I tried to modify ~/.asoundrc to split the mic inputs.. not sure if it works yet] Configure audio input via UMC404HD (both alsa config and python?)
-5. Turn off (on the router) the virtual server for notebook and find a better way to serve the notebook remotely
-6. [Kevin: might be an issue with gnome appindicator... updated it hopefully its fixed] Debug mysterious computer freezing/crashing
-7. Copy/upload all data from chubby and pumpkin
-8. Transfer data from windows computer (call/song recordings mostly?)
+  pecking_test -> /data/drive/pecking_test_data
 
-Improvements
+  vocalization_recordings/  <- copy over files from win
+    ???
+```
 
-1. Set PATH and PYTHONPATH correctly (and set PYTHONPATH per code base)
-2. Mount remote drive zdrive (under whose/which credentials?) + periodic syncing jobs
-3. Desktop shortcuts to launch webcams?
-4. Get a new USB pci card that is compatible with Ubuntu 20.04 (linux kernel 5.4)
-5. Timestamp and Trial info overlay on webcam feeds
-6. Periodic uploads to zdrive
-7. Clean up cables - create new labels for cables
-8. Get Displayport -> VGA cable to hookup 2nd (and 3rd??) monitor. The optiplex only has 1 hdmi and 2 display port.
+```
+#Currently
+data -> /home/fet/drive/Pecking_test/PythonConfig/experiment_chubbyninja/data
+```
+
+#### Planned
+```
+On drive
+pecking_test/
+  stimuli/
+    ladder/
+    shaping/
+    categories/
+  plump_synced/
+    configs/
+    behavior/
+  behavior_archive/   # move data from *_synced here when experiment finished
+```
+
+Archive by renaming the Pecking_test folder to Pecking_test_old
+
+1. LOGAN Clean up Pecking_test google drive
+- Move Projects, experiment_{host} up a level
+- Renaming Projects to something sane? something_Archive? BehaviorArchive? Something that would tell us this is where data we're done collecting in 125 should go.
+- Archive behavioral data from chubby and pumpkin and make sure we aren't losing anything
+- Folders to sync: behavior output data, stimuli, config yaml files?
+- Renaming synced folders to have "_Synced"
+- In person, modify Insync (might require reinstalling) to sync this folder to /data/drive_synced or something
+
+2. KEVIN Transfer vocalizatoin data from windows computer to google drive in some sane folder / organization -> with longer term goal of central place to put call recordings
+ - move computer up to 2nd floor lks
+
+3. LOGAN Remote mounting zdrive (how to put our 123E network under VPN) > periodic syncing jobs
+
+4. LOGAN Get a new USB pci (low profile) card that is compatible with Ubuntu 20.04 (linux kernel 5.4)
+
+5. KEVIN Return old pci card
+
+6. KEVIN + LOGAN cable cleanup and labeling 
+
+7. LOGAN Buy Displayport -> VGA hookup
+
+8. LOGAN Gluing mic holders
+
+9. KEVIN Testing phantom power on mics and recordings on preference tests
+
+
+For later
+
+10. Running in screen sessions helper?
+
+11. Diagnostics script
+
 
 ## Logging in
 
