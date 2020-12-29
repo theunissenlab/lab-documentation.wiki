@@ -367,7 +367,18 @@ TODO: incloud
 
 In the pecking_analysis environment (`cd ~/code/pecking_analysis && source env/bin/activate`), install dependencies (`pip install -r requirements.txt`) and then run a notebook with `jupyter notebook --ip 0.0.0.0 --port 8888`. Or `jupyter lab --ip 0.0.0.0 --port 8888`.
 
-I set up a systemctl service to run the notebook in the background so you don't need to pop up a terminal window to launch the notebook. To see if the notebook is running, `systemctl status notebook`. To see the log output of the notebook, `journalctl -u notebook`. To stop/start/restart the service, `systemctl stop/start/restart notebook`.
+I set up a systemctl service to run the notebook in the background so you don't need to pop up a terminal window to launch the notebook. Useful commands:
+
+```shell
+# View status and log output of notebook
+systemctl status notebook
+journalctl -u notebook
+
+# Command to stop/start/restart notebook
+systemctl stop notebook
+systemctl start notebook
+systemctl restart notebook
+```
 
 The service is defined in `sudo vim /etc/systemd/system/notebook.service`.
 
