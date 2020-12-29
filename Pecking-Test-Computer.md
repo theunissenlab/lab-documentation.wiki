@@ -99,6 +99,9 @@ For later
     rules.d/
       arduino.rules             # Identify and symlink Arduinos by serial num
       webcam.rules              # Identify and symlink webcams by serial num
+  systemd/
+    system/
+      notebook.service          # Run the jupyter notebook
 /home/
   fet/
     .asoundrc                   # Split ins and outs on UMC404 to separate virtual devices
@@ -363,6 +366,10 @@ TODO: incloud
 ## Setting up jupyter notebook
 
 In the pecking_analysis environment (`cd ~/code/pecking_analysis && source env/bin/activate`), install dependencies (`pip install -r requirements.txt`) and then run a notebook with `jupyter notebook --ip 0.0.0.0 --port 8888`. Or `jupyter lab --ip 0.0.0.0 --port 8888`.
+
+I set up a systemctl service to run the notebook in the background so you don't need to pop up a terminal window to launch the notebook. To see if the notebook is running, `systemctl status notebook`. To see the log output of the notebook, `journalctl -u notebook`. To stop/start/restart the service, `systemctl stop/start/restart notebook`.
+
+The service is defined in `sudo vim /etc/systemd/system/notebook.service`.
 
 TODO: connect to notebook remotely through ssh? dont want to have a notebook publicly accessible
 
