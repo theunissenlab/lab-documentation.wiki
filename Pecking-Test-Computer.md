@@ -365,3 +365,11 @@ TODO: incloud
 In the pecking_analysis environment (`cd ~/code/pecking_analysis && source env/bin/activate`), install dependencies (`pip install -r requirements.txt`) and then run a notebook with `jupyter notebook --ip 0.0.0.0 --port 8888`. Or `jupyter lab --ip 0.0.0.0 --port 8888`.
 
 TODO: connect to notebook remotely through ssh? dont want to have a notebook publicly accessible
+
+# Troubleshooting
+
+## Freezing
+
+The system has frozen quite a few times since we got it. The logs are saved in `/home/fet/Desktop/crash_logs`. If you have a crash, find the syslog file at `/var/log/syslog` (or `/var/log/syslog.1` for the previous day's) and save those files. They might have some info about the crash.
+
+The only common thing I've seen was a error that had something to do with a slack icon. I uninstalled slack in case this was the issue...
