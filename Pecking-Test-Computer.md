@@ -66,14 +66,6 @@ Archive by renaming the Pecking_test folder to Pecking_test_old
 
 9. KEVIN Testing phantom power on mics and recordings on preference tests
 
-
-For later
-
-10. Running in screen sessions helper?
-
-11. Diagnostics script
-
-
 ## Logging in
 
 * hostname: plump
