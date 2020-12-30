@@ -162,17 +162,71 @@ List audio cards with `cat /proc/asound/cards`, and list all audio devices with 
       multiple_mics_test/       # Mic recording software
       webcam_viewer/            # Launch webcams under one process
     scripts/
-      pecking_test              # Entrypoint to running pecking_test commands
+      pecking-test              # Entrypoint to running pecking test commands (recently rewritten from pecking_test)
+      peckd                     # Bash functions for launching "pecking-test run -b BOX --preference" in screen sessions
 ```
 
 ## Running code
 
+### pecking-test
 
+This is the normal command line interface for operating the boxes. Most commands require a `-b BOXNUMBER` option. `shell` is useful during shaping for easy access to python methods to operate box components, and `run` is used when running the pecking experiments. `edit-config` and `read-config` are helper functions for accessing the config files for one or more boxes.
 
+```
+Usage: pecking-test [OPTIONS] COMMAND [ARGS]...
 
+Options:
+  --help  Show this message and exit.
 
+Commands:
+  calibrate-key    Calibrate pecking key
+  diagnostics      Run diagnostics for debugging audio/hardware on box
+  edit-config      Opens config files in Atom for editing
+  read-config      Read config parameters
+  run              Run the pecking test on specific box
+  shell            Launch an IPython shell with boxes imported
+  test-audio       Test box's audio output
+  test-microphone  Test box's microphone recording
+```
 
+Examples
+```
+pecking-test run -b 2 --preference
+pecking-test test-audio -b 2
+pecking-test read-config -b 2
+pecking-test edit-config
+pecking-test diagnostics
+pecking-test test-microphone -b 2
+```
 
+### peckd
+
+peckd (peck daemon) is a wrapper around the `pecking-test` command line interface above to manage running the pecking test with preference tests in screen sessions (so that the boxes will continue to run if disconnected, and the status can be checked remotely). Typically you would use `peckd status` to see if the pecking tests are currently running, `peckd start BOX` to start a box in a new screen session, and `peckd stop BOX` to stop it. `peckd log` will show a running log output for all boxes at the same time.
+
+`peckd status` will only show the status of sessions started with the `peckd` tool, and won't see anything that you start with `pecking-test` directly.
+
+```
+Usage: peckd start|stop|log BOX [BOX [BOX ..]]
+or
+Usage: peckd status
+
+Manage pecking test operation in screen sessions
+BOX may be a list of integer box names (e.g. 2 or 3) or 'all' for 2 3 5 6 (see examples below)
+
+Subcommands:
+ start: start pecking test for one or more boxes in screen sessions
+ stop: stop all pecking test screens or per box
+ log: show log output for one or more boxes
+ status: show status of screen sessions and latest log output
+ run: alias for start
+
+Examples:
+ > peckd start 2 3 5 6
+ > peckd log all
+ > peckd status
+ > peckd stop 2 3
+ > peckd stop all
+```
 
 Upgraded from Ubuntu 18.04 to 20.04
 
