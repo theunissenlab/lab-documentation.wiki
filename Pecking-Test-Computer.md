@@ -1,45 +1,7 @@
 We are transitioning to running all pecking test boxes in 125 on one computer ([Dell Optiplex 5080 Small form factor](https://www.dell.com/en-us/work/shop/desktops-all-in-one-pcs/optiplex-5080-tower-and-small-form-factor/spd/optiplex-5080-desktop)). Most things will be similar to the old setup. We will be using the Behringer UMC404HD audio interface for audio in/out.
 
-## TODOs
 
-```
-/data/
-  drive/   <-   synced Google Drive folders
-    Pecking_test/    <- a folder on gdrive
-    pecking_test_data/
-      behavior/       <- base exp dir   -> 
-        GreBla0101M/
-          101020/
-          ...
-      stimuli/        
-        SovsSo_8v8_d2/
-
-  pecking_test -> /data/drive/pecking_test_data
-
-  vocalization_recordings/  <- copy over files from win
-    ???
-```
-
-```
-#Currently
-data -> /home/fet/drive/Pecking_test/PythonConfig/experiment_chubbyninja/data
-```
-
-#### Planned
-```
-On drive
-pecking_test/
-  stimuli/
-    ladder/
-    shaping/
-    categories/
-  plump_synced/
-    configs/
-    behavior/
-  behavior_archive/   # move data from *_synced here when experiment finished
-```
-
-Archive by renaming the Pecking_test folder to Pecking_test_old
+# TODOs
 
 1. LOGAN Clean up Pecking_test google drive
 - Move Projects, experiment_{host} up a level
@@ -66,22 +28,72 @@ Archive by renaming the Pecking_test folder to Pecking_test_old
 
 9. KEVIN Testing phantom power on mics and recordings on preference tests
 
-## Logging in
+
+# File management
+
+## Planned local file structure
+
+```
+/data/
+  drive/                 <- SYNCED Google Drive folders thru Insync
+    Pecking_test/        <- outer folder for folders that used to be synced (PythonConfig/experiment_{hostname})
+    pecking_test_data/
+      plump_synced/
+        behavior/          <- base experiment dir
+          GreBla0101M/
+            101020/
+            ...
+        configs/
+          Box2.yaml
+          ...
+      stimuli/        
+        shaping/
+        ladder/
+        ...
+  pecking_test              <- symlink to /data/drive/pecking_test_data
+    plump_synced/
+      behavior/
+      configs/
+    stimuli/
+  vocalization_recordings/  <- copy over files from windows computer, don't sync?
+    ???
+```
+
+## Planned Google Drive file organization
+
+Archive the current Pecking_test folder to Pecking_test_old
+
+```
+# Somewhere in spa_fetlab Google Drive
+
+pecking_test_data/
+  stimuli/                 <- sync to /data/drive/pecking_test_data/stimuli
+    ladder/
+    shaping/
+    categories/
+  plump_synced/            <- sync to /data/drive/pecking_test_data/plump_synced
+    configs/
+    behavior/
+  behavior_archive/        <- don't sync this but copy data from plump_synced to here when experiment is finished
+```
+
+
+# Logging in
 
 * hostname: plump
 * user: fet
 * pw: finchfinchfin
 * static ip on 123E network: 192.168.0.110
 
-### Connecting remotely 
+## Connecting remotely 
 
 `ssh fet@169.229.251.200 -p 65456`
 
 (The router's static ip is 169.229.251.200 and maps its port 65456 to port 22 for ssh on plump)
 
-## plump important files and locations
+# Important files and locations
 
-### System Configuration Files
+## System Configuration Files
 
 ```
 /etc/
@@ -100,7 +112,7 @@ Archive by renaming the Pecking_test folder to Pecking_test_old
     .bashrc                     # Set PATH and PYTHONPATH
 ```
 
-### Devices
+## Devices
 
 Interrogate udev attributes of a device in /dev with `udevadm info -q all -a /dev/$DEVICE_NAME`
 
@@ -121,19 +133,20 @@ List audio cards with `cat /proc/asound/cards`, and list all audio devices with 
     cards                       # Lists all soundcards
 ```
 
-### Data Locations
+## Data Locations
 ```
 /data/
   drive/
-    Pecking_test/               # Synced to fet_lab Google Drive (Insync)
-  pecking_test/ 
-    stimuli/                    # Stimulus wav files
-    behavior/                   # Base experiment directory with folders by subject
+    pecking_test_data/               # Synced to fet_lab Google Drive (Insync)
+  pecking_test/
+    stimuli/                    # Stimulus wav files (symlink to /data/drive/pecking_test_data/stimuli/
+    plump_synced/
+      behavior/                 # Base experiment directory (symlink to /data/drive/pecking_test_data/plump_synced/behavior)
   vocalization_recordings/      # Base folder for all vocalization recordings (not necessarily part of pecking test)
 /home/
   fet/
     data                        # Symlink to /data
-    data_Box2                   # Symlink to /data/$SUBJECT/$DATE folder
+    data_Box2                   # Symlink to /data/pecking_test/behavior/$SUBJECT/$DATE folder
     data_Box3                   #   based on configuration files in /home/fet/configs
     data_Box5
     data_Box6
@@ -152,15 +165,14 @@ List audio cards with `cat /proc/asound/cards`, and list all audio devices with 
       pyoperant/                # Main pecking test code
       pecking_analysis/         # Data notebook code
       multiple_mics_test/       # Mic recording software
-      webcam_viewer/            # Launch webcams under one process
     scripts/
       pecking-test              # Entrypoint to running pecking test commands (recently rewritten from pecking_test)
       peckd                     # Bash functions for launching "pecking-test run -b BOX --preference" in screen sessions
 ```
 
-## Running code
+# Running pecking test and operating boxes
 
-### pecking-test
+## pecking-test
 
 This is the normal command line interface for operating the boxes. Most commands require a `-b BOXNUMBER` option. `shell` is useful during shaping for easy access to python methods to operate box components, and `run` is used when running the pecking experiments. `edit-config` and `read-config` are helper functions for accessing the config files for one or more boxes.
 
@@ -171,14 +183,14 @@ Options:
   --help  Show this message and exit.
 
 Commands:
-  calibrate-key    Calibrate pecking key
-  diagnostics      Run diagnostics for debugging audio/hardware on box
-  edit-config      Opens config files in Atom for editing
-  read-config      Read config parameters
-  run              Run the pecking test on specific box
-  shell            Launch an IPython shell with boxes imported
-  test-audio       Test box's audio output
-  test-microphone  Test box's microphone recording
+  diagnostics  Run diagnostics for debugging audio/hardware on box
+  edit-config  Opens config files in Atom for editing
+  read-config  Read config parameters
+  run          Run the pecking test on specific box
+  shell        Launch an IPython shell with boxes imported
+  test-audio   Test box's audio output
+  test-mic     Test box's microphone recording
+  webcam       Launch webcam for box
 ```
 
 Examples
@@ -188,10 +200,10 @@ pecking-test test-audio -b 2
 pecking-test read-config -b 2
 pecking-test edit-config
 pecking-test diagnostics
-pecking-test test-microphone -b 2
+pecking-test test-mic -b 2
 ```
 
-### peckd
+## peckd
 
 peckd (peck daemon) is a wrapper around the `pecking-test` command line interface above to manage running the pecking test with preference tests in screen sessions (so that the boxes will continue to run if disconnected, and the status can be checked remotely). Typically you would use `peckd status` to see if the pecking tests are currently running, `peckd start BOX` to start a box in a new screen session, and `peckd stop BOX` to stop it. `peckd log` will show a running log output for all boxes at the same time.
 
@@ -218,6 +230,25 @@ Examples:
  > peckd status
  > peckd stop 2 3
  > peckd stop all
+```
+
+## Manually operating boxes (shaping)
+
+To manually operate the boxes, you want to open a IPython shell, import the box or boxes, and then call the specific functions for raising and lowering the feeder. You can do this two ways:
+
+### 1 Manually launch python and import boxes
+
+```
+cd /home/fet/code/pyoperant
+source env/bin/activate
+ipython
+[1]: from pyoperant.tlab.local_tlab import PANELS
+[2]: box2 = PANELS["2"]
+```
+
+### 2 Use pecking-test utility to launch shell
+```
+pecking-test shell
 ```
 
 Upgraded from Ubuntu 18.04 to 20.04
@@ -257,7 +288,7 @@ SUBSYSTEM=="video4linux", SUBSYSTEMS=="usb", ATTRS{serial}=="E8322CA0", ATTR{nam
 SUBSYSTEM=="video4linux", SUBSYSTEMS=="usb", ATTRS{serial}=="0E622C20", ATTR{name}=="HD Webcam C525", ATTR{index}=="0"SYMLINK+="video_box6"
 ```
 
-I wrote a script to launch streams of all 4 webcams over http with VLC. The script in `~/code/webcam_viewer/run.py` launches 4 instances of VLC streaming to Ports 8082, 8083, 8085, and 8086. They are accessible on localhost:8082/box2.ogg etc. Opening the file `~/code/webcam_viewer/index.html` in the browser shows all 4 in a grid. But there is some latency and some problems with autoplaying and keeping the stream live in the browser, so maybe there's a better way. Worst case we just use 4 instances of the VLC viewer, but it would be nice to get it into a grid view.
+I wrote a script to launch streams of all 4 webcams over http with VLC. Command is `pecking-test webcam [-b BOX]`. If you don't specify a box it will try to launch all 4.
 
 ## Setting up audio interface
 
