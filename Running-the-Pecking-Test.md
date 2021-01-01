@@ -8,75 +8,46 @@ These are instructions for running an experiment using the operant boxes for sou
 
 ## Table of Contents
 
-1. Preparing for an experiment (before bringing the birds in)
+1. Daily checks
 
-2. Run the Test
+2. Running the Test
 
-3. End the Test
-
-4. Shaping (initial training of birds on the task)
-
-5. Preference Test Instructions
+3. Ending the Test
 
 ---
 
-## 1 Preparing for an experiment
+## 1 Daily checks
 
-We use operant conditioning boxes designed by which are housed in NAF 125. They are controlled by two linux boxes and interface with the boxes via arduinos.
+1. Double-check the configuration files, the boxes have a water container, and the feeders have sufficient seed level.
 
-<details>
-<summary>1. Preparing boxes </summary>
+2. Run the diagnostic tests on each box to make sure they are all working with `pecking-test diagnostics`. This involves checking that sound is being emitted, and that the microphones are on, in their correct boxes, and connected to the audio interface,
 
-<br>
+3. Check the config files that the correct stimulus directories for the day are set (`pecking-test read-config`)
 
-* Make sure the operant boxes are clean. 
-* Make sure each box has a clean water.
-* Weigh the food hopper for each box and record the value (on both the lab notebook and the google sheet). TODO: link google sheet
-* Test that each box is working. 
+4. Weigh the birds and seed w/ feeder, note all info in the notebook
+    * Bring the birds in from the colony room on a cart.
+    * **Tare the scale with the nest box on it**, with the lid on and tape across the front opening.
+    - To help catch the birds, turn the lights off in room 125, which settles the birds. It may be necessary to turn the monitors off as well to get the room dark enough for them to stop trying to fly.
+    - **Weigh the bird in the nest box**, then put it in the appropriate box number.
+    - Immediately after putting each bird in his or her box **run the program for that box** (see following steps). Ideally birds will never be in the boxes without the program running. But you also don't want the program running without a bird in the box, especially if you're doing preference tests.
+    - Birds **should not lose more than 10% of their initial weight and should never go below 10g**. *Reach out immediately if a bird is in the range 10-11g*.
 
-</details>
+## 2 Running the test
 
-<details>
-<summary>2. Testing boxes </summary>
+1. For each box, run `pecking-test run -b BOXNUM --preference` (Method 1). Omit the `--preference` if not running preference tests.
 
-<br>
+    > (Alternate method) A new command I'm working on for running the tasks in the background is **peckd**. `peckd start BOXNUM` runs the pecking tests in background screen sessions. The status of the screen sessions can be monitored with `peckd status`, and the log output of all boxes stimulateously can be viewed with `peckd log all` - this will show the error logs if something goes wrong. Note that as of now (Jan 2021), `peckd` always runs with preference test on.
 
-* For each box, go to the yaml file (Box2.yaml) and change the subject name to 'test'. 
-* Type 'pecking_test run 2' (for box 2), or 'pecking_test run 2 --preference', as appropriate.
-* Verify you can hear the audio, the button works, and the hopper goes up and down.
-* Change the yaml files back to the appropriate subject names. 
-
-</details>
-<br>
-
-## 2 Run the Test
-
-<br>
-
-1. Double-check the configuration files, the boxes have a water container, and the feeders have sufficient seed level, and the webcams are working (https://github.com/theunissenlab/lab-documentation/wiki/Preparing-the-Pecking-Test/).
-
-2. (Optional) Double-check the preference test microphones are in the proper boxes, local_tlab.py is [correctly configured]((https://github.com/theunissenlab/lab-documentation/wiki/Preparing-the-Pecking-Test/)), and the microphones are on. 
-
-3. Weigh the birds and seed w/ feeder, note all info in the notebook
-  - Bring the birds in from the colony room on a cart.
-  - Tare the scale with the nest box on it, with the lid on and tape across the front opening.
-  - To help catch the birds, turn the lights off in room 125, which settles the birds. It may be necessary to turn the monitors off as well to get the room dark enough for them to stop trying to fly.
-  - Weight the bird in the nest box, then put it in the appropriate cage.
-  - Immediately after putting each bird in his or her box run the program (step 4). Ideally birds will never be in the boxes without the program running. But you also don't want the program running without a bird in the box, especially if you're doing preference tests.
-  - Birds should not lose more than 10% of their initial weight and should never go below 10g. *Reach out immediately if a bird is in the range 10-11g*.
-
-4. For each box, run `pecking_test run BOXNUM`
-  - To mitigate the consequences of [the program crashing](Troubleshooting-the-Pecking-Test#3-pecking-test-crashing-spontaneously), run it with `keepalive "pecking_test run BOXNUM"` instead to spawn a program that will continuously restart the test if it crashes. **As of 11/20 this hasn't been working.**
-  - If preference testing is configured, run it with `keepalive "pecking_test run BOXNUM --preference"`. This will spontaneously play back the vocalizations saved in the preference test wav folder (defined in the yaml) with no reward contingency. See Preference Test Instructions at the end of this document as well.
-
-
-5. Monitor subjects on the webcams and Jupyter notebook. 
- -  Watch each subject long enough to verify the box is still working. 
- -  Ideally someone will continuously watch the birds all day (either via webcam or in person), but they should at least be checked on every couple hours to make sure the box hasn't crashed.
+2. Monitor subjects on the webcams and Jupyter notebook. 
+   -  Watch each subject long enough to verify the box is working.
+   -  Ideally someone will continuously watch the birds all day (either via webcam or in person), but they should at least be checked on every couple hours to make sure the box hasn't crashed
+   -  The notebook can be loaded at `http://localhost:8888` on the Optiplex computer. If its not loading, use `systemctl stop|start|restart` notebook to reset the notebook server. More info (link TODO)
 
 ## 3 Ending the test
 
-1. Stop the `pecking_test` code for all 4 boxes with Ctrl+C. If you used the keepalive command you may have to force quit the program, which you can do by closing the terminal window. IMPORTANT: If you force quit the program you need to check if the process is still running in the background. To do this search for processes with the keyword 'pecking' by using the command `ps -ef | grep pecking`. Ignore processes that are jupyter notebooks, but if you find ghost processes you kill them with the command `kill`.
+1. Stop the for the boxes with Ctrl-C (if using the `pecking-test` command)
+
+    > If using the alternae `peckd` method, use `peckd stop 2|3|5|6` (one at a time) to stop each box and `peckd status` to check that they are stopped.
 
 2. Make sure the scale is ready and zeroed, with a nest box with the main entrance taped over.
 
@@ -84,79 +55,14 @@ We use operant conditioning boxes designed by which are housed in NAF 125. They 
 
 4. For each box, weigh the uneaten seed. Sweep up seed that has fallen out around the feeder and weigh it along with the feeder, and note the total and daily change.
 
-5. (If the birds will be run tomorrow) If the birds did not eat enough or are losing too much weight, weigh out the amount of seed you need to supplement them. [See our current AUP for guidelines]() - they should eat about 2g of seed per day. This is only typically necessary during shaping since when they get good at this task they usually eat enough to stay at a healthy weight.
+    5. (If the birds will be run tomorrow) If the birds did not eat enough or are losing too much weight, weigh out the amount of seed you need to supplement them. [See our current AUP for guidelines]() - they should eat about 2g of seed per day. This is only typically necessary during shaping since when they get good at this task they usually eat enough to stay at a healthy weight.
 
-6. (If the birds will be run tomorrow) **Sign the yellow cage card** with your initials and today's date. This is required to notify OLAC that the birds are supposed to be fasted. Make sure the cage card is prominently displayed on the cage.
+    6. (If the birds will be run tomorrow) **Sign the yellow cage card** with your initials and today's date. This is required to notify OLAC that the birds are supposed to be fasted. Make sure the cage card is prominently displayed on the cage.
 
-7. (If the birds will not be run tomorrow) Place a feeder in each subject's cage.
+    7. (If the birds will not be run tomorrow) Place a feeder in each subject's cage.
 
 6. Return the subjects to the colony room.
 
-5. (If you ran preference tests) Remember to turn off the preference test microphones to save battery.
+    5. (If you ran preference tests) Remember to turn off the preference test microphones to save battery. Does not apply if using phantom powered mics (new as of Jan 2021).
 
-6. (If end of week) Clean the pecking test boxes and sign the cleaning log by the door of 125. 
-
-## 4 Shaping (initial training of birds on the task)
-
-The shaping procedure originall developed by Julie works quite nicely and takes about 1-2 weeks. Nearly every subject will successfully learn the task (though we've seen that males seem to be slower to explore at the beginning). The [original documentation is on Google Drive](https://docs.google.com/document/d/1Y8LoRRMVmlmyogwoNkdUpcGMJc_ZwLDHiJvbEAQT7zE/edit).
-
-1. Make sure some seeds are taped on the button
-2. Place a pinch of seeds around feeder opening
-3. Start `ipython` on each chamber terminal and initialize the communication with the box. (Note that when writing code, # acts as a comment sign which means that whatever follows it is not read by the program).
-```python
-In [0]: from pyoperant.tlab.local_tlab import Box5  #Change Box5 to Box2 or any other box, as needed
-In [1]: b = Box5() # Same here
-```
-4. Bring the pecking test cage into room 125.  Turn off the room lights and weigh the bird.  Bird should not lose more than 10% of their beginning weight!  (from first day of fasting)
-5. Place the bird in operant chamber (don’t forget to weigh them before)
-6. Put the feeder up using python command
-```python
-In [3]: b.feeder.up()
-```
-7. Let bird acclimate and explore, monitoring their visits to the feeder
-8. As soon as the bird start to eat, set up the timer so the feeder would go down after 30s
-```python
-In [4]: b.feeder.feed(30)
-```
-9. Feed the bird that way 3 to 5 times waiting 1-2 min minimum between each feed
-10. Once the bird got that association, quit python (`quit()`) and run a regular shaping test with the reward stimulus set at 100% ([edit the yaml file](Pecking-Test-Documentation#yaml-file)). We now want the bird to come and peck on the bright key and hear the sound each time it pecks and get access to the feeder.
-11. Once the bird fed by itself 5-10 times then, introduce the non rewarded stimulus by [changing the weight on the yaml file](Pecking-Test-Documentation#yaml-file) to 20% of unrewarded stim (80% rewarded).
-12. Once the bird fed itself for 5-10 times increase the percentage of unrewarded stim to 50% (50% rewarded)
-13. Once it fed for 5 times, increase the percentage of unrewarded stim to 80% (20% rewarded).
-14. At this point we want a test where the subject is significantly interrupting nonrewarded stimuli compare to the reward. Use `pecking_test data` or check the Jupyter notebook to find out. When that test is significant, we can move forward!
-
-## 5 Preference Tests
-
-We typically run preference tests at the same time as the operant conditioning pecking tests. This means we play distance calls periodically into the box and record audio for a few seconds afterwards (TODO exactly how many seconds?). Only one box from each computer can run a preference test at a time (either Box 2 OR Box 3, and either Box 5 OR Box 6), and thus we typically switch from box to box each day.
-
-For detailed instructions on how to initially set up the preference test and stimuli up, go to: [Preparing the pecking test](https://github.com/theunissenlab/lab-documentation/wiki/Preparing-the-Pecking-Test)
-
-On a daily basis, you need to do three things:
-
-1. Put the microphone in the appropriate box and turn it on in the morning and off at night.
-
-2. Tell pyoperant which box has a microphone. You do this by commenting out or in the appropriate line of code in /home/fet/code/pyoperant/pyoperant/tlab/local_tlab.py.
-For instance, to switch the mic between Box 5 and Box 6 you would access local_tlab.py (usually usuing Atom) on ChubbyNinja (computer monitor on left, which controls box 5 and 6). The line with the ROCCAT mic should either be commented out in Box5 (add a '#') or Box6. The configuration below would be to run the preference test on Box 6:
- 
-class Box5(Panel125):
-
-    def __init__(self, *args, **kwargs):
-        super(Box5, self).__init__(name="Box 5",
-                                   arduino="/dev/ttyArduino_box5",
-                                   speaker="speaker0",
-                                #    mic="ROCCAT Juke: USB Audio (hw:2,0)",
-                                   *args, **kwargs)
-
-
-class Box6(Panel125):
-
-    def __init__(self, *args, **kwargs):
-        super(Box6, self).__init__(name="Box 6",
-                                   arduino="/dev/ttyArduino_box6",
-                                   speaker="speaker1",
-                                   mic="ROCCAT Juke: USB Audio (hw:2,0)",
-                                   *args, **kwargs)
-
-3. Add '--preference' to the end of the command to invoke the pecking test.
-
-Audio files get saved into the data folder (for instance: /home/fet/data/GreWhi2703M/031120/audio_recordings/GreWhi2703M_trialdata_20201103095214/trial1.wav) and you can look at them to make sure the mic is working. 
+    6. (If end of week) Clean the pecking test boxes and sign the cleaning log by the door of 125. 
