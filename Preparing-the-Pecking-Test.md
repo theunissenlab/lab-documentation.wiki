@@ -77,8 +77,8 @@ The shaping procedure originally developed by Julie works quite nicely and takes
 2. Place a pinch of seeds around feeder opening
 3. Start `ipython` on each chamber terminal and initialize the communication with the box. (Note that when writing code, # acts as a comment sign which means that whatever follows it is not read by the program). A shortcut to doing this is **`pecking-test shell -b 2|3|5|6`**, which will open the ipython shell with the chosen box pre-imported.
 ```python
-[1]: from pyoperant.tlab.local_tlab import PANELS
-[2]: box5 = PANELS["5"]
+In [1]: from pyoperant.tlab.local_tlab import PANELS
+In [2]: box5 = PANELS["5"]
 ```
 4. Bring the pecking test cage into room 125.  Turn off the room lights and weigh the bird.  Bird should not lose more than 10% of their beginning weight!  (from first day of fasting)
 5. Place the bird in operant chamber (don’t forget to weigh them before)
