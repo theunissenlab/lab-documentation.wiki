@@ -1,6 +1,6 @@
 **[Jump straight to Troubleshooting](Troubleshooting-the-Pecking-Test)** if something's broken and you are trying to fix it. Detailed notes of the setup and configuration of the pecking test in NAF 125 is [here](Pecking-Test-Documentation).
 
-# These instructions are for preparing for a new pecking test experiment. For day to day operation of a pecking test, go to [Running the Pecking Tests](https://github.com/theunissenlab/lab-documentation/wiki/Running-the-Pecking-Test/_edit)
+These instructions are for preparing for a new pecking test experiment. For day to day operation of a pecking test, go to [Running the Pecking Tests](https://github.com/theunissenlab/lab-documentation/wiki/Running-the-Pecking-Test/_edit)
 
 ## 1 Preparing for an experiment
 
