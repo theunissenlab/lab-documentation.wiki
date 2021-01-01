@@ -238,16 +238,18 @@ To manually operate the boxes, you want to open a IPython shell, import the box 
 
 ### 1 Manually launch python and import boxes
 
-```
+```bash
 cd /home/fet/code/pyoperant
 source env/bin/activate
 ipython
+```
+```python
 [1]: from pyoperant.tlab.local_tlab import PANELS
 [2]: box2 = PANELS["2"]
 ```
 
 ### 2 Use pecking-test utility to launch shell
-```
+```bash
 pecking-test shell
 ```
 
