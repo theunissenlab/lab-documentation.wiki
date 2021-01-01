@@ -4,32 +4,20 @@
 
 ## 1 Preparing for an experiment
 
-We use operant conditioning boxes designed by which are housed in NAF 125. They are controlled by two linux boxes and interface with the boxes via arduinos.
+### Preparing boxes
+
+* Make sure the operant boxes are clean, have water, and the box lights and fans work. Check that the perches in front of the pecking buttons are securely fastened.
+
+* Make sure that each box running the preference tests has a microphone plugged in and hooked up to the Behringer audio interface.
+
+### Preparing stimulus files
 
 <details>
-<summary>1. Preparing boxes </summary>
+<summary>Prepare stimulus files using MATLAB</summary>
 
 <br>
 
-* Make sure the operant boxes are clean, have water, and the lights and fans work. 
-</details>
-
-<details>
-<summary>2. Testing boxes </summary>
-
-<br>
-
-* TODO: link to the section at the end? 
-
-</details>
-<br>
-
-<details>
-<summary>3. Preparing stimulus files</summary>
-
-<br>
-
-Do the following on your workstation (not ideal to do this in 125).
+Do the following on your workstation (currently MATLAB is not installed in 125. TODO to prepare 125 with stim preparation tooling).
 
 1. Acquire MATLAB code in [this github project](https://github.com/theunissenlab/operant/tree/master/pecking). The file is `Stim_CreaterFET.m`.  We'll update this to python... someday. (TODO: also, run apply_filt first?)
 
@@ -47,56 +35,32 @@ Do the following on your workstation (not ideal to do this in 125).
 
 8. Run.
 
-9. Upload the files you made in `XXXX_out` to a new stimulus directory on [pumpkin's google drive stimulus folder](https://drive.google.com/drive/folders/0B311I0GI0RNPMTJqWnF3UERwTTg) and [chubbyninja's folder too](https://drive.google.com/drive/folders/1Vbm3pNsAW-bmMh6ecRP2D4fihrazWMBK). Make sure your new directory has a unique name! These will be synced automagically to those computers.
+9. TODO: this is out of date for the new computer. Upload the files you made in `XXXX_out` to a new stimulus directory on [pumpkin's google drive stimulus folder](https://drive.google.com/drive/folders/0B311I0GI0RNPMTJqWnF3UERwTTg) and [chubbyninja's folder too](https://drive.google.com/drive/folders/1Vbm3pNsAW-bmMh6ecRP2D4fihrazWMBK). Make sure your new directory has a unique name! These will be synced automagically to those computers.
+
+10. For preference test stimuli (possibly unique per bird), you should create a folder with the subject name under `/data/pecking_test/stimuli/preference/` containing the wav files you want to use for playbacks.
 
 </details>
-<br>
 
-<details>
-<summary>4. Setting up config yaml</summary>
+### Testing components
 
-<br>
+On the Dell Optiplex computer:
 
-* Edit the file `/home/fet/code/pyoperant/pyoperant/tlab/pecking_test.yaml`
-* Edit the file `/home/fet/drive/Pecking_test/PychonConfig/experment_pumpkin/configs/Box2.yaml` 
-* Or the file `/...experiment_chubbyninja/...` Box3... as appropriate
+* Open the yaml files `/home/fet/configs/Box*.yaml`. The shortcut command to open the yaml files is **`pecking-test edit-config`**.
 
-</details>
-<br>
+* Set the experiment parameters. The important ones are "subject_name", and the stimuli paths. TODO: fill this in
 
-<details>
-<summary>5. (Optional) Prepare for preference tests</summary>
+* Test that the boxes work by running the diagnostics script: **`pecking-test diagnostics`**. This runs a check that the components are found and working. Part of the diganostics check that the sound is working, the button is working, and the microphones are working. These need to be verified manually but the diagnostics script should guide you. If there are any errors they should be resolved before starting the experiment.
 
-<br>
 
-* If you want to run preference tests, make sure you have create a stimulus directory with the files created already. They should be located in the same stimulus directory as the rewarded and nonrewarded stim files (e.g. `d`)
+### Check webcams
 
-* Microphones should be plugged in and placed in the operant boxes
+We have USB webcams in each of the boxes that are automatically detected by serial num. and mapped to devices `/dev/video$BOX`. We are now using VLC for viewing the webcams.
 
-* Edit the file `/home/fet/code/pyoperant/pyoperant/tlab/local_tlab.py` so that the line for the soundcard is in the initialization of the correct box. You'll probably be switching this each day.
+Open a new terminal and run the command **`pecking-test webcam`**, or if you only want to open the webcam for a single box, use `pecking-test webcam -b BOX`. Box 3 is a slightly different brand webcam and you are most likely to have problems with that one. If you do, usually unplugging the webcam and plugging it back in will work after a while.
 
-</details>
-<br>
+## 2 Preparing the subjects
 
-<details>
-<summary>6. Set up webcams</summary>
-
-<br>
-
-Do this for each box:
-* Open a terminal on the corresponding computer
-
-* Type `guvcview` to spawn a webcam process
-
-* Select the webcam input for the correct box
-
-* If you don't get the right webcam, try it again.
-
-</details>
-<br>
-
-<details>
-<summary>6. Fasting the subjects</summary>
+### Fasting the subjects
 
 * On the day before the first session, you need to fast the subjects [see AUP for how long in advance this should be done]().
 
@@ -105,33 +69,27 @@ Do this for each box:
 * Remove the feeder(s) from the cage(s). Dump out any excess seed in the bottom tray of the cage(s).
 
 * Initial and date the back of the yellow card, and place it on the cage to notify OLAC that the cage should not receive food.
+### Shaping (initial training of birds on the task)
 
-</details>
-<br>
-
-
-
-## 2 Shaping (initial training of birds on the task)
-
-The shaping procedure originall developed by Julie works quite nicely and takes about 1-2 weeks. Nearly every subject will successfully learn the task (though we've seen that males seem to be slower to explore at the beginning). The [original documentation is on Google Drive](https://docs.google.com/document/d/1Y8LoRRMVmlmyogwoNkdUpcGMJc_ZwLDHiJvbEAQT7zE/edit).
+The shaping procedure originally developed by Julie works quite nicely and takes about 1-2 weeks. Nearly every subject will successfully learn the task (though we've seen that males seem to be slower to explore at the beginning). The [original documentation is on Google Drive](https://docs.google.com/document/d/1Y8LoRRMVmlmyogwoNkdUpcGMJc_ZwLDHiJvbEAQT7zE/edit).
 
 1. Make sure some seeds are taped on the button
 2. Place a pinch of seeds around feeder opening
-3. Start `ipython` on each chamber terminal and initialize the communication with the box. (Note that when writing code, # acts as a comment sign which means that whatever follows it is not read by the program).
+3. Start `ipython` on each chamber terminal and initialize the communication with the box. (Note that when writing code, # acts as a comment sign which means that whatever follows it is not read by the program). A shortcut to doing this is **`pecking-test shell -b 2|3|5|6`**, which will open the ipython shell with the chosen box pre-imported.
 ```python
 In [0]: from pyoperant.tlab.local_tlab import Box5  #Change Box5 to Box2 or any other box, as needed
-In [1]: b = Box5() # Same here
+In [1]: box5 = Box5() # Same here
 ```
 4. Bring the pecking test cage into room 125.  Turn off the room lights and weigh the bird.  Bird should not lose more than 10% of their beginning weight!  (from first day of fasting)
 5. Place the bird in operant chamber (don’t forget to weigh them before)
 6. Put the feeder up using python command
 ```python
-In [3]: b.feeder.up()
+In [3]: box5.feeder.up()
 ```
 7. Let bird acclimate and explore, monitoring their visits to the feeder
 8. As soon as the bird start to eat, set up the timer so the feeder would go down after 30s
 ```python
-In [4]: b.feeder.feed(30)
+In [4]: box5.feeder.feed(30)
 ```
 9. Feed the bird that way 3 to 5 times waiting 1-2 min minimum between each feed
 10. Once the bird got that association, quit python (`quit()`) and run a regular shaping test with the reward stimulus set at 100% ([edit the yaml file](Pecking-Test-Documentation#yaml-file)). We now want the bird to come and peck on the bright key and hear the sound each time it pecks and get access to the feeder.
