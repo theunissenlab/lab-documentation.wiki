@@ -36,7 +36,7 @@ We are transitioning to running all pecking test boxes in 125 on one computer ([
 ```
 /data/
   drive/                 <- SYNCED Google Drive folders thru Insync
-    Pecking_test/        <- outer folder for folders that used to be synced (PythonConfig/experiment_{hostname})
+    Pecking_test/        <- (OLD) outer folder for folders that used to be synced (PythonConfig/experiment_{hostname})
     pecking_test_data/
       plump_synced/
         behavior/          <- base experiment dir
@@ -50,12 +50,11 @@ We are transitioning to running all pecking test boxes in 125 on one computer ([
         shaping/
         ladder/
         ...
-  pecking_test              <- symlink to /data/drive/pecking_test_data
-    plump_synced/
-      behavior/
-      configs/
-    stimuli/
-  vocalization_recordings/  <- copy over files from windows computer, don't sync?
+  pecking_test/              
+    behavior/ <- symlink to /data/drive/pecking_test_data/plump_synced/behavior
+    configs/  <- symlink to /data/drive/pecking_test_data/plump_synced/configs
+    stimuli/  <- symlink to /data/drive/pecking_test_data/stimuli
+  vocalization_recordings_synced/  <- copy over files from windows computer, don't sync?
     ???
 ```
 
