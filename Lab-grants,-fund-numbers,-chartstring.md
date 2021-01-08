@@ -39,6 +39,15 @@ Funds can be used for different purposes which is coded under this number. We on
 
 **Account** We don't typically use the account (used to split grant/fund) into different types of expenditures (e.g. separate salaries from equipment)
 
+## Shipping Address
+
+```
+Attn: Kevin Yu (Theunissen Lab)
+188 Li Ka Shing Center
+Rm 275 Theunissen Lab
+Berkeley, CA 94720
+United States
+```
 
 ## Grant contact person (HWNI)
 
