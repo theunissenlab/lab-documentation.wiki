@@ -1,70 +1,14 @@
 We are transitioning to running all pecking test boxes in 125 on one computer ([Dell Optiplex 5080 Small form factor](https://www.dell.com/en-us/work/shop/desktops-all-in-one-pcs/optiplex-5080-tower-and-small-form-factor/spd/optiplex-5080-desktop)). Most things will be similar to the old setup. We will be using the Behringer UMC404HD audio interface for audio in/out.
 
-
-# TODOs
-
-1. LOGAN Clean up Pecking_test google drive
-- Move Projects, experiment_{host} up a level
-- Renaming Projects to something sane? something_Archive? BehaviorArchive? Something that would tell us this is where data we're done collecting in 125 should go.
-- Archive behavioral data from chubby and pumpkin and make sure we aren't losing anything
-- Folders to sync: behavior output data, stimuli, config yaml files?
-- Renaming synced folders to have "_Synced"
-- In person, modify Insync (might require reinstalling) to sync this folder to /data/drive_synced or something
-
-2. KEVIN Transfer vocalizatoin data from windows computer to google drive in some sane folder / organization -> with longer term goal of central place to put call recordings
- - move computer up to 2nd floor lks
-
-3. LOGAN Remote mounting zdrive (how to put our 123E network under VPN) > periodic syncing jobs
-
-4. LOGAN Get a new USB pci (low profile) card that is compatible with Ubuntu 20.04 (linux kernel 5.4)
-
-5. KEVIN Return old pci card
-
-6. KEVIN + LOGAN cable cleanup and labeling 
-
-7. LOGAN Buy Displayport -> VGA hookup
-
-8. LOGAN Gluing mic holders
-
-9. KEVIN Testing phantom power on mics and recordings on preference tests
-
-
 # File management
 
-## Planned local file structure
+Pecking test data is synced to the [spa_fetlab google drive account](https://drive.google.com/drive/u/0/folders/1-Vod_SQehaHebO7b1QmRU_JVelxnEVdS). Experiment data is written to the local folder **/data/pecking_test/behavior/**, which is automatically uploaded to the drive folder **SPA_FETLAB_DRIVE:pecking_test_data/plump_synced/behavior/** by the program Insync. 
+
+At the end of an experiment, data should be copied from **SPA_FETLAB_DRIVE:pecking_test_data/plump_synced/behavior/** to **SPA_FETLAB_DRIVE:pecking_test_data/behavior_archive** so that is is removed from the computer's hard drive and no longer synced.
+
+**on the spa_fetlab Google Drive account**
 
 ```
-/data/
-  drive/                 <- SYNCED Google Drive folders thru Insync
-    Pecking_test/        <- (OLD) outer folder for folders that used to be synced (PythonConfig/experiment_{hostname})
-    pecking_test_data/
-      plump_synced/
-        behavior/          <- base experiment dir
-          GreBla0101M/
-            101020/
-            ...
-        configs/
-          Box2.yaml
-          ...
-      stimuli/        
-        shaping/
-        ladder/
-        ...
-  pecking_test/              
-    behavior/ <- symlink to /data/drive/pecking_test_data/plump_synced/behavior
-    configs/  <- symlink to /data/drive/pecking_test_data/plump_synced/configs
-    stimuli/  <- symlink to /data/drive/pecking_test_data/stimuli
-  vocalization_recordings_synced/  <- copy over files from windows computer, don't sync?
-    ???
-```
-
-## Planned Google Drive file organization
-
-Archive the current Pecking_test folder to Pecking_test_old
-
-```
-# Somewhere in spa_fetlab Google Drive
-
 pecking_test_data/
   stimuli/                 <- sync to /data/drive/pecking_test_data/stimuli
     ladder/
@@ -76,42 +20,71 @@ pecking_test_data/
   behavior_archive/        <- don't sync this but copy data from plump_synced to here when experiment is finished
 ```
 
+**Local data files**
 
-# Logging in
+The `*` denote a symlink
 
-* hostname: plump
-* user: fet
-* pw: finchfinchfin
-* static ip on 123E network: 192.168.0.110
+```
+/data/
+  drive/ 
+    pecking_test_data/
+      stimuli/                     # (3) Synced to drive (pecking_test_data/stimuli)
+      plump_synced/
+        behavior/                  # (1) Synced to drive (pecking_test_data/plump_synced/behavior)
+        configs/                   # (2) Synced to drive (pecking_test_data/plump_synced/configs)
+  vocalization_recordings_synced/  # Synced to SPA_FETLAB:Vocalization Recording Database/Synced Folders/Plump Recordings
+  pecking_test/
+    *behavior                      # Link to (1)
+    *configs                       # Link to (2)
+    *stimuli                       # Link to (3)
+/home/
+  fet/
+    *data_Box2                      # These are links to /data/pecking_test/behavior/SUBJECT_NAME/TODAYS_DATE
+    *data_Box3
+    *data_Box5
+    *data_Box6
+```
 
-## Connecting remotely 
+**Local configuration files**
 
-`ssh fet@169.229.251.200 -p 65456`
-
-(The router's static ip is 169.229.251.200 and maps its port 65456 to port 22 for ssh on plump)
-
-# Important files and locations
-
-## System Configuration Files
+These are all the files we have intentionally added or modified to make our system run smoothly. More info later.
 
 ```
 /etc/
-  pulse/default.pa              # Prevent UMC404 from becoming computer's main audio
-  fstab                         # Auto-mounting of 4TB HD
+  pulse/default.pa             # Edited 1 line to prevent Behringer audio interface from becoming computer's main audio
+  fstab                        # Added 1 line so that the 4TB HD is automatically mounted to /data
   udev/
     rules.d/
-      arduino.rules             # Identify and symlink Arduinos by serial num
-      webcam.rules              # Identify and symlink webcams by serial num
-  systemd/
-    system/
-      notebook.service          # Run the jupyter notebook
+      arduino.rules            # Tells udev to map Arduinos by serial number to /dev/ttyArduino_box2, etc
+      webcam.rules             # Tells udev to map webcams by serial number to /dev/video_box2, etc
+    systemd/
+      system/
+        notebook.service       # Defines a background service to run the jupyter notebook. Use 'service notebook start|status`
 /home/
   fet/
-    .asoundrc                   # Split ins and outs on UMC404 to separate virtual devices
-    .bashrc                     # Set PATH and PYTHONPATH
+    .asoundrc                  # Defines virtual audio devices to split the audio interface's input and output channels up 
+    .bashrc                    # Sets the default PATH variable to include ~/scripts
 ```
 
-## Devices
+**Local code files**
+
+The commands `pecking-test` and `peckd` are the main controls for the pecking boxes and I'll document them elsewhere.
+```
+/home/
+  fet/
+    code/
+      pyoperant/               # Main pecking test code
+                               #   (https://github.com/theunissenlab/pyoperant)
+      pecking_analysis/        # Used on this computer for jupyter notebook data visualization 
+                               #   (https://github.com/theunissenlab/pecking_analysis)
+      multiple_mics_test/      # Recording simultaneously on multiple microphones
+                               #   (https://github.com/kevinyu/multiple_mics_test)
+    scripts/
+      pecking-test             # Main script for launching pecking test
+      peckd                    # Wrapper script around pecking-test for lauching pecking test in background sessions
+```
+
+**Devices**
 
 Interrogate udev attributes of a device in /dev with `udevadm info -q all -a /dev/$DEVICE_NAME`
 
@@ -132,42 +105,18 @@ List audio cards with `cat /proc/asound/cards`, and list all audio devices with 
     cards                       # Lists all soundcards
 ```
 
-## Data Locations
-```
-/data/
-  drive/
-    pecking_test_data/               # Synced to fet_lab Google Drive (Insync)
-  pecking_test/
-    stimuli/                    # Stimulus wav files (symlink to /data/drive/pecking_test_data/stimuli/
-    plump_synced/
-      behavior/                 # Base experiment directory (symlink to /data/drive/pecking_test_data/plump_synced/behavior)
-  vocalization_recordings/      # Base folder for all vocalization recordings (not necessarily part of pecking test)
-/home/
-  fet/
-    data                        # Symlink to /data
-    data_Box2                   # Symlink to /data/pecking_test/behavior/$SUBJECT/$DATE folder
-    data_Box3                   #   based on configuration files in /home/fet/configs
-    data_Box5
-    data_Box6
-```
+# Logging in
 
-### Code Locations
-```
-/home/
-  fet/
-    configs/                    # Configuration files per subject
-      Box2.yaml
-      Box3.yaml
-      Box5.yaml
-      Box6.yaml
-    code/
-      pyoperant/                # Main pecking test code
-      pecking_analysis/         # Data notebook code
-      multiple_mics_test/       # Mic recording software
-    scripts/
-      pecking-test              # Entrypoint to running pecking test commands (recently rewritten from pecking_test)
-      peckd                     # Bash functions for launching "pecking-test run -b BOX --preference" in screen sessions
-```
+* hostname: plump
+* user: fet
+* pw: finchfinchfin
+* static ip on 123E network: 192.168.0.110
+
+## Connecting remotely 
+
+`ssh fet@169.229.251.200 -p 65456`
+
+(The router's static ip is 169.229.251.200 and maps its port 65456 to port 22 for ssh on plump)
 
 # Running pecking test and operating boxes
 
@@ -178,18 +127,24 @@ This is the normal command line interface for operating the boxes. Most commands
 ```
 Usage: pecking-test [OPTIONS] COMMAND [ARGS]...
 
+  Main controls for running the pecking test
+
+  Use 'peckd' instead to manage 'pecking-test run' in background screen
+  tasks
+
 Options:
   --help  Show this message and exit.
 
 Commands:
-  diagnostics  Run diagnostics for debugging audio/hardware on box
-  edit-config  Opens config files in Atom for editing
-  read-config  Read config parameters
-  run          Run the pecking test on specific box
-  shell        Launch an IPython shell with boxes imported
-  test-audio   Test box's audio output
-  test-mic     Test box's microphone recording
-  webcam       Launch webcam for box
+  diagnostics    Run diagnostics for debugging audio/hardware on box
+  edit-config    Opens config files in Atom for editing
+  prepare-paths  Setup paths (normally don't need to do this, 'run' does it...
+  read-config    Read config parameters
+  run            Run the pecking test on specific box
+  shell          Launch an IPython shell with boxes imported
+  test-audio     Test box's audio output
+  test-mic       Test box's microphone recording
+  webcam         Launch webcam for box
 ```
 
 Examples
@@ -215,6 +170,8 @@ Usage: peckd status
 
 Manage pecking test operation in screen sessions
 BOX may be a list of integer box names (e.g. 2 or 3) or 'all' for 2 3 5 6 (see examples below)
+
+Pass -p or --preference to 'peckd start' to run with preference tests on
 
 Subcommands:
  start: start pecking test for one or more boxes in screen sessions
@@ -273,6 +230,12 @@ I got a startech usb pci expansion card but unfortunately it seems to only be co
 * nettools `sudo apt install nettools`
 * libxcb-xinerama0 (this was needed for multiple mics test gui to work)
 * screen, htop, memtest
+* RavenLite2
+* Audacity
+
+
+
+TODO nove this info below?
 
 ## Setting up webcams
 
@@ -462,6 +425,18 @@ The service is defined in `sudo vim /etc/systemd/system/notebook.service`.
 
 TODO: connect to notebook remotely through ssh? dont want to have a notebook publicly accessible
 
+
+# TODOs
+
+2. KEVIN Transfer vocalizatoin data from windows computer to google drive in some sane folder / organization -> with longer term goal of central place to put call recordings
+ - move computer up to 2nd floor lks
+
+3. LOGAN Remote mounting zdrive (how to put our 123E network under VPN) > periodic syncing jobs
+
+5. KEVIN Return old pci card
+
+7. LOGAN Buy Displayport -> VGA hookup
+
 # Troubleshooting
 
 ## Freezing
@@ -469,3 +444,4 @@ TODO: connect to notebook remotely through ssh? dont want to have a notebook pub
 The system has frozen quite a few times since we got it. The logs are saved in `/home/fet/Desktop/crash_logs`. If you have a crash, find the syslog file at `/var/log/syslog` (or `/var/log/syslog.1` for the previous day's) and save those files. They might have some info about the crash.
 
 The only common thing I've seen was a error that had something to do with a slack icon. I uninstalled slack in case this was the issue...
+
