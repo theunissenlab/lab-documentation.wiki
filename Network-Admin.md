@@ -90,7 +90,7 @@ New users are added by modifying the ldap entries on our ldap server _zebra_ as 
 
    This generates a new private key and certificate for a new VPN user under the name `KEYNAME`. For convenience, `KEYNAME` can be the user's normal username they use to log into the lab computers, but it doesn't need to be. (In fact, you can generate multiple VPN keys for someone to use. This can be important if a key ever needs to be revoked (see below)).
 
-   The script will first ask you for passwords for the VPN user as well as a password to encrypt the new user's private key with. The final password prompt is for you, dear reader, to unlock *zebra's* private key that is used to sign the new user's certificate.
+   The script will first ask you for passwords for the VPN user as well as a password to encrypt the new user's private key with. The final password prompt is for you, dear reader, to unlock *zebra's* private key with a "secure openvpn password" that is used to sign the new user's certificate.
 
 3. **Copy the keys to your local computer**
 
