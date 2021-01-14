@@ -98,24 +98,22 @@ In depth debugging will require you to [understand the audio device configuratio
 
 This can be caused by many things. Here are things to try that might lead you to a solution.
 
-1. Verify the problem with `pecking_test test_audio BOX_NUMBER`. If it raises an error like `pyoperant.errors.InterfaceError: could not find pyaudio device speaker1`, jump to step 4 (restarting things)
+1. Verify the problem with `pecking-test test-audio -b BOX_NUMBER`. If it raises an error like `pyoperant.errors.InterfaceError: could not find pyaudio device speaker1`, first check that the audio interface is plugged in with USB and is seen in the list of audio devices with `aplay -l` (shows up as `U192k [UMC404HD 192k], device 0: USB Audio [USB Audio]`). If it isn't, try unplugging and replugging the audio interface. If that doesn't work, jump to step 5 and 6 (restarting things and checking configuration).
 
-2. Check sound test ("System settings") and test left and right audio. They should each come out of different operant boxes.
+2. Open "System settings > Sound" and change the output device to "Analog Output-UMC404HD 192k". Click "Test" and test front left, front right, rear left, and rear right audio. Sound should come out of each of the operant boxes (front left > box2, front right > box3, rear left > box5, rear right > box6. Can also try opening a browser window and play a video on YouTube, while changing the system output device.
 
-3. Try playing sound out of each speaker independently from the command line with `aplay - D speaker0 ~/test_song.wav` (or speaker1).
+3. Try playing sound out of each speaker independently from the command line with `aplay - D speaker0 ~/test_song.wav` (or speaker1). This should probably fail if step 2 failed.
 
-3. Open a browser window and play a video on YouTube to see if it is a hardware issue (sometimes browser will work and others cannot). If browser works and pecking test doesn't it is probably number 5 below.
+5. If you did steps 2 and 3, and there was no sound but the commands didn't error, the audio interface is probably working. Check that the cables are all connected and the amplifiers are turned up. The audio output cables on the audio interface (red and white RCA cables) should connect to two amplifiers. The amplifier dials should be turned up to the "Song" labels; this is quite sensitive so if they are just slightly turned down there might be no sound output.
 
-4. Programs to investigate and reboot or reinstall (see previous section): alsa, pulseaudio, udev
+6. First try unplugging and replugging the physical sound card. If that doesn't work, programs to investigate and reboot or reinstall (see previous section): alsa, pulseaudio, udev.
 
-5. Check `/etc/asound.conf`, it should be referencing the address of the Roccat soundcard, which is usually either hw:2,0 or hw:1,0. Sometimes asound.conf seems to change automatically, which we don't understand. But when the computer reboots the address gets assigned automatically and you have to manually change asound.conf to match.
+7. Check `/etc/asound.conf`, it should be referencing the address of the Roccat soundcard, which is usually either hw:2,0 or hw:1,0. Sometimes asound.conf seems to change automatically, which we don't understand. But when the computer reboots the address gets assigned automatically and you have to manually change asound.conf to match.
 First type `cat /proc/asound/cards` to find the address of the Roccat soundcard. `lsusb` may be helpful too.
 Then change `asound.conf` to match. 
 You will also need to change local_tlab.py: `mic="ROCCAT Juke: USB Audio (hw:1,0)" to match as well, under the appropriate boxes. (~ lines 250 and 260)
 
-6. Try unplugging and replugging the physical sound card (and restarting all the audio software).
-
-7. Check all devices that can work as sound cards with `cat /proc/asound/cards`. To check the usb devices type `lsusb`
+8. Check all devices that can work as sound cards with `cat /proc/asound/cards`. To check the usb devices type `lsusb`
 
 ## 5 Trials starting without bird pecking
 
