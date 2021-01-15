@@ -18,13 +18,11 @@ These are instructions for running an experiment using the operant boxes for sou
 
 ## 1 Daily checks
 
-1. Double-check the configuration files, the boxes have a water container, and the feeders have sufficient seed level.
+1. Double-check that the subject names and stimulus directories are correct in the configuration files (`pecking-test edit-config`), the boxes have a water container, and the feeders have sufficient seed level.
 
-2. Run the diagnostic tests on each box to make sure they are all working with `pecking-test diagnostics`. This involves checking that sound is being emitted, and that the microphones are on, in their correct boxes, and connected to the audio interface,
+2. Run the diagnostic tests (`pecking-test diagnostics`) to make sure they are all working. This involves checking that sound is being emitted, and that the microphones are on, in their correct boxes, and connected to the audio interface,
 
-3. Check the config files that the correct stimulus directories for the day are set (`pecking-test read-config`)
-
-4. Weigh the birds and seed w/ feeder, note all info in the notebook
+3. Weigh the birds and seed w/ feeder, note all info in the notebook
     * Bring the birds in from the colony room on a cart.
     * **Tare the scale with the nest box on it**, with the lid on and tape across the front opening.
     - To help catch the birds, turn the lights off in room 125, which settles the birds. It may be necessary to turn the monitors off as well to get the room dark enough for them to stop trying to fly.
@@ -36,7 +34,7 @@ These are instructions for running an experiment using the operant boxes for sou
 
 1. For each box, run `pecking-test run -b BOXNUM --preference` (Method 1). Omit the `--preference` if not running preference tests.
 
-    > (Alternate method) A new command I'm working on for running the tasks in the background is **peckd**. `peckd start BOXNUM` runs the pecking tests in background screen sessions. The status of the screen sessions can be monitored with `peckd status`, and the log output of all boxes stimulateously can be viewed with `peckd log all` - this will show the error logs if something goes wrong. Note that as of now (Jan 2021), `peckd` always runs with preference test on.
+    > (Alternate method) A new command I'm working on for running the tasks in the background is **peckd**. `peckd start BOXNUM` runs the pecking tests in the background. The status of the screen sessions can be monitored with `peckd status`, and the log output of all boxes simultaneously can be viewed with `peckd log all` - this will show the error logs if something goes wrong. Add a `--preference` option to run with preference tests.
 
 2. Monitor subjects on the webcams and Jupyter notebook. 
    -  Watch each subject long enough to verify the box is working.
@@ -45,9 +43,9 @@ These are instructions for running an experiment using the operant boxes for sou
 
 ## 3 Ending the test
 
-1. Stop the for the boxes with Ctrl-C (if using the `pecking-test` command)
+1. Stop the boxes with Ctrl-C (if using the `pecking-test` command)
 
-    > If using the alternae `peckd` method, use `peckd stop 2|3|5|6` (one at a time) to stop each box and `peckd status` to check that they are stopped.
+    > If using the alternate `peckd` method, use `peckd stop 2|3|5|6` (one at a time) to stop each box and `peckd status` to check that they are stopped.
 
 2. Make sure the scale is ready and zeroed, with a nest box with the main entrance taped over.
 
