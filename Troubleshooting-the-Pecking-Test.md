@@ -2,7 +2,7 @@
 
 The common issues we see are:
 
-1. Can't run `pecking_test run BOX_NUM` or another command you need
+1. Can't run `pecking-test run -b BOX_NUM` or another command you need
 
 2. Pecking test crashing on program start (`OSError: [Errno 17] File exists`, `pyoperant.errors.InterfaceError`)
 
@@ -24,13 +24,15 @@ Many of the problems can be solved-ish by verifying that [`/etc/asound.conf` has
 
 9. If boxes have crashed there may be ghost processes running. You will want to kill them.
 
+10.  Webcams not working
+
 ---
 
 ## 1 Can't run `pecking_test run` or another command you need
 
-If you run into a documented command that is not working, first check for typos in the command (and in the instructions!). Other than that, if a command can't be run its possible the $PATH environment variable is not set correctly.
+If you run into a documented command that is not working (e.g. "Command "pecking-test" not found"), first check for typos in the command and the instructions.
 
-Check that when you run `echo $PATH` that it [is correct](Pecking-Test-Documentation#path-and-pythonpath).
+If that's not it, check that the script exists (pecking-test and peckd should both be found in /home/fet/scripts/). Check that /home/fet/scripts/ is in the PATH by typing `echo $PATH`.
 
 ## 2 Pecking test crashing on program start
 
@@ -108,12 +110,7 @@ This can be caused by many things. Here are things to try that might lead you to
 
 6. First try unplugging and replugging the physical sound card. If that doesn't work, programs to investigate and reboot or reinstall (see previous section): alsa, pulseaudio, udev.
 
-7. Check `/etc/asound.conf`, it should be referencing the address of the Roccat soundcard, which is usually either hw:2,0 or hw:1,0. Sometimes asound.conf seems to change automatically, which we don't understand. But when the computer reboots the address gets assigned automatically and you have to manually change asound.conf to match.
-First type `cat /proc/asound/cards` to find the address of the Roccat soundcard. `lsusb` may be helpful too.
-Then change `asound.conf` to match. 
-You will also need to change local_tlab.py: `mic="ROCCAT Juke: USB Audio (hw:1,0)" to match as well, under the appropriate boxes. (~ lines 250 and 260)
-
-8. Check all devices that can work as sound cards with `cat /proc/asound/cards`. To check the usb devices type `lsusb`
+7. Check all devices that can work as sound cards with `cat /proc/asound/cards`. To check the usb devices type `lsusb`
 
 ## 5 Trials starting without bird pecking
 
@@ -127,7 +124,7 @@ While physically tightening the button (screwing it in more) might help, it is h
 
 ## 7 Preference test microphones out of battery
 
-Pick up new batteries at the [Barker storeroom]().
+Impossible. The microphones as of Jan 2021 are phantom powered Shure microphones. Check that the +48V light is red on the audio interface to verify that phantom power is being supplied (switch is on the back). 
 
 ## 8 Commands for restarting/reloading audio software
 
@@ -156,3 +153,7 @@ Just physically unplug and replug the external soundcard from the usb port.
 ## 9. Kill ghost processes. 
 
 If you force quit the program you need to check if the process is still running in the background. To do this search for processes with the keyword 'pecking' by using the command `ps -ef | grep pecking`. Ignore processes that are jupyter notebooks, but if you find ghost processes you kill them with the command `kill`.
+
+## 10. Webcams not working
+
+If the webcams aren't working from the command `pecking-test webcam`, you probably just need to unplug and replug the webcams. This typically happens after closing the vlc program and then starting the webcam again right away.
