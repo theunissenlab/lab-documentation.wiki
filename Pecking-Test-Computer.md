@@ -1,13 +1,81 @@
 We are transitioning to running all pecking test boxes in 125 on one computer ([Dell Optiplex 5080 Small form factor](https://www.dell.com/en-us/work/shop/desktops-all-in-one-pcs/optiplex-5080-tower-and-small-form-factor/spd/optiplex-5080-desktop)). Most things will be similar to the old setup. We will be using the Behringer UMC404HD audio interface for audio in/out.
 
+# Logging in
+
+* hostname: plump
+* user: fet
+* pw: finchfinchfin
+* static ip on 123E network: 192.168.0.110
+
+## Connecting remotely 
+
+`ssh fet@169.229.251.200 -p 65456`
+<details>
+<summary>Add this to ~/.ssh/config for easier ssh-ing</summary>
+
+```
+Host plump
+    HostName 169.229.251.200
+    Port 65456
+    User fet
+```
+</details>
+
+The router's static ip is 169.229.251.200 and maps its port 65456 to port 22 of plump for ssh)
+
+# Important programs
+
+### pecking-test and peckd
+
+pecking-test and peckd are the main ways to operate the pecking test boxes. Type `pecking-test` and `peckd` in the command line for more help. Common commands you may want to use are
+
+```
+pecking-test diagnostics          # Run diagnostic checks on all the boxes
+pecking-test webcam               # Launch all VLC for all 4 webcams
+pecking-test edit-config          # Open all config files in atom for editing
+pecking-test shape -b BOX -r 1.0  # Run the pecking test on box BOX but override the reward probability to be 1.0
+pecking-test run -b BOX           # Run the pecking test on box BOX
+pecking-test run -b BOX -p        # Run the pecking test on box BOX with preference tests on
+```
+
+peckd provides a simplified interface to pecking-test run that launches pecking-test instances in background "screen" sessions. The common commands you may want to use are
+
+```
+peckd start BOX                   # Start the pecking test on box BOX
+peckd start BOX --preference      # Start the pecking test on box BOX with preference tests on
+peckd status                      # Show a list of the running screen sessions and their recent logs
+peckd log                         # Show a live running log on all running screen sessions
+peckd stop BOX                    # Stop the pecking test on box BOX by sending a kill command to the screen session
+peckd stop all                    # Stop the pecking test on all boxes with one command
+```
+
+### multiple_mics_test
+
+[multiple_mics_test](https://github.com/kevinyu/multiple_mics_test) is our own program for vocalization recording to replace that functionality of sound analysis pro that we used to use on the old Windows computer.
+
+**To start**:
+
+> There is a desktop shortcut called Multiple Mics Test, but it can also be run by opening a terminal, `cd code/multipe_mics_test`, `source env/bin/activate`, and `python code/main.py`.
+
+**To record a subject**:
+
+> First you should get the subject set up in a box, connect a microphone and make sure it is connected to one of the four input ports (1-4) on the front of the Behringer UMC404HD audio interface. These four inputs are defined as virtual devices on the computer named `umc_ch1`, `umc_ch2`, `umc_ch3`, and `umc_ch4`.
+
+> In the multiple mics test window, select your input channel under Device (or `umc_all` to use all channels simultaneously), set your save location to be a logical place under /data/vocalization_recordings_synced, and edit the channel name to be the subject name. Adjust the gain and threshold as needed. Finally, switch from "Monitor only" mode to "Triggered recording" or "Continuous recording" to start saving files.
+
+> In order to record from multiple subjects at once with separate triggers and save locations, open a new instance of multiple_mics_test.
+
+### RavenLite2
+
+[Raven Lite 2](https://ravensoundsoftware.com/software/raven-lite/) is program for viewing audio files built by Cornell Lab of Ornithology. It is nice for opening many spectrograms at once, and clipping sections of audio you have recorded with multiple_mics_test.
+
 # File management
 
-Pecking test data is synced to the [spa_fetlab google drive account](https://drive.google.com/drive/u/0/folders/1-Vod_SQehaHebO7b1QmRU_JVelxnEVdS). Experiment data is written to the local folder **/data/pecking_test/behavior/**, which is automatically uploaded to the drive folder **SPA_FETLAB_DRIVE:pecking_test_data/plump_synced/behavior/** by the program Insync. 
+Pecking test data is synced to the [spa_fetlab google drive account](https://drive.google.com/drive/u/0/folders/1-Vod_SQehaHebO7b1QmRU_JVelxnEVdS). Experiment data is written to the local folder /data/pecking_test/behavior/, which is automatically uploaded to the drive folder **pecking_test_data > plump_synced > behavior** by the program Insync. 
 
-At the end of an experiment, data should be copied from **SPA_FETLAB_DRIVE:pecking_test_data/plump_synced/behavior/** to **SPA_FETLAB_DRIVE:pecking_test_data/behavior_archive** so that is is removed from the computer's hard drive and no longer synced.
+At the end of an experiment, data should be copied on Google Drive from **pecking_test_data > plump_synced > behavior** to **pecking_test_data > behavior_archive**. This will remove that data from the computer's hard drive and will no longer be synced.
 
-**on the spa_fetlab Google Drive account**
-
+### on Google Drive (spa_fetlab account)
 ```
 pecking_test_data/
   stimuli/                 <- sync to /data/drive/pecking_test_data/stimuli
@@ -20,7 +88,9 @@ pecking_test_data/
   behavior_archive/        <- don't sync this but copy data from plump_synced to here when experiment is finished
 ```
 
-**Local data files**
+### Local data files
+
+The local data files include data files needed for the pecking test in /data/pecking_test, and general vocalization recordings stored in /data/vocalization_recordings_synced. As the name implies, the vocalization recordings directory is synced directly to the spa_fetlab google drive.
 
 The `*` denote a symlink
 
@@ -47,7 +117,7 @@ The `*` denote a symlink
 
 **Local configuration files**
 
-These are all the files we have intentionally added or modified to make our system run smoothly. More info later.
+These are all the files we have intentionally added or modified to make our system run smoothly. More in the configuration section below.
 
 ```
 /etc/
@@ -66,9 +136,9 @@ These are all the files we have intentionally added or modified to make our syst
     .bashrc                    # Sets the default PATH variable to include ~/scripts
 ```
 
-**Local code files**
+### Local code files
 
-The commands `pecking-test` and `peckd` are the main controls for the pecking boxes and I'll document them elsewhere.
+The commands `pecking-test` and `peckd` are the main controls for the pecking boxes.
 ```
 /home/
   fet/
@@ -84,7 +154,9 @@ The commands `pecking-test` and `peckd` are the main controls for the pecking bo
       peckd                    # Wrapper script around pecking-test for lauching pecking test in background sessions
 ```
 
-**Devices**
+### Devices
+
+The computer communicates with several devices to run the pecking test. These are the webcams, the arduinos, and the audio interface (which connects to all the speakers and microphones). The program "udev" on ubuntu is responsibly for detecting these devices and reliably mapping them to fixed names, often in /dev.
 
 Interrogate udev attributes of a device in /dev with `udevadm info -q all -a /dev/$DEVICE_NAME`
 
@@ -105,88 +177,7 @@ List audio cards with `cat /proc/asound/cards`, and list all audio devices with 
     cards                       # Lists all soundcards
 ```
 
-# Logging in
-
-* hostname: plump
-* user: fet
-* pw: finchfinchfin
-* static ip on 123E network: 192.168.0.110
-
-## Connecting remotely 
-
-`ssh fet@169.229.251.200 -p 65456`
-
-(The router's static ip is 169.229.251.200 and maps its port 65456 to port 22 for ssh on plump)
-
 # Running pecking test and operating boxes
-
-## pecking-test
-
-This is the normal command line interface for operating the boxes. Most commands require a `-b BOXNUMBER` option. `shell` is useful during shaping for easy access to python methods to operate box components, and `run` is used when running the pecking experiments. `edit-config` and `read-config` are helper functions for accessing the config files for one or more boxes.
-
-```
-Usage: pecking-test [OPTIONS] COMMAND [ARGS]...
-
-  Main controls for running the pecking test
-
-  Use 'peckd' instead to manage 'pecking-test run' in background screen
-  tasks
-
-Options:
-  --help  Show this message and exit.
-
-Commands:
-  diagnostics    Run diagnostics for debugging audio/hardware on box
-  edit-config    Opens config files in Atom for editing
-  prepare-paths  Setup paths (normally don't need to do this, 'run' does it...
-  read-config    Read config parameters
-  run            Run the pecking test on specific box
-  shell          Launch an IPython shell with boxes imported
-  test-audio     Test box's audio output
-  test-mic       Test box's microphone recording
-  webcam         Launch webcam for box
-```
-
-Examples
-```
-pecking-test run -b 2 --preference
-pecking-test test-audio -b 2
-pecking-test read-config -b 2
-pecking-test edit-config
-pecking-test diagnostics
-pecking-test test-mic -b 2
-```
-
-## peckd
-
-peckd (peck daemon) is a wrapper around the `pecking-test` command line interface above to manage running the pecking test with preference tests in screen sessions (so that the boxes will continue to run if disconnected, and the status can be checked remotely). Typically you would use `peckd status` to see if the pecking tests are currently running, `peckd start BOX` to start a box in a new screen session, and `peckd stop BOX` to stop it. `peckd log` will show a running log output for all boxes at the same time.
-
-`peckd status` will only show the status of sessions started with the `peckd` tool, and won't see anything that you start with `pecking-test` directly.
-
-```
-Usage: peckd start|stop|log BOX [BOX [BOX ..]]
-or
-Usage: peckd status
-
-Manage pecking test operation in screen sessions
-BOX may be a list of integer box names (e.g. 2 or 3) or 'all' for 2 3 5 6 (see examples below)
-
-Pass -p or --preference to 'peckd start' to run with preference tests on
-
-Subcommands:
- start: start pecking test for one or more boxes in screen sessions
- stop: stop all pecking test screens or per box
- log: show log output for one or more boxes
- status: show status of screen sessions and latest log output
- run: alias for start
-
-Examples:
- > peckd start 2 3 5 6
- > peckd log all
- > peckd status
- > peckd stop 2 3
- > peckd stop all
-```
 
 ## Manually operating boxes (shaping)
 
@@ -201,21 +192,17 @@ ipython
 ```
 ```python
 [1]: from pyoperant.tlab.local_tlab import PANELS
-[2]: box2 = PANELS["2"]
+[2]: box2 = PANELS["2"]()
 ```
 
 ### 2 Use pecking-test utility to launch shell
 ```bash
-pecking-test shell
+pecking-test shell -b 2
 ```
 
-Upgraded from Ubuntu 18.04 to 20.04
+# Set up notes
 
-## USBs
-
-The Optiplex 5080 has 9 usb ports built in (4 USB 3.2 on back, 2 USB2.0 on back, 3 USB3.2 on front, and 1 USB-C on front). However, we require at least 10 USB ports: 4 webcams, 4 arduinos, 1 audio interface, and 1 usb hub with connected keyboard and mouse. In theory, we could connect arduinos to usb hubs as well, but I would keep the webcams and audio interface on their own usbs, since hubs typically split the bandwidth of the port.
-
-I got a startech usb pci expansion card but unfortunately it seems to only be compatible with older versions of linux. So we need to replace it. Until we do, I'll use a usb hub for the keyboard, mouse, and 2 arduinos. 
+We bought the computer from Dell with Ubuntu 18.04 pre-installed. We upgraded it to 20.04 and installed an extra usb expansion card for 4 extra usb ports. This gives us 10 USB ports on back and 3 in front (not counting the 1 USB-C port on front).
 
 ## Installed software
 
@@ -232,10 +219,6 @@ I got a startech usb pci expansion card but unfortunately it seems to only be co
 * screen, htop, memtest
 * RavenLite2
 * Audacity
-
-
-
-TODO nove this info below?
 
 ## Setting up webcams
 
@@ -374,7 +357,7 @@ Relevant line in `/etc/fstab`
 UUID=305ddbf7-485f-4aef-81aa-c196a600a785 /data ext4 auto,nosuid,nodev,x-gvfs-show 0 0
 ```
 
-## Set up remote access
+### Set up remote access
 
 The computer is connected to our wireless network 123E.
 
@@ -388,7 +371,7 @@ Go to router config at 192.168.0.1, go to advanced > virtual server, and map pri
 
 ## Setting up Google Drive Syncing
 
-TODO: incloud
+Installed Insync (required license) and synced the /data/vocalization_recordings_synced and folders in /data/pecking_test
 
 ## Downloading code
 
@@ -423,8 +406,6 @@ systemctl restart notebook
 
 The service is defined in `sudo vim /etc/systemd/system/notebook.service`.
 
-TODO: connect to notebook remotely through ssh? dont want to have a notebook publicly accessible
-
 
 # TODOs
 
@@ -434,8 +415,6 @@ TODO: connect to notebook remotely through ssh? dont want to have a notebook pub
 3. LOGAN Remote mounting zdrive (how to put our 123E network under VPN) > periodic syncing jobs
 
 5. KEVIN Return old pci card
-
-7. LOGAN Buy Displayport -> VGA hookup
 
 # Troubleshooting
 
