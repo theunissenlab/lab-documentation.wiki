@@ -424,3 +424,14 @@ The system has frozen quite a few times since we got it. The logs are saved in `
 
 The only common thing I've seen was a error that had something to do with a slack icon. I uninstalled slack in case this was the issue...
 
+After another freeze that occured during a series of PCI errors
+
+I added this to the file /etc/default/grub (found info here https://askubuntu.com/questions/863150/pcie-bus-error-severity-corrected-type-physical-layer-id-00e5receiver-id) as maybe there is an issue with the usb expansion card?
+
+```
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash pci=nomsi"
+```
+
+No clue if this will help
+
+
