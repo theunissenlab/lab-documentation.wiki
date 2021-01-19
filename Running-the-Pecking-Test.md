@@ -36,15 +36,6 @@ These are instructions for running an experiment using the operant boxes for sou
 
     During the interactive portion of the diagnostics, verify that the sound is coming out of the speakers and that the microphones are picking up the audio for the correct box.
 
-5. Weigh the birds and seed w/ feeder, note all info in the notebook
-
-    * Bring the birds in from the colony room on a cart.
-    * **Tare the scale with the nest box on it**, with the lid on and tape across the front opening.
-    - To help catch the birds, turn the lights off in room 125, which settles the birds. It may be necessary to turn the monitors off as well to get the room dark enough for them to stop trying to fly.
-    - **Weigh the bird in the nest box**, then put it in the appropriate box number.
-    - Immediately after putting each bird in his or her box **run the program for that box** (see following steps). Ideally birds will never be in the boxes without the program running. But you also don't want the program running without a bird in the box, especially if you're doing preference tests.
-    - Birds **should not lose more than 10% of their initial weight and should never go below 10g**. *Reach out immediately if a bird is in the range 10-11g*.
-
 ## 2 Starting the tests
 
 When starting the tests, do the process for each bird one by one to minimize handling of the birds and the amount of time the test is on without the subject in the operant box.
@@ -57,7 +48,7 @@ When starting the tests, do the process for each bird one by one to minimize han
 
 2. Do the following for each subject/box (replace `BOX` with the corresponding box number)
 
-    * Weigh the subject on the scale and note the weight in the lab notebook
+    * **Weigh the subject on the scale and note the weight in the lab notebook**. To help catch the birds, turn the lights off (and monitors) in room 125, which settles the birds and keeps them from wanting to fly. Birds should not lose more than 10% of their initial weight and should never go below 10g. *Reach out immediately if a bird is in the range 10-11g*.
 
     * Run the following command. Omit the `--preference` flag if we are not running preference tests
 
