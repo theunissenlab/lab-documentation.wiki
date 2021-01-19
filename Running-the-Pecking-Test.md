@@ -43,6 +43,26 @@ These are instructions for running an experiment using the operant boxes for sou
 
 ## 3 Ending the test
 
+1. Check the status of the tests
+
+```shell
+peckd status
+```
+
+2. Prepare the scale with a nest box (hole taped closed) and zero it.
+
+3. For each subject:
+
+    a. Stop the test with the following command (replace `BOX` with the box number)
+    ```
+    peckd stop BOX
+    ```
+
+    b. Remove the bird from the operant box, weigh it, and put it into its home cage. Note the weight and change in weight in the lab notebook.
+
+4. For each box
+
+
 1. Stop the boxes with Ctrl-C (if using the `pecking-test` command)
 
     > If using the alternate `peckd` method, use `peckd stop 2|3|5|6` (one at a time) to stop each box and `peckd status` to check that they are stopped.
