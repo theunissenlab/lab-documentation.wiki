@@ -1,40 +1,50 @@
 # Troubleshooting the Pecking Test
 
-The common issues we see are:
+Issues can be grouped into software and audio issues (1-5), issues with the operant chamber components (5-6), and issues with the computer (7).
 
-1. Can't run `pecking-test run -b BOX_NUM` or another command you need
+**Software and Audio**
 
-2. Pecking test crashing on program start (`OSError: [Errno 17] File exists`, `pyoperant.errors.InterfaceError`)
+1. Error on `peckd start BOX` or another **peckd** command
 
-3. Pecking test crashing spontaneously
+2. Errors found by `pecking-test diagnostics`
 
-4. No sound coming from speakers
+3. Pecking test crashing in the middle of the day
+
+4. One or more webcams not working
+
+5. No sound coming from speakers
+
+**Component related**
 
 5. Trials starting without bird pecking
 
 6. Double pecks (one peck triggering two trials in quick succession)
 
-7. Preference test microphones out of battery
+**Computer freezing/crashing**
 
-8. Computer out of space. restart webcams and run `truncate -s 0 /home/fet/.cache/upstart/unity7.log`
+7. Computer crashing / freezing
 
-Many of the problems can be solved-ish by verifying that [`/etc/asound.conf` has the right contents](Pecking-Test-Documentation#alsa) and then [restarting the various audio softwares we are running]().
-
-8. [Commands for restarting things](Troubleshooting-the-Pecking-Test#8-commands-for-restartingreloading-audio-software)
-
-9. If boxes have crashed there may be ghost processes running. You will want to kill them.
-
-10.  Webcams not working
+At the bottom of this page, there is a list of commands and procedures for restarting things
 
 ---
 
-## 1 Can't run `pecking_test run` or another command you need
+## 1 Error on `peckd start BOX` or another **peckd** command
 
-If you run into a documented command that is not working (e.g. "Command "pecking-test" not found"), first check for typos in the command and the instructions.
+If it seems like the computer can't even find the peckd script (i.e. you type `peckd` and it doesnt' bring up the documentation), first check for typos in the command and the instructions. If that's not it, check that the script exists (pecking-test and peckd should both be found in /home/fet/scripts/). Check that /home/fet/scripts/ is in the PATH by typing `echo $PATH`.
 
-If that's not it, check that the script exists (pecking-test and peckd should both be found in /home/fet/scripts/). Check that /home/fet/scripts/ is in the PATH by typing `echo $PATH`.
+If there is a message that says something like "connection refused on localhost:9001", it means that the supervisord process peckd relies on is not running. Call
 
-## 2 Pecking test crashing on program start
+```shell
+peckd start_daemon
+```
+
+to fix that issue and then try the start command again.
+
+If peckd start shows a different error message, and `peckd status` shows the box as failed, it is likely because the experiment code has encountered an error. The full text of the error can likely be seen by running `peckd log`, or by opening the file `/home/fet/logs/boxBOX.log`.
+
+#### Stimulus directory or file not found
+
+A stimulus directory set up for the experiment could not be found or is empty. Check tha the config file is correct (`/data/pecking_test/configs/BoxBOX.yaml`), and that the stimulus directories it is pointing to exist.
 
 #### OSError: [Errno 17] File exists
 Error:
@@ -62,7 +72,7 @@ lrwxrwxrwx 1 fet fet     33 Oct 1 11:01 data_Box2 -> /home/fet/data/GrePin7606M/
 lrwxrwxrwx 1 fet fet     33 Oct 1 11:03 data_Box3 -> /home/fet/data/BluYel0239F/011020
 ```
 
-Here `data_Box2` and `data_Box3` are the symlinks (they may be `data_Box5` and `data_Box6` if you are on chubbyninja. Remove them with
+Here `data_Box2` and `data_Box3` are the symlinks. Remove them with
 
 ```shell
 rm data_Box2 data_Box3
@@ -75,16 +85,17 @@ The code may fail to start with an error that looks something like this (though 
 > ```
 > File "/home/fet/python_path/pyoperant/interfaces/pyaudio_.py", line 119, in open
 >     raise InterfaceError('could not find pyaudio device %s' % (self.device_name))
-> pyoperant.errors.InterfaceError: could not find pyaudio device ROCCAT Juke: USB Audio (hw:1,0)
+> pyoperant.errors.InterfaceError: could not find pyaudio device mic2
 > ```
 
-Check the `local_tlab.py` file to make sure that the audio devices are correct. Try [restarting everything](Troubleshooting-the-Pecking-Test#8-commands-for-restartingreloading-audio-software), especially unplugging and replugging all usb devices.
+Check the `local_tlab.py` file to make sure that the audio devices are correct for each box. Run `pecking-test diagnostics` to gather more information - if all the boxes fail to find microphones/speakers, perhaps the USB audio interface is not being detected.
 
-## 3 Pecking test crashing spontaneously
 
-Pecking test crashing is often due to problems with the sound hardware and software.
+## 3 Pecking test crashing in the middle of the day
 
-In depth debugging will require you to [understand the audio device configuration on chubbyninja and pumpkin](Pecking-Test-Documentation#2-audio-software-and-hardware). But these are the first things to try:
+Pecking test crashing may be due to problems with the sound hardware and software. Running the pecking test with peckd uses a tool called supervisor which watches over the processes and restarts them if they fail unexpectedly. For most errors, this should bring the pecking test back up and running smoothly.
+
+If supervisor fails to bring the pecking test back up (can check with `peckd status` )
 
 1. Check that the alsa config file `/etc/asound.conf` matches [this `asound.conf`](Pecking-Test-Documentation#alsa). If it doesn't, fix it and go to step 2. Most likely candidates for being wrong are the lines `pcm: "hw:Analog"` and `channels 2`.
 
@@ -96,6 +107,12 @@ In depth debugging will require you to [understand the audio device configuratio
 
 5. Unplug all usb devices and plug them back in. Retry previous steps and/or reboot the entire computer.
 
+## 4 One or more webcams not working
+
+Sometimes the webcams lose connection. Sometimes, stopping and starting vlc a few times fixes this issues. To do this, find the window running webcam processes and hit CTRL-C. Then in the Terminal, type `pecking-test webcam`.
+
+If one or more webcams are still not showing up (usually it is webcam 3 causing problems), try unplugging and replugging the webcam usb from the computer. Be very careful if the pecking tests are already underway - you do not want to accidentally unplug an Arudino usb.
+
 ## 4 No sound coming from speakers
 
 This can be caused by many things. Here are things to try that might lead you to a solution.
@@ -106,11 +123,19 @@ This can be caused by many things. Here are things to try that might lead you to
 
 3. Try playing sound out of each speaker independently from the command line with `aplay - D speaker0 ~/test_song.wav` (or speaker1). This should probably fail if step 2 failed.
 
-5. If you did steps 2 and 3, and there was no sound but the commands didn't error, the audio interface is probably working. Check that the cables are all connected and the amplifiers are turned up. The audio output cables on the audio interface (red and white RCA cables) should connect to two amplifiers. The amplifier dials should be turned up to the "Song" labels; this is quite sensitive so if they are just slightly turned down there might be no sound output.
+5. If you did steps 2 and 3, and there was no sound but the commands didn't error, the audio interface is probably working. Check that the cables are all connected and the amplifiers are turned up. The audio output cables on the audio interface (red and white RCA cables) should connect to two amplifiers. **The amplifier dials should be turned up to the "Song" labels; this is quite sensitive** so if they are just slightly turned down there might be no sound output.
 
 6. First try unplugging and replugging the physical sound card. If that doesn't work, programs to investigate and reboot or reinstall (see previous section): alsa, pulseaudio, udev.
 
 7. Check all devices that can work as sound cards with `cat /proc/asound/cards`. To check the usb devices type `lsusb`
+
+## 5 Microphones not recording or other microphone issues
+
+The microphones as of Jan 2021 are phantom powered Shure microphones. Check that the +48V light is red on the audio interface to verify that phantom power is being supplied (switch is on the back).
+
+The most likely issue with microphones is that you are running the cables into the wrong ports or forgot to plug something in.
+
+# Known component issues
 
 ## 5 Trials starting without bird pecking
 
@@ -120,13 +145,24 @@ If trials are triggering themselves over and over without the bird pecking for t
 
 You may observe that sometimes one peck may trigger multiple trials in quick succession. Sometimes birds naturally will peck twice in quick succession but if you look closely you might see that the bird is only pecking once. This might mean the button is overly sensitive.
 
-While physically tightening the button (screwing it in more) might help, it is hard to tune without making the button too hard to press. Right now we currently just let it be and remove double pecks (with a threshold of about 200ms) - if a second peck comes in faster than this interval, we reject the preceding trial (code in [pecking_analysis repo](https://github.com/theunissenlab/pecking_analysis/tree/master/pecking_analysis)).
+While physically tightening the button (screwing it in more) might help, it is hard to tune without making the button too hard to press. Right now we currently just let it be and during preprocessing of the data we remove double pecks (with a threshold of about 200ms) - if a second peck comes in faster than this interval, we reject the preceding trial (code in [pecking_analysis repo](https://github.com/theunissenlab/pecking_analysis/tree/master/pecking_analysis)).
 
-## 7 Preference test microphones out of battery
+## 7 Computer freezing and crashing
 
-Impossible. The microphones as of Jan 2021 are phantom powered Shure microphones. Check that the +48V light is red on the audio interface to verify that phantom power is being supplied (switch is on the back). 
+The new computer has a reputation for crashing and freezing. There have been a variety of reasons for the crashing we think we have observed
 
-## 8 Commands for restarting/reloading audio software
+* Incompatibility with USB expansion card
+
+* PCI errors
+
+* Slack desktop notification icon errors
+
+* RavenLite2 spamming errors
+
+I have been saving crash logs with some notes about context in the desktop folder called crash_logs.
+
+
+# Commands for restarting things
 
 #### Reload alsa
 ```
@@ -150,10 +186,10 @@ udevadm trigger
 
 Just physically unplug and replug the external soundcard from the usb port.
 
-## 9. Kill ghost processes. 
+#### Kill ghost processes.
 
 If you force quit the program you need to check if the process is still running in the background. To do this search for processes with the keyword 'pecking' by using the command `ps -ef | grep pecking`. Ignore processes that are jupyter notebooks, but if you find ghost processes you kill them with the command `kill`.
 
-## 10. Webcams not working
+#### Webcams not working
 
 If the webcams aren't working from the command `pecking-test webcam`, you probably just need to unplug and replug the webcams. This typically happens after closing the vlc program and then starting the webcam again right away.

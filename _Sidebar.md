@@ -98,16 +98,16 @@
   <details>
   <summary>Pecking Test (NAF 125)</summary>
 
-  * [[How to run the pecking test (day to day) | Running-the-Pecking-Test]]
-  * [[How to prepare a pecking test experiment | Preparing-the-Pecking-Test]]
-  * [[System software and hardware documentation | Pecking-Test-Documentation]]
-  * [[New Optiplex computer (merge into documentation page when finished) | Pecking-Test-Computer]]
+  * [[Daily Operation of Pecking Test | Pecking-Test-Daily]]
+  * [[Preparing an experiment | Pecking-Test-Setup-Experiment]]
+  * [[Shaping instructions | Pecking-Test-Shaping]]
+  * [[System software and hardware documentation | Pecking-Test-System-Documentation]]
   * [[Troubleshooting | Troubleshooting-the-Pecking-Test]]
 
   </details>
 
 #### Surgeries, Histology, Imaging
-  
+
   <details>
   <summary>Protocols, "how to"s, techniques, and recipes</summary>
 
@@ -222,4 +222,3 @@ Old pages:
 ***
 
 Pages in progress:
-
