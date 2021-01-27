@@ -1,18 +1,20 @@
 # This page is not complete
 
-A fairly detailed set of instructions for chronic array implantation is [on our Google Drive](https://docs.google.com/document/d/1Lgprnw_9v8puzl9t5OgefKsmClXG-Jd4EbpVeugO-FA). Some info may be out of date and specific to chronic array implantation.
+Nor will it ever be, as you can't learn a surgery from a Wiki and you shouldn't try. You should read our animal protocol (available on eprotocol) to see exactly what we are approved to do. You will also need that information to be certified
+[certified](Surgery-Certification). And obviously someone should be mentoring you.
 
-Before you can do a surgery on your own, you must be [certified](Surgery-Certification)
+A fairly detailed set of instructions for chronic array implantation is [on our Google Drive](https://docs.google.com/document/d/1Lgprnw_9v8puzl9t5OgefKsmClXG-Jd4EbpVeugO-FA). Some info may be out of date and it is all specific to chronic array implantation. 
 
 ## Contents
 1. Preparation
     * Day before
     * 1 hour before surgery
 2. Anesthesia
-3. Stereotax
-4. Injections or Electrode Placement
-5. Finished the Surgery
-6. Recovery and Post-operative care
+3. Placing the Bird in the Stereotax
+4. Making a Craniotomy
+5. Injections or Electrode Placement
+6. Finished the Surgery
+7. Recovery and Post-operative care
 
 ## 1 Preparation
 
@@ -43,9 +45,12 @@ For urethane surgeries, TODO make a urethane page. There may be an old google do
 
 2. **Place the bird in the induction box until properly anesthetized for about 4 minutes**. The time here is very approximate and variable between subjects, you must be vigilant and watch the breathing carefully. There is more detail on the [isoflurane machine page](https://github.com/theunissenlab/lab-documentation/wiki/Isoflurane-Machine). (We probably should devote an entire page to Anesthesia - kevin) Cover the box with a dark box at first while the animal is awake to keep it calm.
 
-## 3 Stereotax
+## 3 Placing the Bird in the Stereotax
 
-1. When the bird is properly anesthetized, **switch the isoflurane routing to the stereotax**. Iso should be reduced to about 0.5-1.0 and oxygen to 0.4. Make sure the scavenger is turned on. Move quickly through the next steps to get the bird headfixed.
+This is likely the most difficult part of the whole surgery to learn.
+
+1. Once the bird is properly anesthetized (It's breathing should be slow and steady, less than 80 resp/min): 
+a. **switch the isoflurane routing to the stereotax**. Iso should be reduced to about 0.5-1.0 and oxygen to 0.4. Make sure the scavenger is turned on. Move quickly through the next steps to get the bird headfixed.
 
 2. Moving quickly, **attach the bird to the beak bar and ear bars**. **It is very important to do this step quickly before the bird starts to wake up**. Pick the bird up in your left hand and lift open the beak with coarse forceps (#2). Place the birds beak over the beak bar with the isoflourane tube in or at least very near the bird's beak. Press the ear bars into place, starting with the right one. Make sure they are aligned with the ears and you are not crushing the bird's skull. When they are in place, tighten the ear bars and the beak bar so that the head cannot move.
 
