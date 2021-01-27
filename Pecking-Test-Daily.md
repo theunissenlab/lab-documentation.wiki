@@ -99,6 +99,8 @@ When starting the tests, do the process for each bird one by one to minimize han
 
 7. (*If the birds will __not__ be run tomorrow*) Place a feeder in each subject's cage and remove the yellow cage card.
 
-8. Return the subjects to the colony room.
+8. View the data from the day's tests with `pecking-test data`
 
-9. (_If end of week_) Clean the pecking test boxes and sign the cleaning log by the door of 125.
+9. Return the subjects to the colony room.
+
+10. (_If end of week_) Clean the pecking test boxes and sign the cleaning log by the door of 125.
