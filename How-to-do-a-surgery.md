@@ -107,7 +107,7 @@ e. Grab a pair of sturdy forceps and remove the bird from the chamber.
 
 4. Apply a very small amount of VetBond to close the wound. A second person is helpful at this stage. **Be sure not to get any in the bird's eyes**
 
-** 7 Post-Operative Monitoring
+## 7 Post-Operative Monitoring
 
 1. Fill out a Blue Card and place it on the cage.
 
