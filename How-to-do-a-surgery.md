@@ -5,6 +5,8 @@ Nor will it ever be, as you can't learn a surgery from a Wiki and you shouldn't 
 
 A fairly detailed set of instructions for chronic array implantation is [on our Google Drive](https://docs.google.com/document/d/1Lgprnw_9v8puzl9t5OgefKsmClXG-Jd4EbpVeugO-FA). Some info may be out of date and it is all specific to chronic array implantation. 
 
+I started making a presentation that helps orient you to the zebra finch brain. https://docs.google.com/presentation/d/1JnuwqSocO5LAJmgZDnlcflryXxJv5x5t_XUooJ5oy6E/edit?usp=sharing
+
 ## Contents
 1. Preparation
     * Day before
