@@ -93,4 +93,24 @@ e. Grab a pair of sturdy forceps and remove the bird from the chamber.
 
 14. Identify exact penetration point and make a small tear in the dura using the tip of a fresh insulin syringe. For array implantations you much retract a large portion of dura and this is technically demanding. All bleeding must be staunched before lowering anything into the brain.
 
-## 5 Implanting Arrays, injection pipettes, etc 
+## 5 Injections or Electrode Placement
+
+1. Different types of surgeries branch at this point and I haven't finished it. TODO finish this.
+
+## 6 Closing the Incision
+
+1. Fill the craniotomy with kwiksil or other biocompatible gel.
+
+2. Re-apply lidocaine to the edges of the incision.
+
+3. Pull the skin back together, overlapping slightly.
+
+4. Apply a very small amount of VetBond to close the wound. A second person is helpful at this stage. **Be sure not to get any in the bird's eyes**
+
+** 7 Post-Operative Monitoring
+
+1. Fill out a Blue Card and place it on the cage.
+
+2. Place the cage either in the colony room or in a monitored location in 131 or 125. 
+
+3. Check regularly that the animal is recovering. See our Animal Use Protocol for specifics. 
