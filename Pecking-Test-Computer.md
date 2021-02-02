@@ -26,7 +26,7 @@ The router's static ip is 169.229.251.200 and maps its port 65456 to port 22 of 
 With plump in your ssh config, you can run this to access the notebook
 
 ```
-ssh -fN -L 8888:localhost:8888 -L plump
+ssh -fN -L 8888:localhost:8888 plump
 ```
 
 # Important programs
