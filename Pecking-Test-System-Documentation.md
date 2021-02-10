@@ -25,6 +25,14 @@ Host plump
 
 > 169.229.251.200 is the public address of the router, and it maps its own port 65456 to plump's port 22 for SSH
 
+### Forward notebook port to your local machine
+
+Run this on your local computer (when plump has been added to `~/.ssh/config`) to forward plump's port 8888 to your local 8888.
+
+```shell
+ssh -fN -L 8888:localhost:8888 plump
+```
+
 # Important programs
 
 These are the programs you are most likely to work with directly under normal circumstances. Scroll down to "Under the hood programs" to see what other software is running on the computer.
