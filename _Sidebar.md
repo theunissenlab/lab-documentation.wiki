@@ -59,6 +59,7 @@
   * [[Remote desktop|Remote-Desktop-to-Lab-Workstations]]
   * [[Mounting shared drives|Remote-Data-Access]]
   * [[ Remote Jupyter Lab access | Jupyter-Notebook-Remote-Access ]]
+  * [[ Pecking Test | Pecking_Test]] 
   </details>
 
   <details>
