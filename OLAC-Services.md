@@ -21,6 +21,8 @@ If you really need to find a vet just go upstairs in the NAF and knock on their 
   * Fund: 61729
   * Org: 26697
 
+3. For Heparin ask for: heparin, sodium injection usp, 10 mL	
+
 ## Carcass Disposal:
 
 You can put bird carcasses in the freezer in NAF necropsy. If you want them to do a necropsy on it you should put it in the fridge instead, although I'm not sure what this entails. 
