@@ -113,6 +113,8 @@ Sometimes the webcams lose connection. Sometimes, stopping and starting vlc a fe
 
 If one or more webcams are still not showing up (usually it is webcam 3 causing problems), try unplugging and replugging the webcam usb from the computer. Be very careful if the pecking tests are already underway - you do not want to accidentally unplug an Arudino usb.
 
+Running `kill $(ps -e | grep vlc | awk '{print $1}')` kills all vlc processes running. adding `-9` will force them to die. Sometimes a hanging vlc process prevents new instances from being created. If the above fail, run `kill -9 $(ps -e | grep vlc | awk '{print $1}')`
+
 ## 4 No sound coming from speakers
 
 This can be caused by many things. Here are things to try that might lead you to a solution.
