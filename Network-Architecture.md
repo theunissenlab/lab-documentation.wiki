@@ -195,3 +195,7 @@ Connect to a workstation while on the lab network with SSH using its hostname, e
 ### V. History
 
 The lab network was set up by James Gao (Gallant Lab) back in 2017 during our transition from Tolman Hall to Li Ka Shing. *aquila*, *corvus*, and *tucana* were built in 2017 after the move to LKS. *zdrive* was added to expand our storage capacity in 2019 when *tdrive* was running out of space.
+
+Here is the lab meeting by James Gao for a thorough explanation of Gallant lab infrastructure
+
+**[James on GLab network infrastructure](https://drive.google.com/drive/folders/1HHLAmdLg0_yoEXZw_YOsH3cb370tMS6p)** (on bdrive)
