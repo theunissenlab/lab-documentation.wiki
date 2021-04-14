@@ -43,4 +43,4 @@ This step includes:
 
 1. Read and sign the Chemical Hygiene Safety Plan (located just to the left of the door in room 123D).
 
-1. We may also need to take compressed gas safety courses but it's not yet clear- [EHS 111 Compressed Gas Safety](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20111) and [EHS 112 Pressure Safety Awareness](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20112).
+1. We may also need to take compressed gas safety courses but it's not yet clear (as of 04/2020)- [EHS 111 Compressed Gas Safety](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20111) and [EHS 112 Pressure Safety Awareness](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20112).
