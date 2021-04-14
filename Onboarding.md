@@ -42,3 +42,5 @@ This step includes:
 1. Get a lab coat (PPE). This involves logging in to LHAT and taking a short online course, instructions here: (https://ehs.berkeley.edu/ppe/how-do-i-get-my-lab-coat-safety-glasses-or-splash-goggles)
 
 1. Read and sign the Chemical Hygiene Safety Plan (located just to the left of the door in room 123D).
+
+1. We may also need to take compressed gas safety courses but it's not yet clear- [EHS 111 Compressed Gas Safety](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20111) and [EHS 112 Pressure Safety Awareness](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20112).
