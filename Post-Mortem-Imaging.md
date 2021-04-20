@@ -10,6 +10,7 @@ We use the Baymax slide scanner at the MIC.  Access to the MIC is arranged by fo
 3.  Sign-up for an iLabs account [HERE](https://my.ilabsolutions.com/account/12/signup?sc_id=3271).
 4.  Once you have your sample(s) ready, email Holly (hollya@berkeley.edu) or Feather (feather@berkeley.edu) to set up a date for hands-on training (usually 2 hours - some instruments take more, a very few take less).
 5.  Read the [MIC_Rules & Regulations](https://crl.berkeley.edu/wp-content/uploads/2018/02/MIC_Rules-Reg_2014.pdf), to which all users must adhere.
+6. The door code is 349198
  
 ### Saving the Data and Storage
 - After scanning on Baymax, take the data back to the lab on an external hard drive.
