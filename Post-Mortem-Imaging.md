@@ -25,5 +25,7 @@ We use the Baymax slide scanner at the MIC.  Access to the MIC is arranged by fo
 https://my.ilabsolutions.com/
 
 ### Links to other places
+We also can use the biological imaging facility (BIF- microscopy.berkeley.edu), which has less microscopes and they are significantly older, than the MIC. 
+theunissenlab / f1nch
 
 ### [Whole brain clearing techniques (CLARITY, CUBIC, etc)](https://github.com/theunissenlab/lab-documentation/wiki/Whole-Brain-Clearing)
