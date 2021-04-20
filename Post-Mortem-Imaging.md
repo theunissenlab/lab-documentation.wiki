@@ -27,5 +27,6 @@ https://my.ilabsolutions.com/
 ### Links to other places
 We also can use the biological imaging facility (BIF- microscopy.berkeley.edu), which has less microscopes and they are significantly older, than the MIC. 
 theunissenlab / f1nch
+Instructions [here](https://github.com/theunissenlab/lab-documentation/blob/master/BIF_axioimager_instructions.jpg)
 
 ### [Whole brain clearing techniques (CLARITY, CUBIC, etc)](https://github.com/theunissenlab/lab-documentation/wiki/Whole-Brain-Clearing)
