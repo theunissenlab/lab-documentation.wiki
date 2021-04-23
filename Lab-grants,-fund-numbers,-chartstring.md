@@ -13,7 +13,7 @@ The chartstring as of Nov 2020 is
 ## Fund numbers
 Fund numbers have multiple parts that make them very confusing.
 
-**Department ID**
+**Department ID or Org**
 
 * HWNI: is coded as `EUNEU` and has a number of `26697`
 
