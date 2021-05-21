@@ -83,6 +83,6 @@ In[1]: box2.peck_port.on()
 
 And play files:
 ```python
-In [1]: box2.speaker.queue('test_song.wav')
-In [1] box2.speaker.play()
+In [2]: box2.speaker.queue('test_song.wav')
+In [3] box2.speaker.play()
 ```
