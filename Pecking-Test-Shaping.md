@@ -24,11 +24,11 @@ pecking-test shell -b 2
 In [1]: box2.feeder.up()
 ```
 
-Its best to start this around noon the day before. Let them sit in the boxes as pairs overnight. Make sure to lower the feeder at night and to raise it early the next morning.
+Its best to start this around noon the day before. Let them sit in the boxes as pairs overnight. Make sure to lower the feeder at night and to raise it early the next morning. Some birds are very nervous and may need additional days of acclimating.
 
 ## 2 Finding the food port
 
-Verify that the birds are aware of the feeder. When you see them eating from it, lower the feeder using the python shell.
+Verify that the birds are aware of the feeder. When you see them eating from it, lower the feeder using the python shell 
 
 ```python
 In[1]: box2.feeder.feed(30)
@@ -67,3 +67,19 @@ When the bird are at 20% rewarded, you can run the pecking test normally. Don't 
 ```shell
 pecking-test run -b 2
 ```
+
+## 6 Other Commands for Training
+
+While in the interactive shell:
+```shell
+pecking-test shell -b 2
+```
+You can also turn on the light of the button:
+'''
+box2.peck_port.on()
+'''
+And play files:
+'''
+box2.speaker.queue('test_song.wav')
+box2.speaker.play()
+'''
