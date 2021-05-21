@@ -76,12 +76,13 @@ pecking-test shell -b 2
 ```
 
 You can also turn on the light of the button:
-'''button
-box2.peck_port.on()
-'''
+```python
+In[1]: box2.peck_port.on()
+```
+
 
 And play files:
-'''files
-box2.speaker.queue('test_song.wav')
-box2.speaker.play()
-'''
+```python
+In [1]: box2.speaker.queue('test_song.wav')
+In [1] box2.speaker.play()
+```
