@@ -165,10 +165,11 @@ I have been saving crash logs with some notes about context in the desktop folde
 
 * To run the fan on high to try to compensate for temperature: 
 run: 
-'''
-sudo modprobe i8k force=1
-i8kfan force=-1 2
-'''
+```
+> sudo modprobe i8k force=1
+> i8kfan force=-1 2
+```
+
 
 # Commands for restarting things
 
