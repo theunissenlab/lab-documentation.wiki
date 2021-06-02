@@ -163,6 +163,12 @@ The new computer has a reputation for crashing and freezing. There have been a v
 
 I have been saving crash logs with some notes about context in the desktop folder called crash_logs.
 
+* To run the fan on high to try to compensate for temperature: 
+run: 
+'''
+sudo modprobe i8k force=1
+i8kfan force=-1 2
+'''
 
 # Commands for restarting things
 
