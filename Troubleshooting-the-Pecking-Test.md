@@ -153,6 +153,8 @@ While physically tightening the button (screwing it in more) might help, it is h
 
 The new computer has a reputation for crashing and freezing. There have been a variety of reasons for the crashing we think we have observed
 
+* isync errors? 
+
 * Incompatibility with USB expansion card
 
 * PCI errors
@@ -163,12 +165,12 @@ The new computer has a reputation for crashing and freezing. There have been a v
 
 I have been saving crash logs with some notes about context in the desktop folder called crash_logs.
 
-* To run the fan on high to try to compensate for temperature: 
-run: 
+* To run the fan on high to try to compensate for temperature, run: 
 ```
 > sudo modprobe i8k force=1
 > i8kfan force=-1 2
 ```
+To end i8kutil kill the process, do not set the fan to low afterwards because that will keep it from ramping up if the temperature spikes again. (ps -ef | grep i8kutil, then kill)
 
 
 # Commands for restarting things
