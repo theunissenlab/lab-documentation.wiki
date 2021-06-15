@@ -49,7 +49,7 @@ Do the following on your workstation (currently MATLAB is not installed in 125. 
 
 ## 3 Set up configuration files, logging, and alerts
 
-* Open the yaml files `/home/fet/configs/Box*.yaml`. The shortcut command to open the yaml files is **`pecking-test edit-config`**.
+* Open the yaml files `/data/pecking_test/configs/Box*.yaml` <del>`/home/fet/configs/Box*.yaml`</del>. The shortcut command to open the yaml files is **`pecking-test edit-config`**.
 
 * Set the experiment parameters. The important ones are "subject_name", and the stimuli paths. TODO: fill this in
 
