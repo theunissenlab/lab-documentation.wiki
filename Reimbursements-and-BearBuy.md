@@ -28,6 +28,7 @@ Add items to your cart - when you check out on the external site, they will be a
 1. Click the tab named "Accounting codes". Here you fill in our [lab's chartstring](Lab-grants%2C-fund-numbers%2C-chartstring#chartstring). Note:
  
 - Ignore account field
+- Program may have been renamed to be "Function Code" at some point
 - We have no chartstring 1
 
 4. Go to Final Review (near the top) and make sure "Ship To" is filled in. If not, the address to put for our lab is
