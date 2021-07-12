@@ -22,6 +22,7 @@
   <details>
   <summary>Advising, Social Justice, Sexual Harassment, and Real World Shit
   * [[Advising,-Social-Justice,-and-Sexual-Assaults]]
+  </details>
 
 ### Dry lab
 
