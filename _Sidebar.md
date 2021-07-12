@@ -20,7 +20,7 @@
    </details>
 
   <details>
-  <summary>Advising, Social Justice, Sexual Harassment, and Real World Shit
+  <summary>Advising, Social Justice, Sexual Harassment, and Real World Shit</summary>
   * [[Advising,-Social-Justice,-and-Sexual-Assaults]]
   </details>
 
