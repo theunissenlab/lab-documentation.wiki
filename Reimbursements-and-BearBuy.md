@@ -50,3 +50,11 @@ United States
 You can walk right into the Barker storeroom (basement floor of Barker Hall), grab what you need and write down our lab name + the quantity of items you are grabbing.
 
 They can also order things for you. Its generally faster than BearBuy (and easier to communicate with them about your order) but a bit more expensive. The website for the Barker Storeroom is [http://mcb.berkeley.edu/barker/storeroom/](http://mcb.berkeley.edu/barker/storeroom/). [Instructions for making an order](http://mcb.berkeley.edu/barker/storeroom/order.html#). They charge a 15% markup on all items.
+
+## 4 Particular Items
+
+1. Oxygen for surgeries. Order from the Barker Storeroom and tell them to deliver it either to the NAF loading dock or to the LKS loading dock. You need to put the tank to be returned at the same loading dock with a tag, as well. Item details: praxair	PX1321 	large oxygen tank, medical grade size K.
+
+1. Compressed air for surgeries, same as oxygen. Item details: Praxair AIMK medical air, K-size
+
+1. 
