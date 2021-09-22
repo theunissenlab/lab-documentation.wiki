@@ -243,3 +243,9 @@ Here are some other notes, probably written by Tyler in the before times. I'm co
 3. Config read with _config_read(channel) then read with _read_bool(channel)
 
 4. Accessing an output pin on two python terminals works well. Only issue is the config_write command causes it to go to OFF state (equivalent to calling _write_bool(channel, False))
+
+To find a new arduino's serial number, run:
+```
+udevadm info --query=all --name=/dev/ttyACM0
+```
+and copy id_serial from there.
