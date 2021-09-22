@@ -1,0 +1,11 @@
+# Notes on upgrade to ephys capable operant box
+
+## Feeder models
+
+## Arduino wiring
+See [this wiring diagram](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/Screenshot%20from%202021-09-22%2012-58-38.png)
+
+The LED, Power supply, and motor are added for this upgrade. If you remove them and all wires attached to them, the old wiring is there.
+
+## Arduino Code
+This is the last step. The largest issue here is that arduinos are not capable of multithreaded code, as they have one core. This means that the logical way to do this, when you send a signal to feed, you commence a feeding loop, turning the motor at regular intervals, doesnt happen. 
