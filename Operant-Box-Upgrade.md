@@ -3,7 +3,7 @@
 ## Feeder models
 
 ## Arduino wiring
-See [this wiring diagram](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/Screenshot%20from%202021-09-22%2012-58-38.png)
+See ![](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/Screenshot%20from%202021-09-22%2012-58-38.png)
 
 The LED, Power supply, and motor are added for this upgrade. If you remove them and all wires attached to them, the old wiring is there.
 
