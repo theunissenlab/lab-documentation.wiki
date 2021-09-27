@@ -3,7 +3,10 @@
 ## Feeder models
 
 ## Arduino wiring
-See ![](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/Screenshot%20from%202021-09-22%2012-58-38.png)
+See [this wiring diagram](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/Screenshot%20from%202021-09-22%2012-58-38.png)
+
+### Setting TMC2208 current
+to not overload the current, the current motor (NEMA 17 - 17hs3401) is rated at 1.8A 
 
 The LED, Power supply, and motor are added for this upgrade. If you remove them and all wires attached to them, the old wiring is there.
 
