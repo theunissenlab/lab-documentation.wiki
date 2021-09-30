@@ -12,3 +12,8 @@ The LED, Power supply, and motor are added for this upgrade. If you remove them 
 
 ## Arduino Code
 This is the last step. The largest issue here is that arduinos are not capable of multithreaded code, as they have one core. This means that the logical way to do this, when you send a signal to feed, you commence a feeding loop, turning the motor at regular intervals, doesnt happen. 
+
+
+When adding box1 to plump:
+* Change /etc/udev/rules.d/arduino.rules to add dev/ttyArduino_box1. Find serial by using: udevadm info -q all -a /dev/ttyACM4
+* 
