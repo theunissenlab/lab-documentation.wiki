@@ -16,4 +16,7 @@ This is the last step. The largest issue here is that arduinos are not capable o
 
 When adding box1 to plump:
 * Change /etc/udev/rules.d/arduino.rules to add dev/ttyArduino_box1. Find serial by using: udevadm info -q all -a /dev/ttyACM4
+* vim /data/pecking_test/configs/supervisord.conf
+* change /etc/udev/rules.d/webcam.rules
+* add box1 to local_tlab.py
 * 
