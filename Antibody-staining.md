@@ -17,7 +17,7 @@ For 10mL of 1% NGS + 0.4% Triton-X use
 9mL of 1x PBS (or 8.960mL)
 40uL of Triton-X
 
-DAY TWO
+### DAY TWO
 Step 5: Wash 3x in 1x PBS, 5 min each at room temperature
 
 Step 6: Incubate in secondary antibody(Alexa Fluor 488) at 1:1000 dilution in in 0.4% Triton-X and 1% NGS from step 4 for 2 hours at room temperature
