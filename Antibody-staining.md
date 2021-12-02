@@ -1,5 +1,5 @@
 ## Immunohistochemistry protocol (for ChAT antibody but can be adapted for others) 
-3 days total
+3 days total. Adapted from Feller Lab protocol.
 
 ### DAY ONE:
 Step 0: Perfuse and fix brain in 4% pfa. Then transfer to 30% sucrose for slicing. Once the brain has sunk, this protocol can begin
