@@ -39,6 +39,8 @@ Reboot.
 sudo do-release-upgrade
 ```
 
+> Note: I had several issues on `corvus`, getting a message "Can't upgrade Ubuntu 18.04 to 20.04 because of Please install all available update for your release before upgrading". This is supposed to be solved by the earlier `update` and `upgrade` steps, but there was some problematic packages that couldn't be upgraded. Other computers may not have these. I followed the instructions [here](https://askubuntu.com/a/1114708) (which I don't know if were necessary) and removed the packages `r-cran-boot`, `r-cran-codetools` and `r-cran-spatial`. No idea what these were.
+
 # Notes while upgrading *goats*
 
 ## 1 sudo apt update
