@@ -37,7 +37,7 @@ Funds can be used for different purposes which is coded under this number. We on
 
 * Research: `44`
 
-**Account** We don't typically use the account (used to split grant/fund) into different types of expenditures (e.g. separate salaries from equipment)
+**Account** We don't typically use the account (used to split grant/fund) into different types of expenditures (e.g. separate salaries from equipment) but you can use 55016
 
 ## Shipping Address
 
