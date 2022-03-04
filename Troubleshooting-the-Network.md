@@ -38,6 +38,8 @@ needs_root_rights=yes
 
 * Finally, you could [try these solutions](https://www.maketecheasier.com/fix-ubuntu-login-loop/).
 
+* Make sure that the setting in `~/.dmrc` for `Session=ubuntu` (no idea but this fixed a login loop)
+
 ## I can't see the shared data drives
 
 **Check if network or nashome is down**
