@@ -164,6 +164,11 @@
   * [[Spike sorting | Spike-sorting]]
   </details>
 
+### Calcium imaging
+  <details>
+  * [[Ca imaging Notes| Theunissen Lab Imaging Notes]]
+  </details>
+
 ### fMRI
 
   <details>
