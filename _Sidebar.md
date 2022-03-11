@@ -166,7 +166,7 @@
 
 ### Calcium imaging
   <details>
-  * [[Ca imaging Notes| Theunissen Lab Imaging Notes]]
+  * [[Ca imaging Notes| Theunissen Lab Miniscope Notes]]
   </details>
 
 ### fMRI
