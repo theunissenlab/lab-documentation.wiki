@@ -1,6 +1,9 @@
 # Miniscope knowhow
 ## This page will contain any information about the miniscope
 
+### Viruses
+This is our [virus and tracer database](https://github.com/theunissenlab/lab-documentation/wiki/Virus-Stuff).
+
 ### Filter set
 The filters we have in the lab are all from chroma:
 - ET525/50m 4x4x1mm
