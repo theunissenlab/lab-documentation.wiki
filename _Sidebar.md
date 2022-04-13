@@ -159,7 +159,8 @@
   <details>
   <summary>Hardware, software, and techniques for ephys </summary>
 
-  * [[Neurophys Pipeline| Neurophysiology-Pipeline]]
+  * [[Pyoperant and Intan | Ephys-Experiment-Sofware]]
+  * [[Neurophys Data Analysis| Neurophysiology-Pipeline]]
   * [[Ephys Hardware|Ephys-Hardware]]
   * [[Spike sorting | Spike-sorting]]
   </details>
