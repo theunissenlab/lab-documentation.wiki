@@ -1,0 +1,12 @@
+## Received new raid arrays from gallant lab
+Specs:
+* 120tb raw storage
+* [raid controller that supports RAID5/6](https://www.supermicro.com/en/products/accessories/addon/AOC-S3108L-H8iR.php)
+* 96gb RAM
+* 256 gb SSD
+Notes:
+* In previous lab, I setup software raid controllers using Ubuntu 16.04 and ZFS. Given we dont need to do software RAID, I will use Ubuntu 22.04, and download drivers for the raid controller.
+* Ideally we will set this up to be RAID5 or RAID6, enabling ~100TB servers
+* Currently, they are located in LKS, however we could move them to NAF if we can get high speed internet down there.
+Setup:
+1. 
