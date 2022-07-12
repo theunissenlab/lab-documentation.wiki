@@ -11,5 +11,5 @@ Notes:
 
 
 Setup Notes:
-1. Install Ubuntu 22.04 user fet pw fff
+1. Install Ubuntu 22.04 user fet pw fff via flash drive (labelled U22.04)
 2. 
