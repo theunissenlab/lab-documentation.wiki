@@ -12,4 +12,6 @@ Notes:
 
 Setup Notes (condor and osprey):
 1. Install Ubuntu 22.04 user fet pw fff via flash drive (labelled U22.04)
-2. 
+2. Setup RAID arrays (CTRL-F2 on startup, brings you to AVAGO3108 MEGARAID BIOS CONFIG)
+- Single RAID-5 Volume, using all drives (could change this to be multiple volumes if we want.)
+
