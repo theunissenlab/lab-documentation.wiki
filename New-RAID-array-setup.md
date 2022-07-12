@@ -8,5 +8,8 @@ Notes:
 * In previous lab, I setup software raid controllers using Ubuntu 16.04 and ZFS. Given we dont need to do software RAID, I will use Ubuntu 22.04, and download drivers for the raid controller.
 * Ideally we will set this up to be RAID5 or RAID6, enabling ~100TB servers
 * Currently, they are located in LKS, however we could move them to NAF if we can get high speed internet down there.
-Setup:
-1. 
+
+
+Setup Notes:
+1. Install Ubuntu 22.04 user fet pw fff
+2. 
