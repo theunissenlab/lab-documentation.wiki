@@ -24,5 +24,12 @@ Setup Notes (condor and osprey):
 - make one partition taking up whole drive `(parted) mkpart primary 0% 100%`
 - confirm it worked `(parted) print`
 - exit parted `q`
-- format the partition: `sudo mkfs.ext4 /dev/sda1`
+- format the partition: `sudo mkfs.ext4 /dev/sda1` (this takes a couple seconds)
+- make the folder `sudo mkdir -p /mnt/nfs_share`
+- `sudo chown -R nobody:nogroup /mnt/nfs_share/`
+- `sudo chmod 777 /mnt/nfs_share/`
+- get UUID for sda1 `sudo blkid /dev/sda1`
+- set line in /etc/fstab `UUID=<UUID>      /mnt/nfs_share  auto    rw,user,auto    0       0`
+- mount drive: `mount /mnt/nfs_share`
+- confirm it is mounted `df -H`
 
