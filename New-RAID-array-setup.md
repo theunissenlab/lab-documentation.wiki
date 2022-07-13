@@ -16,5 +16,13 @@ Setup Notes (condor and osprey):
 
 2. Setup RAID arrays (CTRL-F2 on startup, brings you to AVAGO3108 MEGARAID BIOS CONFIG)
 - Single RAID-5 Volume, using all drives (could change this to be multiple volumes if we want.)
-3. Install Raid Bus controller drivers following [distributors instructions](https://docs.broadcom.com/doc/12353253)
+3. Set up raid mount:
+- get size of drive: `sudo fdisk -l /dev/sda` 
+- set up drive: `sudo parted /dev/sda`
+- confirm you are on the right drive `(parted) print free /dev/sda` (should be no partitions all free)
+- `(parted) mklbael gpt`
+- make one partition taking up whole drive `(parted) mkpart primary 0% 100%`
+- confirm it worked `(parted) print`
+- exit parted `q`
+- format the partition: `sudo mkfs.ext4 /dev/sda1`
 
