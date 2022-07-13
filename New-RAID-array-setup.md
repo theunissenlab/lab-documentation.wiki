@@ -37,5 +37,5 @@ Setup Notes (condor and osprey):
 - add to exports `sudo vim /etc/exports` and add `/mnt/nfs_share *(rw,secure,hide,root_squash,sync,subtree_check,anonuid=99,anongid=99)`
 - update and restart nfs `sudo exportfs -a` `sudo systemctl restart nfs-kernel-server`
 
-
-
+**TODOS**
+- get python environments set up, and luigi
