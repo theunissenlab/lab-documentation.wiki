@@ -173,7 +173,7 @@ Here are all the notes on how zdrive is configured for remote access. These are 
 ```
 ### Raid Arrays in LKS (condor, osprey)
 
-Two large raid arrays exist in LKS, accessible on the 10.0.2.X subnetwork, can be mounted using `sudo mount -t nfs condor:/mnt/nfs_share /mnt/condor`. They were setup according to [Condor and Osprey Setup]()
+Two large raid arrays exist in LKS, accessible on the 10.0.2.X subnetwork, can be mounted using `sudo mount -t nfs condor:/mnt/nfs_share /mnt/condor`. They were setup according to [Condor and Osprey Setup](Condor-and-Osprey-Setup)
 
 ### Other workstations (aquila, corvus, tucana, strfinator, goats, ...) (10.0.2.x)
 
