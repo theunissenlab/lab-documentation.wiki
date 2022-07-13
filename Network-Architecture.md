@@ -171,6 +171,9 @@ Here are all the notes on how zdrive is configured for remote access. These are 
     * Read access for `theunissen@fet.local` (everyone can read data from anyone else's directories)
     * Full Control for `Owner` (users can do anything they want on their own subdirectories)
 ```
+### Raid Arrays in LKS (condor, osprey)
+
+Two large raid arrays exist in LKS, accessible on the 10.0.2.X subnetwork, can be mounted using `sudo mount -t nfs condor:/mnt/nfs_share /mnt/condor`. They were setup according to [Condor and Osprey Setup| Condor and Osprey Setup]
 
 ### Other workstations (aquila, corvus, tucana, strfinator, goats, ...) (10.0.2.x)
 
