@@ -32,4 +32,10 @@ Setup Notes (condor and osprey):
 - set line in /etc/fstab `UUID=<UUID>      /mnt/nfs_share  auto    rw,user,auto    0       0`
 - mount drive: `mount /mnt/nfs_share`
 - confirm it is mounted `df -H`
+4. setup NFS share
+- install package `sudo apt install nfs-kernel-server`
+- add to exports `sudo vim /etc/exports` and add `/mnt/nfs_share *(rw,secure,hide,root_squash,sync,subtree_check,anonuid=99,anongid=99)`
+- update and restart nfs `sudo exportfs -a` `sudo systemctl restart nfs-kernel-server`
+
+
 
