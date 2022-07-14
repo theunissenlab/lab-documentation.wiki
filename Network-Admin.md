@@ -75,6 +75,8 @@ New users are added by modifying the ldap entries on our ldap server _zebra_ as 
 
 6. Login from one of the desktops to see if it all works.  You will also want to check that .bashrc file from one of the older users (e.g. /auto/fhome/fet/.bashrc) and take what you like from there and edit to make it your own.
 
+7. If this user would like to use the compute node on *condor* or *osprey* then set up user accounts on those machines, with the same 
+
 ## 2 Setting up a user's VPN credentials
 
 1. **Connect to zebra**
