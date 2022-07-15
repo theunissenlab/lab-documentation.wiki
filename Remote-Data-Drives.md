@@ -2,7 +2,7 @@
 
 ## Physical Access
 
-Our drives `tdrive` and `zdrive` are located remotely in the colo (Earl Warren Hall) at the bottom of Rack F10, `tdrive` in slots 3-4 and `zdrive` in slots 5-6. They are connected by LAN 1 to port 29 of the Gallant lab switch in rack F11.
+Our drives `tdrive` and `zdrive` are located remotely in the colo (Earl Warren Hall) at the bottom of Rack F10, `tdrive` in slots 3-4 and `zdrive` in slots 5-6. They are connected by LAN 1 to port 29 of the Gallant lab switch in rack F11. Tdrive is connected to LAN1 port 1 and 2 on the lower switch
 
 To physically access it, you need to get to the 3rd floor of the colo which is restricted access. You need to call them to let you up. There is a phone on the wall of the first floor; dial the last 5 digits of the phone number posted by the phone, state your business, and someone will answer and let you up. If its your first time, you may need to have them add you to their system when you get there.
 
