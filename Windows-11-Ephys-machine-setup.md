@@ -1,0 +1,31 @@
+## TODO Put in machine specs here
+
+## Python setup (following this [guide](https://realpython.com/python-coding-setup-windows/#installing-windows-terminal))
+
+Installed choco as a package manager
+
+`iwr -useb community.chocolatey.org/install.ps1 | iex`
+
+powershell tip: to see all current local variables go to 
+`cd ENV:`
+
+to check what paths are present in an environment go to:
+`(cat ENV:Path) -Split ";"`
+
+Set permenant variables like so:
+
+`[Environment]::SetEnvironmentVariable("TEST", "VALUE", "User")`
+
+or temporary viarbles like so:
+
+`$ENV:TEST = "VALUE"`
+
+We are using `pyenv` to handle environments. To switch python versions simply use:
+```
+PS> pyenv global 3.10.5
+PS> python -V
+Python 3.10.5
+PS> pyenv global 3.9.12
+PS> python -V
+Python 3.9.12
+```
