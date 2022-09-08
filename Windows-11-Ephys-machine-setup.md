@@ -29,3 +29,18 @@ PS> pyenv global 3.9.12
 PS> python -V
 Python 3.9.12
 ```
+
+
+Added powershell command to activate environment
+```
+function envactivate ($envname) {
+	echo $envname
+	Push-Location
+	Set-Location $Env:ENVDIR
+	& $envname\Scripts\activate
+	Pop-Location
+}
+```
+
+Now environments (made in $ENVDIR, or C:\Users\theunissen\Code\pyenv\) can be activated by
+`envactivate $envname`
