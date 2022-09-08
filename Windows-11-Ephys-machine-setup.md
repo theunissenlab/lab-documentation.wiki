@@ -44,3 +44,8 @@ function envactivate ($envname) {
 
 Now environments (made in $ENVDIR, or C:\Users\theunissen\Code\pyenv\) can be activated by
 `envactivate $envname`
+
+
+## Getting everything running
+
+First I installed NidaqMX from [Here](https://www.ni.com/en-us/support/downloads/drivers/download/packaged.ni-daqmx.460239.html)
