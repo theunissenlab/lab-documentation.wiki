@@ -49,3 +49,7 @@ Now environments (made in $ENVDIR, or C:\Users\theunissen\Code\pyenv\) can be ac
 ## Getting everything running
 
 First I installed NidaqMX from [Here](https://www.ni.com/en-us/support/downloads/drivers/download/packaged.ni-daqmx.460239.html)
+
+had to install numpy,nidaqmx python, pyyamp
+
+**NOTE nidaqmx is not the package our implementation of pyoperant uses... we use [pylibnidaqmx](https://github.com/pearu/pylibnidaqmx)**
