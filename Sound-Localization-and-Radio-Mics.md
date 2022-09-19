@@ -1,3 +1,5 @@
+This is for Room 1(?) in Building 5(?) at the Field Station:
+
 Ground truth for recordings- X is small diameter of room, y is long length, z is height.
 Point 0 is the tip of the antenna in the center of the room. 
 Points 1,2,3,4 are starting on the left wall (as you look into the room) and going around clockwise.
