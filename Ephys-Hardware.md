@@ -47,6 +47,10 @@ The current version of the VS circuit board uses two separate 12V battery packs 
 ### [NI DAQ](http://www.ni.com/pdf/manuals/374461b.pdf)
 The National Instruments data acquisition card and shielded breakout board are used mainly to handle audio playback operations: structured auditory stimulae which incites neural activity in the birds.  The NI DAQ needs to interface with the Intan board to precisely timestamp audio stimulae with neural activity.
 
+### [NI DAQ Pinout](https://www.ni.com/docs/en-US/bundle/pcie-6321-feature/page/pinout.html)
+### [NI SCB-68A Pinout when using 6321](https://www.ni.com/docs/en-US/bundle/ni-62xx-63xx-scb-68a-labels/resource/371805b.pdf)
+
+
 ## Polymer probe collaboration
 
 The Frank lab is developing flexible polymer arrays.
