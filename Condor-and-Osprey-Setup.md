@@ -39,3 +39,13 @@ Setup Notes (condor and osprey):
 
 **TODOS**
 - get python environments set up, and luigi
+
+## Logan python environment setup
+
+1. First install vscode: `sudo snap install code --classic`
+2. [Install Conda](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html)
+3. Setup github `gh auth login` and add in auth token from github
+4. installing theunissenlab packages: *note had to install hdbscan via conda* `gdrive_python  load_intan_rhd_format  python-neo  solid-garbanzo  soundsep2  soundsig`
+5. cloned songephys and installed requirements.txt * had to apt-get install build-essentials*
+6.  add `/home/lthomas/Code/songephys/bin` to my PATH in my bashrc
+7. 
