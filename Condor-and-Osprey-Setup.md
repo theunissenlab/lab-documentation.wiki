@@ -51,3 +51,20 @@ Setup Notes (condor and osprey):
 
 ## Luigi Setup
 For now, the luigi scheduler is running on a screen on condor
+
+## Emu setup
+Emu is setup the same as condor and osprey, except has `minicom` installed via:
+
+`sudo apt install minicom`
+
+## Switch setup (on Emu)
+
+The switch, is a cisco 24 port switch, in LKS hallway. To access the switch, on EMU, first find the TTY port via:
+
+`sudo dmesg | grep tty`
+
+This should show you the serial location, for the front USB port, it is `ttyUSB0`
+
+Then, create the minicom config file:
+
+`sudo minicom -s`
