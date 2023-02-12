@@ -68,6 +68,8 @@ then copy both `finch.key` and `finch.crt` to `/etc/openvpn/`
 
 Edit `/etc/openvpn/server.conf` to reflect edits made in zebra's
 
+Then Need to allow port 1192 through the firewall, and make sure that the ip tunnel is set up. need to confirm openvpn ip
+
 https://blog.ssdnodes.com/blog/tutorial-installing-openvpn-on-ubuntu-16-04/
 and
 https://blog.opstree.com/2021/08/17/openvpn-a-custom-iptables-journey/#:~:text=Iptables%20works%20along%20with%20OpenVPN,specific%20rules%20applied%20for%20OpenVPN.
