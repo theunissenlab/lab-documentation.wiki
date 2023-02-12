@@ -57,14 +57,36 @@ Emu is setup the same as condor and osprey, except has `minicom` installed via:
 
 `sudo apt install minicom`
 
-## Switch setup (on Emu)
+## Setting Up OpenVpn Server on finch
 
-The switch, is a cisco 24 port switch, in LKS hallway. To access the switch, on EMU, first find the TTY port via:
+Following instructions from H[Here](https://blog.ssdnodes.com/blog/tutorial-installing-openvpn-on-ubuntu-16-04/)
+`sudo apt install openvpn easy-rsa`
 
-`sudo dmesg | grep tty`
+```
+$ make-cadir ~/openvpn-ca
+$ cd ~/openvpn-ca
+```
 
-This should show you the serial location, for the front USB port, it is `ttyUSB0`
+Then change these lines in `openvpn-ca/vars`
 
-Then, create the minicom config file:
+```
+# These are the default values for fields
+# which will be placed in the certificate.
+# Don't leave any of these fields blank.
+export KEY_COUNTRY="US"
+export KEY_PROVINCE="CA"
+export KEY_CITY="Berkeley"
+export KEY_ORG="UC Berkeley"
+export KEY_EMAIL="theunissen@berkeley.edu"
+export KEY_OU="Theunissen Lab"
+```
 
-`sudo minicom -s`
+Then source vars, and clean up environment and build the CA
+
+```
+source vars
+./clean-all
+./build-ca
+```
+
+
