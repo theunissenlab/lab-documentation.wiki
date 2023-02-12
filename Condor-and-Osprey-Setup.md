@@ -59,34 +59,19 @@ Emu is setup the same as condor and osprey, except has `minicom` installed via:
 
 ## Setting Up OpenVpn Server on finch
 
-Following instructions from H[Here](https://blog.ssdnodes.com/blog/tutorial-installing-openvpn-on-ubuntu-16-04/)
-`sudo apt install openvpn easy-rsa`
+First copy over `easy-rsa` dir from zebra
 
-```
-$ make-cadir ~/openvpn-ca
-$ cd ~/openvpn-ca
-```
+Generate new server key for finch
+`./easyrsa build-server-full finch nopass`
 
-Then change these lines in `openvpn-ca/vars`
+then copy both `finch.key` and `finch.crt` to `/etc/openvpn/`
 
-```
-# These are the default values for fields
-# which will be placed in the certificate.
-# Don't leave any of these fields blank.
-export KEY_COUNTRY="US"
-export KEY_PROVINCE="CA"
-export KEY_CITY="Berkeley"
-export KEY_ORG="UC Berkeley"
-export KEY_EMAIL="theunissen@berkeley.edu"
-export KEY_OU="Theunissen Lab"
-```
+Edit `/etc/openvpn/server.conf` to reflect edits made in zebra's
 
-Then source vars, and clean up environment and build the CA
-
-```
-source vars
-./clean-all
-./build-ca
-```
+https://blog.ssdnodes.com/blog/tutorial-installing-openvpn-on-ubuntu-16-04/
+and
+https://blog.opstree.com/2021/08/17/openvpn-a-custom-iptables-journey/#:~:text=Iptables%20works%20along%20with%20OpenVPN,specific%20rules%20applied%20for%20OpenVPN.
+and 
+https://community.openvpn.net/openvpn/wiki/EasyRSA3-OpenVPN-Howto
 
 
