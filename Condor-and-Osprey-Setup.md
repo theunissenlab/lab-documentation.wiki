@@ -81,4 +81,30 @@ https://community.openvpn.net/openvpn/wiki/EasyRSA3-OpenVPN-Howto
 
 `sudo apt install slapd`
 set ldap password to `fff`
+`sudo apt install ldapscripts`
+
+Migrating LDAP server from zebra to finch
+
+
+ON ZEBRA: make backups of config, and database:
+```
+sudo slapcat -n 0 -l config_backup_230213.ldif
+sudo slapcat -n 1 -l data_backup_230213.ldif
+```
+
+move those over to finch
+`rsync *230213.ldif finch:/home/ubuntu/zebra_ldap_230213`
+
+ON FINCH:
+
+stop LDAP `sudo systemctl stop slapd`
+
+backup clean slap.d `sudo mv /etc/ldap/{slapd.d,slapd.d-backup-after-fresh-install}`
+
+load backup config db 
+
+TODO: Look into `/etc/nsswitch.conf`
+and restart ldap
+
+ 
 
