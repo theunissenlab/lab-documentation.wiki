@@ -77,3 +77,8 @@ and
 https://community.openvpn.net/openvpn/wiki/EasyRSA3-OpenVPN-Howto
 
 
+# Now installing slapd on finch
+
+`sudo apt install slapd`
+set ldap password to `fff`
+
