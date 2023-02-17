@@ -103,8 +103,16 @@ backup clean slap.d `sudo mv /etc/ldap/{slapd.d,slapd.d-backup-after-fresh-insta
 
 load backup config db 
 
-TODO: Look into `/etc/nsswitch.conf`
-and restart ldap
+added LDAP to reflect zebra in `/etc/nsswitch.conf`
 
- 
+editing pam.d/common-* to reflect zebra
 
+```
+# here are the per-package modules (the "Primary" block)
+auth    [success=2 default=ignore]      pam_unix.so nullok_secure
+auth    [success=1 default=ignore]      pam_ldap.so use_first_pass
+```
+
+what worked for ldap:
+`sudo apt-get install libpam-ldapd`
+and configuring for `ldap://localhost`
