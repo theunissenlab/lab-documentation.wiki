@@ -116,3 +116,13 @@ auth    [success=1 default=ignore]      pam_ldap.so use_first_pass
 what worked for ldap:
 `sudo apt-get install libpam-ldapd`
 and configuring for `ldap://localhost`
+
+
+
+## Finch debugging
+
+IT told us we had a trojan on finch. to check this I disabled login by non root users and disabled non-password logins
+
+To disable non root logins I removed user write on `/auto` so that `autofs` cannot mount fhome etc. This disables ssh logins to non root users. ubuntu will still be able to be accessed via ssh keys
+
+I changed `/etc/ssh/sshd_conf` to be the same as zebras, namely disabling non-password logins
