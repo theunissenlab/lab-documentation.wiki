@@ -53,3 +53,20 @@ First I installed NidaqMX from [Here](https://www.ni.com/en-us/support/downloads
 had to install numpy,nidaqmx python, pyyamp
 
 **NOTE nidaqmx is not the package our implementation of pyoperant uses... we use [pylibnidaqmx](https://github.com/pearu/pylibnidaqmx)**
+
+
+
+## Starting Operant Ephys Experiment
+
+To start an operant ephys experiment. First set up the experiment folder
+
+```
+OperantEphys/
+---ExperimentName
+------Configs/*.yaml
+------Stimuli/<Folders>/*.wav
+```
+
+Once this is set up, edit the yaml config file to point to the correct experiment path and stim folders
+
+in `local_chronic.py` point to the correct config file, and run.
