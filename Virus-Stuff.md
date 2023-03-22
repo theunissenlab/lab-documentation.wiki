@@ -1,19 +1,23 @@
 Spreadsheet of our viruses and tracers: https://docs.google.com/spreadsheets/d/1IoHLA1Vx5mFDU2Qdr84U-NRE-BnXGhTsIZTp1CRBKiQ/edit?usp=sharing
+This same spreadsheet is where we keep records of training for our BUA.
 
-We only work with AAVs without dangerous transgenes, they are considered harmless and thus are BSL 1. This designation could change in the future, let's hope it doesn't. In general we autoclave our virus waste, but see clean-up procedures below.
+We almost only work with AAVs without dangerous transgenes, they are considered harmless and thus are BSL 1. We are approved to use Cav-2, which is BSL2. Thus our lab is certified as BSL2, which is why we have a BUA. 
 
-We still have to have a Biosafety Use Authorization for working with AAVs, but we're basically at the lowest risk. We do have annual inspections (I think). Chips is the lady to talk to, she is very nice. https://ehs.berkeley.edu/biosafety/how-do-i-get-or-renew-bua
+We do have annual inspections. Chips (Annika as of 2023) is the lady to talk to, she is very nice. https://ehs.berkeley.edu/biosafety/how-do-i-get-or-renew-bua
 
 Everyone working with viruses needs to be sure to take EHS 201: Biosafety in Laboratories. Go to https://jwas.ehs.berkeley.edu/lmsi, then search for "biosafety".
 
-Everyone also needs to be trained by the PI in our particular protocols. This involves being given a really stellar PPT [here](https://drive.google.com/drive/u/2/folders/1BTrVXOCxXehz4T-OQ-g6v1sVmpykdvKt)
+Everyone also needs to be trained by the PI in our particular protocols. This involves being given a really stellar PPT [here](https://drive.google.com/drive/u/2/folders/1BTrVXOCxXehz4T-OQ-g6v1sVmpykdvKt).
+
+You also need to read our BUA, [here](https://drive.google.com/drive/folders/1uzRScLFdDtVzqW9pWvBE30RClHjyIo2i?usp=share_link).
 
 More information on BUA inspections is available on the inspections page ([here](https://github.com/theunissenlab/lab-documentation/wiki/Inspections))
 
 ## Clean-up Procedures
-We have a sharps container dedicated to our AAV work. When it is full, or at least yearly, it should be autoclaved and disposed of. **You can use any sharps container that has a biohazard sticker, including the ones in the surgical suites.** 
+We have a sharps container dedicated to our AAV work. When it is full, or 30 days after it was first started, it should be disposed of. **You can use any sharps container that has a biohazard sticker, including the ones in the surgical suites.** 
 
-Pretty much any waste generated during a surgery involving AAV needs to get autoclaved. This includes gloves and other PPE. We can't use the trashcans in the surgical room for this since they are trash only- thus we bring our own trash can in. This trash is then placed in the biohazard bags in the cold room (code 123456) where they will be autoclaved by staff. This trash can be either a red biohazard bag (in which case the trash can **must** have a lid) or a white autoclaveable bag (in which case the trash can does **not** have to have a lid). It's kind of a weird policy.
+Pretty much any waste generated during a surgery involving AAV needs to go into biohazard. This includes gloves and other PPE. This trash is then placed in the biohazard bags in the cold room (code 123456) where they will be autoclaved by staff. This trash can be either a red biohazard bag (in which case the trash can **must** have a lid) or a white autoclaveable bag (in which case the trash can does **not** have to have a lid). It's kind of a weird policy.
+
 
 If you generate waste that's not supposed to go into the sharps container but is small (like an eppendorf tube) you can either take it directly to the cold room biohazard bag or you can store it as "accumulation" in a white bag until you want to take it upstairs. "Accumulation" is when something isn't quite trash- this is straight from Chips, our BUA officer.
 
