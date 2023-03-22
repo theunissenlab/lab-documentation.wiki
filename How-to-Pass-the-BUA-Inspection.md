@@ -2,4 +2,4 @@
 
 2) Make sure no biohazard waste has been accumulating for more than 30 days. Take all biohazard waste to the cold room in either LKS or NAF.
 
-3) Make sure all users have seen the ppt and read the BUA, and are listed on the training tab of the virus google doc. See the virus knowledge page .
+3) Make sure all users have seen the ppt and read the BUA, and are listed on the training tab of the virus google doc. See the virus knowledge page [here](https://github.com/theunissenlab/lab-documentation/wiki/Virus-Stuff).
