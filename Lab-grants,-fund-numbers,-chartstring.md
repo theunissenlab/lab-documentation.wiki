@@ -45,9 +45,9 @@ Funds can be used for different purposes which is coded under this number. We on
 ## Shipping Address
 
 ```
-Attn: Kevin Yu (Theunissen Lab)
+Attn: William Wood (Theunissen Lab)
 188 Li Ka Shing Center
-Rm 275 Theunissen Lab
+Rm 285 Theunissen Lab
 Berkeley, CA 94720
 United States
 ```
