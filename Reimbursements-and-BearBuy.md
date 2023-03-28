@@ -19,9 +19,7 @@ For travel, you will need to enter daily expenses as well as airfare and ground 
 To connect to BearBuy you must be on a campus computer or connect to the *campus VPN* (for some reason it doesn't work if you are only connected to the lab VPN). For instructions on connecting to the *campus VPN*, go to [https://www.lib.berkeley.edu/using-the-libraries/vpn](https://www.lib.berkeley.edu/using-the-libraries/vpn). I find that BearBuy often goes down for maintenance, usually on weekends, so if you can't connect sometimes you can just try again later / the next day.
 
 1. To purchase directly off of [BearBuy](http://blu.berkeley.edu/), go to the website and select a supplier from the main page (e.g. Amazon Business, Fisher Scientific, etc). They will usually open a pop-out (it might get blocked by the browser, so you might need to manually let it through).
-
-    - If the vendor isn't one of the little window options you need to use 'non-catalog items'. If you have to use this option, you should probably buy it through the Barker Storeroom instead. But if you can't, then see the [non-catalog items](https://github.com/theunissenlab/lab-documentation/wiki/Reimbursements-and-BearBuy#5-non-catalog-item-purchases) at the bottom of this page.
-
+    -- If the vendor isn't one of the little window options you need to use 'non-catalog items'. If you have to use this option, you should probably buy it through the Barker Storeroom instead. But if you can't, then see the [non-catalog items](https://github.com/theunissenlab/lab-documentation/wiki/Reimbursements-and-BearBuy#5-non-catalog-item-purchases) at the bottom of this page.
 
 1. Add items to your cart - when you check out on the external site, they will be added to your cart in BearBuy. Repeat this for each supplier you want to order from.
 
