@@ -1,8 +1,8 @@
 When you need to buy lab equipment, there are a few ways to go about it. ([If you are ordering drugs, do it through OLAC/vet staff](OLAC-Services#ordering-drugs)).
 
-1. [Buy it with your own money and get reimbursed (get thing faster but its more annoying)](Reimbursements)
+1. [Buy it with your own money and get reimbursed (get thing faster but it's more annoying)](Reimbursements)
 
-2. [Buy directly off BearBuy supplier (get thing slower but easier)]()
+2. [Buy directly off BearBuy supplier (get thing slower and with hassle (excepting Amazon purchases) but cheaper)]()
 
 3. [Buy from Barker storeroom (get thing faster than BearBuy, easy, but more expensive)]()
 
@@ -19,6 +19,10 @@ For travel, you will need to enter daily expenses as well as airfare and ground 
 To connect to BearBuy you must be on a campus computer or connect to the *campus VPN* (for some reason it doesn't work if you are only connected to the lab VPN). For instructions on connecting to the *campus VPN*, go to [https://www.lib.berkeley.edu/using-the-libraries/vpn](https://www.lib.berkeley.edu/using-the-libraries/vpn). I find that BearBuy often goes down for maintenance, usually on weekends, so if you can't connect sometimes you can just try again later / the next day.
 
 1. To purchase directly off of [BearBuy](http://blu.berkeley.edu/), go to the website and select a supplier from the main page (e.g. Amazon Business, Fisher Scientific, etc). They will usually open a pop-out (it might get blocked by the browser, so you might need to manually let it through).
+
+  - If the vendor isn't one of the little window options you need to use 'non-catalog items'. If you have to use this option, you should probably buy it through the Barker Storeroom instead. But if you can't, then see the 'non-catalog items' section at the bottom of this page.
+
+
 Add items to your cart - when you check out on the external site, they will be added to your cart in BearBuy. Repeat this for each supplier you want to order from.
 
 1. Once your cart is finished, click the "View Cart Details" button.
@@ -34,9 +38,9 @@ Add items to your cart - when you check out on the external site, they will be a
 4. Go to Final Review (near the top) and make sure "Ship To" is filled in. If not, the address to put for our lab is
 
 ```
-Attn: Kevin Yu (Theunissen Lab)
+Attn: William Wood (Theunissen Lab)
 188 Li Ka Shing Center
-Rm 275 Theunissen Lab
+Rm 285 Theunissen Lab
 Berkeley, CA 94720
 United States
 ```
@@ -58,3 +62,15 @@ They can also order things for you. Its generally faster than BearBuy (and easie
 1. Compressed air for surgeries, same as oxygen. Item details: Praxair AIMK medical air, K-size
 
 1. 
+
+## 5 Non-Catalog Item Purchases
+
+1. If you need to buy something from a particular supplier (ie, not Amazon or whatever), and it's too expensive to buy through Barker, then you will need to use the Non-Catalog Item form of BearBuy. 
+
+1. Select 'Non-Catalog Item' from the shopping home page.
+
+1. Select the vendor from the drop-down list of approved vendors in the non-catalog items page.
+
+1. If the vendor isn't an approved vendor (not in the drop-down), then select BluCard Tracking. This is essentially a credit card. Try to fill out the form as well as you can, including links to the external site, because the purchasers hate it when you go this route. Keep your fingers crossed and check back often.
+
+1. If BearBuy refuses to place the order via BluCard Tracking and the supplier isn't an approved vendor then you are basically hosed. You can ask someone else in the lab to try a new order and maybe a different purchaser will let it go through. Or just give up.
