@@ -5,7 +5,7 @@ If you’ve experienced sexual violence, sexual assault, sexual harassment, dati
  - https://sexualviolence.universityofcalifornia.edu/
  - [PATH to Care Center- care.berkeley.edu](https://care.berkeley.edu/)
 
-If you've experienced discrimination in the work place, you may start here:
+If you've experienced discrimination in the work place, you may start with the Title IX (9) office:
  -[Title IX](https://compliance.berkeley.edu/laws-regulations/title-ix)
 
 For a neutral third party who can also give confidential advice:
