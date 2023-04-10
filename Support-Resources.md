@@ -1,17 +1,17 @@
 
--- If you’ve experienced sexual violence, sexual assault, sexual harassment, dating/domestic violence or stalking, then confidential support and guidance is available to you:
+If you’ve experienced sexual violence, sexual assault, sexual harassment, dating/domestic violence or stalking, then confidential support and guidance is available to you:
  - confidential support number for students: (510) 642-1988
  - confidential support number for staff and faculty: (510) 643-7754
  - https://sexualviolence.universityofcalifornia.edu/
  - [PATH to Care Center- care.berkeley.edu](https://care.berkeley.edu/)
 
-- Discrimination:
+Discrimination:
  -[Title IX](https://compliance.berkeley.edu/laws-regulations/title-ix)
 
-- Neutral third party, also confidential phone line:
+Neutral third party, also confidential phone line:
  - [Staff Ombuds Office](https://staffombuds.berkeley.edu/home) phone best: (510) 642-7823
 
-- Other Resources
+Other Resources
 - [Campus Resources & Student Support Services](https://math.berkeley.edu/campus-resources-student-support-services)
 - [Center for Student Conduct](https://live-wp-sa-conduct-1.pantheonsite.io/)
 - [Academic Personnel Office](https://apo.berkeley.edu/)
