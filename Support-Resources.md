@@ -21,4 +21,4 @@ Other Resources:
 - [Academic Personnel Office](https://apo.berkeley.edu/)
 - [Employee & Labor Relations (ELR)](https://hr.berkeley.edu/employee-labor-relations)
 - [Faculty/Staff Employee Assistance](https://uhs.berkeley.edu/bewellatwork/employee-assistance)
-- UC Whistleblower hotline 
+- UC Whistleblower hotline(https://www.ucop.edu/uc-whistleblower/)
