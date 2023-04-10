@@ -5,13 +5,13 @@ If you’ve experienced sexual violence, sexual assault, sexual harassment, dati
  - https://sexualviolence.universityofcalifornia.edu/
  - [PATH to Care Center- care.berkeley.edu](https://care.berkeley.edu/)
 
-Discrimination:
+If you've experienced discrimination in the work place, you may start here:
  -[Title IX](https://compliance.berkeley.edu/laws-regulations/title-ix)
 
-Neutral third party, also confidential phone line:
+For a neutral third party who can also give confidential advice:
  - [Staff Ombuds Office](https://staffombuds.berkeley.edu/home) phone best: (510) 642-7823
 
-Other Resources
+Other Resources:
 - [Campus Resources & Student Support Services](https://math.berkeley.edu/campus-resources-student-support-services)
 - [Center for Student Conduct](https://live-wp-sa-conduct-1.pantheonsite.io/)
 - [Academic Personnel Office](https://apo.berkeley.edu/)
