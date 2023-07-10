@@ -59,8 +59,9 @@ If `/auto/fhome` is still not visible, see if you can locate the `activate-netlo
 If none of the above worked (or you didn't find the `actiavte-netlogin.sh` script), you can manually run the commands to mount the remote drives. If they don't exist already, you might need to `mkdir /auto/zdrive`, `mkdir /auto/tdrive`, and `mkdir /auto/fhome` before running these commands:
 
 ```shell
-sudo mount -t nfs zdrive:/volume1/zdrive /auto/zdrive
-sudo mount -t nfs tdrive:/mnt/NAS/tdrive/tdrive /auto/tdrive
+sudo mount -t nfs zdrive:/volume1/zdrive /auto/zdrive 
+sudo mount -t nfs tdrive:/mnt/NAS/tdrive/tdrive /auto/tdrive 
+sudo mkdir /auto/zdrive /auto/tdrive /auto/fhome (if drive, tdrive and fhome does not exist)
 sudo mount -t nfs nashome:/raid/data/_NAS_NFS_Exports_/homes/fethome /auto/fhome
 ```
 
