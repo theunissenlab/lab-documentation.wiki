@@ -6,7 +6,7 @@
 
 1. Get added to [Slack](https://theunissenlab.slack.com). Ask Bill or Logan or Lily. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
 
-1. Request 24/7 [key card access to LKS](https://docs.google.com/forms/d/e/1FAIpQLSeV4GyMmoF7ZSmxp77fe0nuHs0s69BLzwOAjrnulFwrDPOlNg/viewform). Ask for access to **Room 285**, **basement**, and **floors 2 and 3** (for lab meetings). Fill out the form, have Bill or Frederic sign it, and bring it to the first floor to the building manager (Tim).
+1. Request 24/7 [key card access to LKS](https://docs.google.com/forms/d/e/1FAIpQLSeV4GyMmoF7ZSmxp77fe0nuHs0s69BLzwOAjrnulFwrDPOlNg/viewform). Ask for access to **Room 285** and **floors 2 and 3** (for lab meetings). Fill out the form, have Bill or Frederic sign it, and bring it to the first floor to the building manager (Tim).
 
 1. Get a user account and password on the lab network. Get someone with zebra access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] for your own convenience if you want to connect from home.
 
