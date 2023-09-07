@@ -1,6 +1,6 @@
 # Things to do to get set up in the lab
 
-1. Create a GitHub account if you don't have one and get added to the [lab github](https://github.com/theunissenlab) by a current member. If you're reading this you probably already have access.
+1. Create a GitHub account if you don't have one and get added to the [lab github](https://github.com/theunissenlab) by a current member. 
 
 1. Bookmark this wiki: [https://github.com/theunissenlab/lab-documentation/wiki](https://github.com/theunissenlab/lab-documentation/wiki)
 
@@ -14,9 +14,7 @@
 
 1. Ask Frederic to get added to lab email list.
 
-1. Other lab related documentation can be found in [[google drive|Google-Drive]]. You'll probably need to be given access to these as well.
-
-1. You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Most of these are available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4) The requirements change over time, so you'll have to see what seems necessary. It might include:
+1. You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Most of these are available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4).  The requirements change over time and you've probably already taken many of them, so you'll have to see what seems necessary. Ask the other URAPS first to see if anyone has figured out what is currently required. It might include:
 
     -Lab Safety Fundamentals
 
