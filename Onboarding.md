@@ -1,18 +1,14 @@
 # Things to do to get set up in the lab
 
-1. Create a GitHub account if you don't have one and get added to the [lab github](https://github.com/theunissenlab) by a current member. 
+1. Create a GitHub account if you don't have one and get added to the [lab github](https://github.com/theunissenlab) by a current member (may not be necessary any more for everyone). 
 
 1. Bookmark this wiki: [https://github.com/theunissenlab/lab-documentation/wiki](https://github.com/theunissenlab/lab-documentation/wiki)
 
-1. Get added to [Slack](https://theunissenlab.slack.com). Ask Bill or Kevin or Lily. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
+1. Get added to [Slack](https://theunissenlab.slack.com). Ask Bill or Logan or Lily. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
 
-1. Request [key card access to LKS](https://docs.google.com/forms/d/e/1FAIpQLSeV4GyMmoF7ZSmxp77fe0nuHs0s69BLzwOAjrnulFwrDPOlNg/viewform). Ask for access to **Room 265** (bays 19 and 20), **basement**, and **floors 2 and 3** (for lab meetings). Fill out the form, have Bill or Frederic sign it, and bring it to the first floor to the building manager (Kris).
+1. Request 24/7 [key card access to LKS](https://docs.google.com/forms/d/e/1FAIpQLSeV4GyMmoF7ZSmxp77fe0nuHs0s69BLzwOAjrnulFwrDPOlNg/viewform). Ask for access to **Room 285**, **basement**, and **floors 2 and 3** (for lab meetings). Fill out the form, have Bill or Frederic sign it, and bring it to the first floor to the building manager (Tim).
 
 1. Get a user account and password on the lab network. Get someone with zebra access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] for your own convenience if you want to connect from home.
-
-1. Ask Frederic or Bill for access to the [lab's Google calendar](https://github.com/theunissenlab/lab-documentation/wiki/Calendars).
-
-1. Ask Frederic to get added to lab email list.
 
 1. You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Most of these are available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4).  The requirements change over time and you've probably already taken many of them, so you'll have to see what seems necessary. Ask the other URAPS first to see if anyone has figured out what is currently required. It might include:
 
@@ -37,10 +33,12 @@ This step includes:
     - You are required to participate in the Animal Occupational Health and Safety Program via the on-line Occupational Health Surveillance System (OHSS, https://ehs.ucop.edu/ohss.  See the Occupational Health website (http://www.acuc.berkeley.edu/occupationalhealth.html) for more information, including instructions on how to complete this requirement.
     - You will need to take a NAF orientation as well, and you will also need to give an emergency phone number for the lab's Animal Use Protocol. https://docs.google.com/forms/d/e/1FAIpQLSfuFovYjm4chAVnB2b_5dy0yPi6AQYrY_Xq767-wfkB8SZQqQ/viewform
 
-1. Get a lab coat (PPE). This involves logging in to LHAT and taking a short online course, instructions here: (https://ehs.berkeley.edu/ppe/how-do-i-get-my-lab-coat-safety-glasses-or-splash-goggles)
+1. Get a lab coat (PPE). This involves logging in to LHAT and taking a short online course, instructions here: (https://ehs.berkeley.edu/ppe/how-do-i-get-my-lab-coat-safety-glasses-or-splash-goggles). Not everyone gets a lab coat and it's not totally transparent why, but you need to at least start the process.
 
 1. Read and sign the Chemical Hygiene Safety Plan (located just to the left of the door in room 123D).
 
 1. We may also need to take compressed gas safety courses but it's not yet clear (as of 04/21)- [EHS 111 Compressed Gas Safety](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20111) and [EHS 112 Pressure Safety Awareness](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20112).
 
 1. Someone will need to make you a risk assessment, which happens at ehs.ucop.edu
+
+1. Finally we have to formally resubmit our AUP (animal use protocol) and have it approved before you are officially cleared to work with animals.
