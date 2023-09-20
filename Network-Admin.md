@@ -49,7 +49,7 @@ New users are added by modifying the ldap entries on our ldap server _finch_ as 
 
    This sets the correct path for the user's home directory, remember to replace `NEWUSER` with the username set in step 2.
 
-<s>3. **Take note of the user's uid and gid**
+<p><s>3. **Take note of the user's uid and gid**
 
    In the output of the previous step, find the `uid` and `gid` numbers (the uid should be unique to the user, and the gid is 702 for theunissen). These will be used in the next step.
 
@@ -65,7 +65,7 @@ New users are added by modifying the ldap entries on our ldap server _finch_ as 
 
    `chown UID NEWUSER` (uid is a number you got from ldap in 3 above)
 
-   `chgrp GID NEWUSER` (gid is a number you got from ldap in 3 above - probably 702) </s>
+   `chgrp GID NEWUSER` (gid is a number you got from ldap in 3 above - probably 702) </s></p>
 
 5. **Set the user's password**
 
