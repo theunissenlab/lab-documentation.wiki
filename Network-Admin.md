@@ -26,11 +26,11 @@ The following sections are instructions for managing computer and network issues
 
 ## 1 Adding a new user account
 
-New users are added by modifying the ldap entries on our ldap server _zebra_ as ubuntu (super user).
+New users are added by modifying the ldap entries on our ldap server _finch_ as ubuntu (super user).
 
-1. **Connect to zebra**
+1. **Connect to finch**
 
-   `ssh zebra -l ubuntu`
+   `ssh ubuntu@finch`
 
 2. **Create the user account**
 
@@ -44,12 +44,12 @@ New users are added by modifying the ldap entries on our ldap server _zebra_ as 
    sudo ldapmodifyuser newuser
        changetype: modify
        replace: homeDirectory
-       homeDirectory: /auto/fhome/NEWUSER
+       homeDirectory: /auto/zdrive/NEWUSER
    ```
 
    This sets the correct path for the user's home directory, remember to replace `NEWUSER` with the username set in step 2.
 
-3. **Take note of the user's uid and gid**
+<s>3. **Take note of the user's uid and gid**
 
    In the output of the previous step, find the `uid` and `gid` numbers (the uid should be unique to the user, and the gid is 702 for theunissen). These will be used in the next step.
 
@@ -65,13 +65,18 @@ New users are added by modifying the ldap entries on our ldap server _zebra_ as 
 
    `chown UID NEWUSER` (uid is a number you got from ldap in 3 above)
 
-   `chgrp GID NEWUSER` (gid is a number you got from ldap in 3 above - probably 702)
+   `chgrp GID NEWUSER` (gid is a number you got from ldap in 3 above - probably 702) </s>
 
 5. **Set the user's password**
 
-   Logout from _nashome_ and log in as ubuntu user on _zebra_. Run the command and create a new password.
+   <s>Logout from _nashome_ and </s> log in as ubuntu user on _finch_. Run the command and create a new password.
 
    `sudo ldapsetpasswd newuser`
+
+6. **Make the user's directory on zdrive**
+   `cd /auto/zdrive`
+   `sudo mkdir USERNAME`
+   `sudo chown USERNAME:theunissen USERNAME`
 
 6. Login from one of the desktops to see if it all works.  You will also want to check that .bashrc file from one of the older users (e.g. /auto/fhome/fet/.bashrc) and take what you like from there and edit to make it your own.
 
