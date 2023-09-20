@@ -49,38 +49,21 @@ New users are added by modifying the ldap entries on our ldap server _finch_ as 
 
    This sets the correct path for the user's home directory, remember to replace `NEWUSER` with the username set in step 2.
 
-<p><s>3. **Take note of the user's uid and gid**
 
-   In the output of the previous step, find the `uid` and `gid` numbers (the uid should be unique to the user, and the gid is 702 for theunissen). These will be used in the next step.
+3. **Set the user's password**
 
-4. **Create the new user's home directory in nashome**
-
-   Login into _nashome_ as root to make the new home directory and change its owner and group. Remember to replace `NEWUSER` with the new username.
-
-   `ssh root@nashome` (password is fff)
-
-   `cd /raid/data/_NAS_NFS_Exports_/homes/fethome`
-
-   `mkdir NEWUSER`
-
-   `chown UID NEWUSER` (uid is a number you got from ldap in 3 above)
-
-   `chgrp GID NEWUSER` (gid is a number you got from ldap in 3 above - probably 702) </s></p>
-
-5. **Set the user's password**
-
-   <s>Logout from _nashome_ and </s> log in as ubuntu user on _finch_. Run the command and create a new password.
+   Still as ubuntu user on _finch_,  run the command and create a new password.
 
    `sudo ldapsetpasswd newuser`
 
-6. **Make the user's directory on zdrive**
+4. **Make the user's directory on zdrive**
    `cd /auto/zdrive`
    `sudo mkdir USERNAME`
    `sudo chown USERNAME:theunissen USERNAME`
 
-6. Login from one of the desktops to see if it all works.  You will also want to check that .bashrc file from one of the older users (e.g. /auto/fhome/fet/.bashrc) and take what you like from there and edit to make it your own.
+5. Login from one of the desktops to see if it all works.  You will also want to check that .bashrc file from one of the older users (e.g. /auto/fhome/fet/.bashrc) and take what you like from there and edit to make it your own.
 
-7. If this user would like to use the compute node on *condor* or *osprey* then set up user accounts on those machines, with the same 
+6. If this user would like to use the compute node on *condor* or *osprey* then set up user accounts on those machines, with the same 
 
 ## 2 Setting up a user's VPN credentials
 
