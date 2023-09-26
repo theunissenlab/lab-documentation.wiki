@@ -31,7 +31,7 @@
 This step includes: 
     - An [online safety course](https://jwas.ehs.berkeley.edu/lmsi/?searchText=ehs%20205) (EHS 205) 
     - Another online [course thing (working with the IACUC)](https://acuc.berkeley.edu/citi_guide.pdf). (CITI training) 
-    - You are required to participate in the Animal Occupational Health and Safety Program via the on-line Occupational Health Surveillance System (OHSS, https://ehs.ucop.edu/ohss.  See the Occupational Health website (http://www.acuc.berkeley.edu/occupationalhealth.html) for more information, including instructions on how to complete this requirement.
+    - You are required to participate in the Animal Occupational Health and Safety Program via the on-line Occupational Health Surveillance System (OHSS, https://ehs.ucop.edu/ohss. Someone will need to make you a health assessment at that site).  See the Occupational Health website (http://www.acuc.berkeley.edu/occupationalhealth.html) for more information, including instructions on how to complete this requirement.
     - You will need to take a NAF orientation as well, and you will also need to give an emergency phone number for the lab's Animal Use Protocol. https://docs.google.com/forms/d/e/1FAIpQLSfuFovYjm4chAVnB2b_5dy0yPi6AQYrY_Xq767-wfkB8SZQqQ/viewform
     - Once you have taken the NAF orientation you can request key card access to NAF. You will want to request access to both the main door and the door between LKS and NAF, including the elevator.     
 
