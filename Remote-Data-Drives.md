@@ -12,7 +12,7 @@ The relevant contact people there (as of Nov 2019) are Debbie Meads and Agustin.
 
 ### zdrive
 
-Access the Synology Assistant remotely by going to zdrive:5000 in a browser while connected to the lab network. Log in as `theunissen` and `finchfinchfinch`.
+Access the Synology Assistant remotely by going to zdrive:5000 in a browser while connected to the lab network. Log in as `theunissen` and `fff` (with an inch on the last one).
 
 Configuration notes are below.
 
