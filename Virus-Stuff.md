@@ -9,7 +9,7 @@ Everyone working with viruses needs to be sure to take EHS 201: Biosafety in Lab
 
 Everyone also needs to be trained by the PI in our particular protocols. This involves being given a really stellar PPT [here](https://drive.google.com/drive/u/2/folders/1BTrVXOCxXehz4T-OQ-g6v1sVmpykdvKt).
 
-You also need to read our BUA, [here](https://drive.google.com/drive/folders/1uzRScLFdDtVzqW9pWvBE30RClHjyIo2i?usp=share_link).
+You also need to read our BUA, [here](https://drive.google.com/drive/folders/1uzRScLFdDtVzqW9pWvBE30RClHjyIo2i?usp=share_link). The newest document is from 2024. They are moving to an online system but as of Feb 2024 haven't gotten it entirely online yet.
 
 More information on BUA inspections is available on the inspections page ([here](https://github.com/theunissenlab/lab-documentation/wiki/Inspections))
 
