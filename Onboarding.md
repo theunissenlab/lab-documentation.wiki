@@ -27,7 +27,7 @@
 
 ### Wetlab only- do these only if you will be working with animals or chemicals:
 
-1. [Get access to animal facility in NAF](https://www.olac.berkeley.edu/sites/default/files/forms/general_access_form.pdf). This scavenger hunt may take a few weeks so start early. 
+1. [Get access to animal facility in NAF](https://olac.berkeley.edu/sites/private/forms/general_access_form.pdf). This scavenger hunt may take a few weeks so start early. 
 This step includes: 
     - An [online safety course](https://jwas.ehs.berkeley.edu/lmsi/?searchText=ehs%20205) (EHS 205) 
     - Another online [course thing (working with the IACUC)](https://acuc.berkeley.edu/citi_guide.pdf). (CITI training) 
