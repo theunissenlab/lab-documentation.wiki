@@ -161,6 +161,7 @@
 
   * [[How to do an acute recording]]
   * [[How to do a chronic recording]]
+  * [[Cambridge Probe Renewal and maintenence]]
 
   </details>
 
