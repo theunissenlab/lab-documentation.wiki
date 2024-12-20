@@ -5,7 +5,7 @@ I will refere to 3 machines here:
 - *remote*: this refers to the computer on the lab subnetwork that you want to access remotely
 - *local*: this refers to your own computer, not on the lab subnetwork
 
-1. First get your ssh keys added to finch - ask Logan or Frederic. For this example, the ssh key is named `~/.ssh/id_ed25519`
+1. First get your ssh keys added to finch - ask Logan or Frederic. For this example, the ssh key is named `~/.ssh/id_ed25519` Also, add this key to your *remote* computer's `~/.ssh/authorized_keys`
 2. Setup your local ssh config `~/.ssh/config`
 - Add two entries:
 ```
