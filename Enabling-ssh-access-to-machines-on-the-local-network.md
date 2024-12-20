@@ -14,9 +14,9 @@ Host finch
   User ubuntu
   IdentityFile ~/.ssh/id_ed25519
 
-Host '<remote>'
-  HostName '<remote_ip>'
-  User '<your user name>'
+Host <remote>
+  HostName <remote_ip>
+  User <your user name>
   ProxyCommand ssh ubuntu@finch -W %h:%p
 ```
 3. confirm this works: `ssh <remote>`
