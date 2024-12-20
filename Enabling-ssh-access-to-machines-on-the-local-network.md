@@ -1,0 +1,24 @@
+This is to setup ssh access from anywhere via `finch`
+
+I will refere to 3 machines here:
+- *gateway*: this refers to `finch`
+- *remote*: this refers to the computer on the lab subnetwork that you want to access remotely
+- *local*: this refers to your own computer, not on the lab subnetwork
+
+1. First get your ssh keys added to finch - ask Logan or Frederic. For this example, the ssh key is named `~/.ssh/id_ed25519`
+2. Setup your local ssh config `~/.ssh/config`
+- Add two entries:
+```
+Host finch
+  HostName 169.229.146.178
+  User ubuntu
+  IdentityFile ~/.ssh/id_ed25519
+
+Host '<remote>'
+  HostName '<remote_ip>'
+  User '<your user name>'
+  ProxyCommand ssh ubuntu@finch -W %h:%p
+```
+3. confirm this works: `ssh <remote>`
+
+Now you can run vscode servers on the remote machine
