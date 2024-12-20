@@ -33,6 +33,7 @@
   * [[Adding a user account|Network-Admin#adding-a-new-user-account]]
   * [[Adding a new computer|Network-Admin#set-up-a-new-workstation]]
   * [[Connecting to the VPN | VPN]]
+  * [[SSH Access to local network computers | Enabling ssh access to machines on the local network]]
   * [[Network Administration (IT) Instructions | Network-Admin]]
   * [[Network Documentation | Network-Architecture]]
   * [[Troubleshooting | Troubleshooting-the-Network]]
