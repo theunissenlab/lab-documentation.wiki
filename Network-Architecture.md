@@ -202,3 +202,11 @@ The lab network was set up by James Gao (Gallant Lab) back in 2017 during our tr
 Here is the lab meeting by James Gao for a thorough explanation of Gallant lab infrastructure
 
 **[James on GLab network infrastructure](https://drive.google.com/drive/folders/1HHLAmdLg0_yoEXZw_YOsH3cb370tMS6p)** (on bdrive)
+
+
+### VI. Fail2ban
+
+On finch, fail2ban is setup to prevent unauthorized access. If someone gets banned, first confirm their IP is banned by checking:
+`sudo fail2ban-client status sshd`
+then unban the specific IP with
+`sudo fail2ban-client set sshd unbanip IP_ADDRESS`
