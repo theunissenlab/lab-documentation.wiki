@@ -117,7 +117,26 @@ what worked for ldap:
 `sudo apt-get install libpam-ldapd`
 and configuring for `ldap://localhost`
 
+## Setting up bond0 load balancing
+These servers have 2 ethernet devices, which means we can use both to load balance and double bandwith. I saved the script to set this up in the ~/admin_scripts folder on both servers, however it ammounts to the following commands:
+```
+# Create the bond
+sudo nmcli con add type bond con-name bond0 ifname bond0 bond.options "mode=balance-rr"
 
+# Add your interfaces to the bond
+sudo nmcli con add type bond-slave ifname eno1np0 master bond0
+sudo nmcli con add type bond-slave ifname eno2np1 master bond0
+
+# Configure bond0 to use DHCP (since you're currently using DHCP)
+sudo nmcli con modify bond0 ipv4.method auto
+
+# Disable the original connections
+sudo nmcli con down "Wired connection 1"
+sudo nmcli con down "Wired connection 2"
+
+# Bring up the bond
+sudo nmcli con up bond0
+```
 
 ## Finch debugging
 
