@@ -7,7 +7,7 @@
 1. Get added to [Slack](https://theunissenlab.slack.com). Ask Logan. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
 
 1. Request 24/7 [key card access to LKS]
-([Li Ka Shing Center Access Request Form](https://bds.berkeley.edu/lks))- navigate to "Li Ka Shing Center Access Request Form". Ask for access to **Room 285** and **floors 2 and 3** (for lab meetings). Fill out the form, have Bill or Frederic sign it, and bring it to the first floor to the building manager (Tim).
+([Li Ka Shing Center Access Request Form](https://bds.berkeley.edu/lks))- navigate to "Li Ka Shing Center Access Request Form". Ask for access to **Room 285** and **floors 2 and 3** (for lab meetings). Fill out the form, have Frederic sign it, and bring it to the first floor to the building manager (Tim).
 
 1. Get a user account and password on the lab network. Get someone with finch access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] or [[set up your ssh access | Enabling-ssh-access-to-machines-on-the-local-network]] set up for your own convenience if you want to connect from home.
 
@@ -41,6 +41,6 @@ This step includes:
 
 1. We may also need to take compressed gas safety courses but it's not yet clear (as of 04/21)- [EHS 111 Compressed Gas Safety](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20111) and [EHS 112 Pressure Safety Awareness](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20112).
 
-1. Someone will need to make you a risk assessment, which happens at ehs.ucop.edu
+1. You will receive an email notification from Frederic via the RiskAndSafety platform for you to review your risk assessment form and complete an online health questionnaire (which happens at ehs.ucop.edu/ohss)
 
 1. Finally we have to formally resubmit our AUP (animal use protocol) and have it approved before you are officially cleared to work with animals.
