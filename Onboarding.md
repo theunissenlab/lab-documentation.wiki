@@ -4,12 +4,12 @@
 
 1. Bookmark this wiki: [https://github.com/theunissenlab/lab-documentation/wiki](https://github.com/theunissenlab/lab-documentation/wiki)
 
-1. Get added to [Slack](https://theunissenlab.slack.com). Ask Bill or Logan or Lily. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
+1. Get added to [Slack](https://theunissenlab.slack.com). Ask Logan. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
 
 1. Request 24/7 [key card access to LKS]
 ([Li Ka Shing Center Access Request Form](https://bds.berkeley.edu/lks))- navigate to "Li Ka Shing Center Access Request Form". Ask for access to **Room 285** and **floors 2 and 3** (for lab meetings). Fill out the form, have Bill or Frederic sign it, and bring it to the first floor to the building manager (Tim).
 
-1. Get a user account and password on the lab network. Get someone with zebra access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] for your own convenience if you want to connect from home.
+1. Get a user account and password on the lab network. Get someone with finch access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] or [[set up your ssh access | Enabling-ssh-access-to-machines-on-the-local-network]] set up for your own convenience if you want to connect from home.
 
 1. You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Most of these are available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4).  The requirements change over time and you've probably already taken many of them, so you'll have to see what seems necessary. Ask the other URAPS first to see if anyone has figured out what is currently required. It might include:
 
