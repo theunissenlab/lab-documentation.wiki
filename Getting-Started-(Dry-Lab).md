@@ -1,6 +1,6 @@
 ## How do I get remote access to the lab computers and data?
 
-1. Get a user account. Have someone with admin access (Frederic, Kevin, Lily, Bill, Logan) [follow these instructions to set up your account](Network-Admin#1-adding-a-new-user-account).
+1. Get a user account. Have someone with admin access (Frederic, Lily, Logan, Julie) [follow these instructions to set up your account](Network-Admin#1-adding-a-new-user-account).
 
 1. [Set up your VPN access](VPN#connecting-to-the-vpn)
 
