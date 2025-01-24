@@ -14,8 +14,8 @@ If you learn something new while getting set up, or while following unclear inst
 
 ## Weekly events
 
-* **Lab meeting**: wednesdays at 11 am in ~~345 LKS~~
+* **Lab meeting**: Wednesdays at 10:30 am in 345 LKS
 
-* **Lab lunch**: Fridays @ 12:30, usually at picnic table near Barker lawn depending on the weather (Haven't been doing during Covid)
+* **Lab lunch**: Fridays @ 12:30, usually at picnic table near Barker lawn depending on the weather
 
-* **Avian Cognition Journal Club**: Thursdays at 11 am [https://berkeley.zoom.us/j/99770484442](https://berkeley.zoom.us/j/99770484442)
+* ~~**Avian Cognition Journal Club**: Thursdays at 11 am [https://berkeley.zoom.us/j/99770484442](https://berkeley.zoom.us/j/99770484442)~~
