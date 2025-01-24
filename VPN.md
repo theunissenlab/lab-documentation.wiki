@@ -32,6 +32,8 @@
 5. Select the `config.ovpn` file (to make .ssh folder visible press Command+Shift+G then enter ~/.ssh) and enter your credentials
     - Your username is the `KEYNAME`, and your passwords were created in step 1. Password is *finch*'s private key; the private key password is the first password (PEM pass phrase).
 
+6. if you encounter the error message "required credentials are missing" follow [these steps](https://support.openvpn.com/hc/en-us/articles/29749500637467-OpenVPN-Connect-Required-credentials-are-missing-and-NEED-CREDS-FATAL-ERR)
+
 Note: OpenVPN could not establish the connection for Julie as of 2025/01/24
 
 #### from iOS or Android
