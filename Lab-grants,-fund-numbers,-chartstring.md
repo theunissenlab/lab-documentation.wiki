@@ -1,6 +1,6 @@
 This page is for the numbers for past and current lab grants, fund numbers, and protocol numbers that you'll probably need when purchasing lab materials or getting reimbursed. While these may last for a while, the information can definitely get out of date so include date information as well as links for where to get the most up to date info.
 
-For reimbursements, go to reimburse.berkeley.edu
+For reimbursements, go to [reimburse.berkeley.edu](https://reimburse.berkeley.edu)
 
 ## Chartstring
 
@@ -45,7 +45,7 @@ Funds can be used for different purposes which is coded under this number. We on
 ## Shipping Address
 
 ```
-Attn: William Wood (Theunissen Lab)
+Attn: Theunissen Lab
 1951 Oxford Street
 188 Li Ka Shing Center
 Rm 285 Theunissen Lab
