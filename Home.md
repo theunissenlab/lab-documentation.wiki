@@ -18,7 +18,7 @@ If you learn something new while getting set up, or while following unclear inst
 
 * **Lab lunch**: Fridays at 12:30, usually at picnic table near Barker lawn depending on the weather
 
-* **Neuroscience department seminars**: Thursdays at 3:30pm 101 Barker Hall [Department of Neuroscience events] (https://events.berkeley.edu/neuroscience)
+* **Neuroscience department seminars**: Thursdays at 3:30pm 101 Barker Hall [Department of Neuroscience events](https://events.berkeley.edu/neuroscience)
 
 * ~~**Avian Cognition Journal Club**: Thursdays at 11 am [https://berkeley.zoom.us/j/99770484442](https://berkeley.zoom.us/j/99770484442)~~
 
