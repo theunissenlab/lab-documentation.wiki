@@ -15,8 +15,7 @@ Important features of our lab network:
 Instructions for how to do administrative tasks or troubleshooting can be found on the [Network Administration](Network-Admin) page.
 
 ## I. Network Diagram
-
-![Network diagram](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/network-diagram.png)
+![Network diagram](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/Theunissen%20Lab%20Network.png)
 
 ## II. All Lab Computers and Locations
 
