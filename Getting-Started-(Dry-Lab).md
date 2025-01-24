@@ -2,7 +2,7 @@
 
 1. Get a user account. Have someone with admin access (Frederic, Lily, Logan, Julie) [follow these instructions to set up your account](Network-Admin#1-adding-a-new-user-account).
 
-1. [Set up your VPN access](VPN#connecting-to-the-vpn)
+1. [Set up your Lab VPN access](VPN#connecting-to-the-vpn) This is different to the campus VPN!
 
 2. [Set up SSH](Network-Admin#generate-ssh-keys)
 
