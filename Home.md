@@ -16,6 +16,15 @@ If you learn something new while getting set up, or while following unclear inst
 
 * **Lab meeting**: Wednesdays at 10:30 am in 345 LKS
 
-* **Lab lunch**: Fridays @ 12:30, usually at picnic table near Barker lawn depending on the weather
+* **Lab lunch**: Fridays at 12:30, usually at picnic table near Barker lawn depending on the weather
+
+* **Neuroscience department seminars**: Thursdays at 3:30pm 101 Barker Hall [Department of Neuroscience events] (https://events.berkeley.edu/neuroscience)
 
 * ~~**Avian Cognition Journal Club**: Thursdays at 11 am [https://berkeley.zoom.us/j/99770484442](https://berkeley.zoom.us/j/99770484442)~~
+
+
+## Monthly events (Neuroscience department; see lab calendar)
+
+* **Circuit circus**: Wednesdays 5-7pm
+
+* **Comp-neuro club**: Fridays at 11am
