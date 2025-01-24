@@ -6,7 +6,7 @@
     - You will create one password for the VPN account and one password to encrypt your private key.
 
 
-2. Transfer the credentials file, `KEYNAME_keys.tar.gz`, to your computer and extract/unzip it. I prefer to keep them in my `~/.ssh/` directory. It should contain 5 files:
+2. Transfer the credentials file, `KEYNAME_keys.tar.gz`, to your computer and extract/unzip it (`tar -xvzf KEYNAME_keys.tar.gz). I prefer to keep them in my `~/.ssh/` directory. It should contain 5 files:
 
     ```
     ca_zebra.fet.berkeley.edu.crt
