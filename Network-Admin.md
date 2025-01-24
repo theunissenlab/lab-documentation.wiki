@@ -12,13 +12,13 @@ The following sections are instructions for managing computer and network issues
 
 3. [[ Revoking VPN keys | Network-Admin#3-revoking-vpn-keys]]
 
-4. [[ Set up a new workstation | Network-Admin#4-set-up-a-new-workstation ]]
+4. [[ Connecting by SSH to finch | Network-Admin#5-connecting-by-ssh-to-finch ]]
 
-5. [[ Connecting by SSH to finch | Network-Admin#5-connecting-by-ssh-to-finch ]]
+5. [[ Generate SSH Keys | Network-Admin#6-generate-ssh-keys]]
 
-6. [[ Generate SSH Keys | Network-Admin#6-generate-ssh-keys]]
+6. [[ Adding a SSH key to a host's authorized keys | Network-Admin#7-adding-a-ssh-key-to-a-hosts-authorized-keys]]
 
-7. [[ Adding a SSH key to a host's authorized keys | Network-Admin#7-adding-a-ssh-key-to-a-hosts-authorized-keys]]
+7. [[ Set up a new workstation | Network-Admin#4-set-up-a-new-workstation ]]
 
 8. [[ Physically accessing the servers | Network-Admin#8-physically-accessing-the-servers ]]
 
@@ -118,7 +118,32 @@ To revoke a key
 
    Use the command `cat ~/easy-rsa/pki/index.txt` to verify that the key you have revoked is marked as revoked (`R`).
 
-## 4 Set up a new workstation
+
+
+## 4 Connecting by SSH to finch
+
+Finch is in charge of authentication on our lab computers and network. This is where you'll most likely want to be debugging if things are going wrong.
+
+A SSH connection to finch requires the client's public key added to finch's *authorized keys*. (**TODO: add a separate instructions on how to do this**). Connect to finch as user *ubuntu*, e.g. `ssh ubuntu@finch`.
+
+## 5 Generate SSH Keys
+
+1. On the computer you will be connecting from (e.g. your laptop, lab workstation), create a new set of ssh keys with `ssh-keygen -t ed25519 -C "your_email@example.com"`.
+
+2. You will be prompted to enter a file to save the key. By default it will be something like `~/.ssh/id_ed25519`, but you can name it something else (if you want to have multiple SSH credentials, for example).
+
+3. When prompted, secure your SSH keys with a password.
+
+4. This will have created a priavte key at `~/.ssh/id_ed25519` and a public key at `~/.ssh/id_ed25519.pub`. **The private key should never be shared or leave your computer**. If the private key is exposed, anyone with it can connect as you. The public key, however, can be freely shared with any server or service that you would like to be able to verify your identity.
+
+5. (Optional) If you add your key to the ssh agent, you won't need to enter your key's password every time you use it. On ubuntu you can do this with `ssh-add ~/.ssh/id_ed25519` (replace with the name of the key you generated in the previous steps).
+
+## 6 Adding a SSH key to a host's authorized keys
+
+6. If you add your key to the host's "authorized keys", you can connect without entering your password for that server every time. Some hosts will not allow any SSH connections that are not explicitly included in their authorized keys. To do this, connect to the host and open the file `~/.ssh/authorized_keys`. Copy your public key, **not your private key**, and paste it in a new line in the authorized keys file.
+
+
+## 7 Set up a new workstation
 
    Do this when you build/buy a new computer and want to connect it to the lab network. This will give you access to the [features](Network-Architecture#lab-network-architecture) of our lab network, such as login with your lab account and auto-mount of shared data drives. These instructions apply to Ubuntu only - for Mac and/or Windows, you will need to solve (and document) the setup yourself, or simply use the VPN.
 
@@ -141,30 +166,6 @@ To revoke a key
       ```
 
    7. **Install vital software**: `ssh`, `screen`, `htop`, `git`
-
-
-## 5 Connecting by SSH to finch
-
-Finch is in charge of authentication on our lab computers and network. This is where you'll most likely want to be debugging if things are going wrong.
-
-A SSH connection to finch requires the client's public key added to finch's *authorized keys*. (**TODO: add a separate instructions on how to do this**). Connect to finch as user *ubuntu*, e.g. `ssh ubuntu@finch`.
-
-## 6 Generate SSH Keys
-
-1. On the computer you will be connecting from (e.g. your laptop, lab workstation), create a new set of ssh keys with `ssh-keygen -t ed25519 -C "your_email@example.com"`.
-
-2. You will be prompted to enter a file to save the key. By default it will be something like `~/.ssh/id_ed25519`, but you can name it something else (if you want to have multiple SSH credentials, for example).
-
-3. When prompted, secure your SSH keys with a password.
-
-4. This will have created a priavte key at `~/.ssh/id_ed25519` and a public key at `~/.ssh/id_ed25519.pub`. **The private key should never be shared or leave your computer**. If the private key is exposed, anyone with it can connect as you. The public key, however, can be freely shared with any server or service that you would like to be able to verify your identity.
-
-5. (Optional) If you add your key to the ssh agent, you won't need to enter your key's password every time you use it. On ubuntu you can do this with `ssh-add ~/.ssh/id_ed25519` (replace with the name of the key you generated in the previous steps).
-
-## 7 Adding a SSH key to a host's authorized keys
-
-6. If you add your key to the host's "authorized keys", you can connect without entering your password for that server every time. Some hosts will not allow any SSH connections that are not explicitly included in their authorized keys. To do this, connect to the host and open the file `~/.ssh/authorized_keys`. Copy your public key, **not your private key**, and paste it in a new line in the authorized keys file.
-
 
 
 ## 8 Physically accessing the servers
