@@ -25,7 +25,7 @@
 
 #### from Mac or Windows
 
-3. Install *OpenVPN Connect Client* [from their website](https://openvpn.net/)
+3. Install *OpenVPN Connect Client* [from their website](https://openvpn.net/) You should find the exact software for MacOs (OpenVPN Connect V3) [here](https://openvpn.net/client-connect-vpn-for-mac-os/)
 
 4. Run *OpenVPN Connect Client* and go to add/import a profile
 
