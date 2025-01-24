@@ -84,11 +84,11 @@ New users are added by modifying the ldap entries on our ldap server _finch_ as 
 
 3. **Copy the keys to your local computer**
 
-   The keys are created on finch at `/home/ubuntu/keys/KEYNAME_keys.tar.gz`. Copy these from finch to your local computer (e.g. with ssh):
+   The keys are created on finch at `/home/ubuntu/keys/KEYNAME_keys.tar.gz`. Copy these from finch to your local computer (e.g. over ssh):
 
    ```
    # From your own computer
-   ssh ubuntu@finch:/home/ubuntu/keys/KEYNAME_keys.tar.gz .
+   scp ubuntu@finch:/home/ubuntu/keys/KEYNAME_keys.tar.gz .
    ```
 
 4. **Send the keys to the user**
