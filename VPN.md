@@ -27,10 +27,12 @@
 
 3. Install *OpenVPN Connect Client* [from their website](https://openvpn.net/) You should find the exact software for MacOs (OpenVPN Connect V3) [here](https://openvpn.net/client-connect-vpn-for-mac-os/)
 
-4. Run *OpenVPN Connect Client* and go to add/import a profile
+4. Run *OpenVPN Connect Client* and go to add/import a profile or upload a file
 
-5. Select the `config.ovpn` file and enter your credentials
-    - Your username is the `KEYNAME`, and your passwords were created in step 1.
+5. Select the `config.ovpn` file (to make .ssh folder visible press Command+Shift+G then enter ~/.ssh) and enter your credentials
+    - Your username is the `KEYNAME`, and your passwords were created in step 1. Password is *finch*'s private key; the private key password is the first password (PEM pass phrase).
+
+Note: OpenVPN could not establish the connection for Julie as of 2025/01/24
 
 #### from iOS or Android
 
