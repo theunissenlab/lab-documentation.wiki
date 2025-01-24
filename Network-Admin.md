@@ -14,13 +14,13 @@ The following sections are instructions for managing computer and network issues
 
 4. [[ Set up a new workstation | Network-Admin#4-set-up-a-new-workstation ]]
 
-5. [[ Connecting by SSH to zebra | Network-Admin#5-connecting-by-ssh-to-zebra ]]
+5. [[ Connecting by SSH to finch | Network-Admin#5-connecting-by-ssh-to-finch ]]
 
 6. [[ Generate SSH Keys | Network-Admin#6-generate-ssh-keys]]
 
 7. [[ Adding a SSH key to a host's authorized keys | Network-Admin#7-adding-a-ssh-key-to-a-hosts-authorized-keys]]
 
-8. [[ Accessing the physical zebra, tdrive and zdrive servers | Network-Admin#8-accessing-the-physical-zebra-tdrive-and-zdrive-servers ]]
+8. [[ Physically accessing the servers | Network-Admin#8-physically-accessing-the-servers ]]
 
 * (Temporary) [Upgrading a workstation from Ubuntu 16.04 to 20.04](Upgrading-from-Ubuntu-16.04-to-Ubuntu-20.04)
 
@@ -80,7 +80,7 @@ New users are added by modifying the ldap entries on our ldap server _finch_ as 
 
    This generates a new private key and certificate for a new VPN user under the name `KEYNAME`. For convenience, `KEYNAME` can be the user's normal username they use to log into the lab computers, but it doesn't need to be. (In fact, you can generate multiple VPN keys for someone to use. This can be important if a key ever needs to be revoked (see below)).
 
-   The script will first ask you for passwords for the VPN user as well as a password to encrypt the new user's private key with. The final password prompt is for you, dear reader, to unlock *zebra's* private key with a "secure openvpn password" that is used to sign the new user's certificate.
+   The script will first ask you for passwords for the VPN user as well as a password to encrypt the new user's private key with. The final password prompt is for you, dear reader, to unlock *finch's* private key with a "secure openvpn password" that is used to sign the new user's certificate.
 
 3. **Copy the keys to your local computer**
 
