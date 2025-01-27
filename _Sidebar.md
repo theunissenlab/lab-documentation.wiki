@@ -30,7 +30,7 @@
   <summary>Getting connected to the lab network</summary>
 
   * [[Getting started | Getting-Started-(Dry-Lab) ]]
-  * [[Setting up your connection to the Theunissen Lab VPN | VPN]]
+  * [[Accessing lab computers remotely VPN method: Setting up your remote connection to the Theunissen Lab VPN | VPN]]
   * [[SSH Access to local network computers | Enabling ssh access to machines on the local network]]
   * [[Network Administration (IT) Instructions | Network-Admin]]
   * [[Network Documentation | Network-Architecture]]
