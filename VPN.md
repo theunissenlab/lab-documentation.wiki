@@ -34,7 +34,9 @@
 
 6. if you encounter the error message "required credentials are missing" follow [these steps](https://support.openvpn.com/hc/en-us/articles/29749500637467-OpenVPN-Connect-Required-credentials-are-missing-and-NEED-CREDS-FATAL-ERR)
 
-Note: OpenVPN could not establish the connection for Julie as of 2025/01/24
+7. as of 2025/01 Open VPN Client Connect does not support the data-ciphers option and would not let you choose the cipher. You can add the line `data-ciphers AES-256-GCM:AES-128-GCM:AES-256-CBC` (ciphers used by *finch*) in your config.ovpn file and test if this has been now resolved. Otherwise, check *insecurity level* under *Advanced Settings* under *Settings*. This will enable *finch* and your computer to use the BF-CBC cipher.
+
+
 
 #### from iOS or Android
 
