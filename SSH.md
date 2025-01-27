@@ -7,9 +7,9 @@ I will refere to 3 machines here:
 - *remote*: this refers to the computer on the lab subnetwork that you want to access remotely
 - *local*: this refers to your own computer, not on the lab subnetwork
 
-1. [Generate an ssh key](Network-Admin#5-generate-ssh-keys) on your local machine.
+1. [Generate an ssh key](Network-Admin#4-generate-ssh-keys) on your local machine.
 
-2. First get your [ssh keys added to finch](Network-Admin#6-add-ssh - ask Logan or Frederic. For this example, the ssh key is named `~/.ssh/id_ed25519` Also, add this key to your *remote* computer's `~/.ssh/authorized_keys`
+2. First get your [ssh keys added to finch](Network-Admin#5-adding-ssh-key-to-authorized-keys-on-our-gateway) - ask Logan, Julie or Frederic. For this example, the ssh key is named `~/.ssh/id_ed25519` Also, add this key to your *remote* computer's `~/.ssh/authorized_keys`
 
 3. Setup your local ssh config `~/.ssh/config`
 - Add two entries:
@@ -24,6 +24,6 @@ Host <remote>
   User <your user name>
   ProxyCommand ssh ubuntu@finch -W %h:%p
 ```
-3. confirm this works: `ssh <remote>`
+4. confirm this works: `ssh <remote>`
 
 Now you can run vscode servers on the remote machine
