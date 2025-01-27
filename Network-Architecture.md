@@ -37,7 +37,7 @@ To update this diagram (lucid chart) please go under [lucid](https://lucid.app/l
 
 ## III. Detailed Server Information
 
-### zebra (10.0.1.11)
+### finch (10.0.2.1)
 
 ##### VPN Server (`openvpn`)
 
@@ -53,40 +53,11 @@ Run `ldapsearch -x` to view LDAP rules for users and automounts. (The -x option 
 
 To add a new ldap entry, learn how to create an ldif file or base it off of existing ones in `/home/ubuntu/ldap/`. Use   `ldapadd` to add this new entry (you may need to use the options -x or -W for authentication purposes).
 
-##### IPSec (`strongswan`)
-Virtual connection between *zebra* and *finch*
-
-##### RAID (`mdadm`)
-Data backup and replication
-
-##### Setting up and rebooting
-
-Set correct routing on rebooting by running: `~/route-up.sh` as ubuntu user. It runs the following commands:
-
-```
-/sbin/iptables-save > /etc/openvpn/iptables.save
-/sbin/iptables -t nat -F
-/sbin/iptables -t nat -A POSTROUTING -s 10.10.1.0/24 -j MASQUERADE
-```
-
-##### Other
-
-TODO: Copy activate-netlogin.sh to the main wiki repository.
-
-##### Connecting to zebra
-
-Connect to *zebra* by SSH with user:ubuntu. [Your ssh key should be added to *zebra*'s authorized keys](Network-Admin#adding-a-ssh-key-to-a-hosts-authorized-keys).
-
-### finch (10.0.2.1)
-
 ##### DHCP Server (`isc-dhcp-server`)
 DHCP server (maps the mac addresses of computers connected to the network to their IP addresses)
 
 ##### DNS Server (`Bind9`)
 DNS server (maps IP addresses of computers to their hostnames, routes requests to those hostnames to the correct IP).
-
-##### IPSec (`strongswan`)
-Virtual connection between *zebra* and *finch*
 
 ##### Connecting to finch
 
