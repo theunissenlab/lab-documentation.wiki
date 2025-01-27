@@ -1,3 +1,5 @@
+# Enabling ssh access to machines on the local network
+
 This is to setup ssh access from anywhere via `finch`
 
 I will refere to 3 machines here:
