@@ -16,6 +16,7 @@ Instructions for how to do administrative tasks or troubleshooting can be found 
 
 ## I. Network Diagram
 ![Network diagram](https://github.com/theunissenlab/lab-documentation/blob/master/diagrams/Theunissen%20Lab%20Network.png)
+To update this diagram (lucid chart) please go under [lucid](https://lucid.app/lucidchart/ab0e3a18-a9b8-45e6-8b8e-ec9be57f3151/edit?viewport_loc=-427%2C138%2C2220%2C1276%2C0_0&invitationId=inv_ad2d54c4-ad05-48a7-ab85-cb7e5bb2e62d)
 
 ## II. All Lab Computers and Locations
 
