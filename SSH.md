@@ -7,7 +7,7 @@ I will refere to 3 machines here:
 - *remote*: this refers to the computer on the lab subnetwork that you want to access remotely
 - *local*: this refers to your own computer, not on the lab subnetwork
 
-1. Create an ssh key on your local machine.
+1. (Generate an ssh key)[ Generate SSH Keys | Network-Admin#5-generate-ssh-keys] on your local machine.
 
 2. First get your ssh keys added to finch - ask Logan or Frederic. For this example, the ssh key is named `~/.ssh/id_ed25519` Also, add this key to your *remote* computer's `~/.ssh/authorized_keys`
 
