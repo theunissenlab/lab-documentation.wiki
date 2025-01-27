@@ -9,7 +9,7 @@ I will refere to 3 machines here:
 
 1. [Generate an ssh key](Network-Admin#5-generate-ssh-keys) on your local machine.
 
-2. First get your ssh keys added to finch - ask Logan or Frederic. For this example, the ssh key is named `~/.ssh/id_ed25519` Also, add this key to your *remote* computer's `~/.ssh/authorized_keys`
+2. First get your [ssh keys added to finch](Network-Admin#6-add-ssh - ask Logan or Frederic. For this example, the ssh key is named `~/.ssh/id_ed25519` Also, add this key to your *remote* computer's `~/.ssh/authorized_keys`
 
 3. Setup your local ssh config `~/.ssh/config`
 - Add two entries:
