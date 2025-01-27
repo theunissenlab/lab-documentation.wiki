@@ -1,6 +1,6 @@
 # Theunissen Lab Virtual Private Network (VPN)
 
-## Connecting to the VPN
+## Setting up your connection to the Theunissen Lab VPN
 
 1. [Create new VPN credentials on finch](Network-Admin#setting-up-a-users-vpn-credentials) (you can have one per device, or use the same credentials on all your devices. If you lose your device, you should [have these credentials revoked](Network-Admin#revoking-vpn-keys) and generate new ones)
     - You will create one password for the VPN account and one password to encrypt your private key.
