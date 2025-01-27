@@ -93,9 +93,9 @@
   <details>
   <summary>Bird care links</summary>
 
-  * [Nest database](https://docs.google.com/open?id=1ZLwoDCmC1pJviPLsr5mUloil3exbIGu05LAYSmoFiqM)
-  * [Colony database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc)
-  * [Bird care google drive folder](https://drive.google.com/open?id=0B-CiWlYlhqceTDhIQ2RWaU0zU2c)
+  * [Nest database](https://docs.google.com/spreadsheets/d/1m9BvZTBFhQvNgLZrvgxWl50ewNqWlbObYu7Df1mgnBo/edit?usp=share_link)
+  * [Colony database](https://docs.google.com/spreadsheets/d/1e_IrHA1LonuoCfxdSHxx_M5vEzycm310GY5oFwCKwYc/edit?usp=sharing)
+  * [Bird care google drive folder](https://drive.google.com/drive/folders/14dV5vnMkMyhr-z8YGjWCxCskDygqzBeA?usp=share_link)
   </details>
 
 
