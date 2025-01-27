@@ -12,13 +12,13 @@ The following sections are instructions for managing computer and network issues
 
 3. [[ Revoking VPN keys | Network-Admin#3-revoking-vpn-keys]]
 
-4. [[ Connecting by SSH to finch | Network-Admin#5-connecting-by-ssh-to-finch ]]
+4. [[ Connecting by SSH to finch | Network-Admin#4-connecting-by-ssh-to-finch ]]
 
-5. [[ Generate SSH Keys | Network-Admin#6-generate-ssh-keys]]
+5. [[ Generate SSH Keys | Network-Admin#5-generate-ssh-keys]]
 
-6. [[ Adding a SSH key to a host's authorized keys | Network-Admin#7-adding-a-ssh-key-to-a-hosts-authorized-keys]]
+6. [[ Adding a SSH key to a host's authorized keys | Network-Admin#6-adding-a-ssh-key-to-a-hosts-authorized-keys]]
 
-7. [[ Set up a new workstation | Network-Admin#4-set-up-a-new-workstation ]]
+7. [[ Set up a new workstation | Network-Admin#7-set-up-a-new-workstation ]]
 
 8. [[ Physically accessing the servers | Network-Admin#8-physically-accessing-the-servers ]]
 
