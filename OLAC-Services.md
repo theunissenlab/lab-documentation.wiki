@@ -1,11 +1,9 @@
 OLAC (Office of Laboratory Animal Care) provides us with many services. If you have questions contact a veterinarian, they tend to be really helpful.
 The website is pretty good, too. [https://www.olac.berkeley.edu](https://www.olac.berkeley.edu).
 
-## Interacting with veterinary staff for birdcare:
+## Interacting with veterinary staff for bird care:
 
-Currently we are using slack ([ucbolac.slack.com](ucbolac.slack.com)), with our own channel "theunissen-lab-olac" for most interactions.
-
-They also sometimes send emails via the OASIS DB. Frederic can add people to this list.
+The veterinary staff communicate with us via emails via the OASIS DB. Frederic can add people to this list.
 
 If you really need to find a vet just go upstairs in the NAF and knock on their office doors, but they also respond quickly to slack. The vet staff email is vetstaff@lists.berkeley.edu.
 
