@@ -59,7 +59,8 @@
   <details>
   <summary>Working Remotely</summary>
 
-  * [[Connecting to the VPN | VPN]]
+  * [[Connecting to the lab VPN | VPN]]
+  * [[Connecting to lab machines via ssh | SSH]]
   * [[Remote desktop|Remote-Desktop-to-Lab-Workstations]]
   * [[Mounting shared drives|Remote-Data-Access]]
   * [[ Remote Jupyter Lab access | Jupyter-Notebook-Remote-Access ]]
