@@ -14,7 +14,7 @@ The following sections are instructions for managing computer and network issues
 
 5. [[ Generate SSH Keys | Network-Admin#4-generate-ssh-keys]]
 
-6. [[ Adding a SSH key to a host's authorized keys | Network-Admin#5-adding-ssh-key-authorized-keys-on-finch]]
+6. [[ Adding SSH key to authorized keys on finch | Network-Admin#5-adding-ssh-key-authorized-keys-on-finch]]
 
 7. [[ Set up a new workstation | Network-Admin#6-set-up-a-new-workstation ]]
 
