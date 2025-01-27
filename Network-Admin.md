@@ -14,7 +14,7 @@ The following sections are instructions for managing computer and network issues
 
 5. [[ Generate SSH Keys | Network-Admin#4-generate-ssh-keys]]
 
-6. [[ Adding SSH key to authorized keys on our gateway | Network-Admin#5-adding-ssh-key-authorized-keys-on-our-gateway]]
+6. [[ Adding SSH key to authorized keys on our gateway | Network-Admin#5-adding-ssh-key-to-authorized-keys-on-our-gateway]]
 
 7. [[ Set up a new workstation | Network-Admin#6-set-up-a-new-workstation ]]
 
@@ -132,7 +132,7 @@ To revoke a key
 
 
 
-## 5 Adding SSH key to authorized keys on *finch*
+## 5 Adding SSH key to authorized keys on our gateway
 
 *Finch* is in charge of authentication on our lab computers and network. A SSH connection to *finch* requires the client's public key added to finch's *authorized keys*. Some hosts (*finch*) will not allow any SSH connections that are not explicitly included in their authorized keys. To do this, connect to the host (e.g. `ssh ubuntu@finch`) and open the file `~/.ssh/authorized_keys`. Copy the public key, **not the private key**, and paste it in a new line in the authorized keys file.
 
