@@ -1,4 +1,4 @@
-Ask Frederic or Julie for access to our shared lab google drive.
+Ask Frederic, Logan or Julie for access to our shared lab google drive.
 
 Once a member you will see appear the lab space (Theunissen Lab Data) under "Shared drives" when connected under your berkeley.edu Google account (just log in like normal with your Berkeley account).
 
