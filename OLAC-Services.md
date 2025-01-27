@@ -15,7 +15,7 @@ If you really need to find a vet just go upstairs in the NAF and knock on their 
 
   * You don't need to know exactly where to buy it, they seem to just find it for you (in my (Bill's) experience)
 
-2. Fill in the requested information. This includes some numbers for the current [animal use protocol](Animal-Use-Protocol) and [grant](Lab-grants%2C-fund-numbers%2C-chartstring).
+2. Fill in the requested information. This includes some numbers for the current [animal use protocol](Animal-Use-Protocol) and [grant](Lab-grants%2C-fund-numbers%2C-chartstring), all of which can be found on our [Lab Google Drive](https://docs.google.com/document/d/1NwGr03o06rcnoWMn_hvQpn6ZKycMWZ1OevPlntsvp6Q/edit?usp=sharing)
 
 
 3. For Heparin ask for: heparin, sodium injection usp, 10 mL	
