@@ -12,13 +12,13 @@ The following sections are instructions for managing computer and network issues
 
 3. [[ Revoking VPN keys | Network-Admin#3-revoking-vpn-keys]]
 
-5. [[ Generate SSH Keys | Network-Admin#4-generate-ssh-keys]]
+4. [[ Generate SSH Keys | Network-Admin#4-generate-ssh-keys]]
 
-6. [[ Adding SSH key to authorized keys on our gateway | Network-Admin#5-adding-ssh-key-to-authorized-keys-on-our-gateway]]
+5. [[ Adding SSH key to authorized keys on our gateway | Network-Admin#5-adding-ssh-key-to-authorized-keys-on-our-gateway]]
 
-7. [[ Set up a new workstation | Network-Admin#6-set-up-a-new-workstation ]]
+6. [[ Set up a new workstation | Network-Admin#6-set-up-a-new-workstation ]]
 
-8. [[ Physically accessing the servers | Network-Admin#7-physically-accessing-the-servers ]]
+7. [[ Physically accessing the servers | Network-Admin#7-physically-accessing-the-servers ]]
 
 * (Temporary) [Upgrading a workstation from Ubuntu 16.04 to 20.04](Upgrading-from-Ubuntu-16.04-to-Ubuntu-20.04)
 
