@@ -1,6 +1,6 @@
 # Imaging and Associated Data Analaysis and Techniques
 
-### After NISSL staining and mounting our sections (which is currently the terminal step for pretty much all of our lab's experiments) we must visualize the brain to either verify our coordinates or verify our lesions or whatever. Thus the pipeline is 1) do experiment (ephys, Ca2+ imaging, lesion) 2) Euthanize and perfuse animal 3) Process tissue / do histology 4) Scan slides and Analyze Histology (post-mortem imaging). 
+After NISSL staining and mounting our sections (which is currently the terminal step for pretty much all of our lab's experiments) we must visualize the brain to either verify our coordinates or verify our lesions or whatever. Thus the pipeline is 1) do experiment (ephys, Ca2+ imaging, lesion) 2) Euthanize and perfuse animal 3) Process tissue / do histology 4) Scan slides and Analyze Histology (post-mortem imaging). 
 See the Wet Lab pages for information about doing histology.
 
 ### Visualize mounted slices
