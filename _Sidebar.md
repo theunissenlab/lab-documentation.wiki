@@ -120,7 +120,7 @@
 
  </details>
 
-#### Surgeries, Histology, Imaging
+#### Surgeries, Histology, Imaging, Waste
 
   <details>
   <summary>Certifications, protocols, techniques, and recipes</summary>
@@ -129,9 +129,10 @@
   * [Surgery protocols](https://drive.google.com/drive/folders/1RijPEZB_NWcjrkRln69LDmdGi6eUFtLl?usp=share_link)
   * [[Virus Stuff|Virus-Stuff]]
   * [[Histology|]]
-  * [[Fixatives|]]
-  * [[Waste Management|Waste-Management]]
   * [[Antibody Staining| Antibody Staining]]
+  * [[Waste Management|Waste-Management]]
+  * [[Fixatives|]]
+  
   </details>
 
   <details>
