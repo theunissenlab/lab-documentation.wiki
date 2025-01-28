@@ -148,8 +148,6 @@
   * [[Isoflurane Machine |]]
   </details>
 
-  <details>
-
 #### Electrophysiology
 
   <details>
