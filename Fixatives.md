@@ -1,6 +1,6 @@
 Our protocols for perfusions are available either in the histology notebooks in 123D or under google drive [Bill's protocol](https://docs.google.com/document/d/1_aAv1NggQBdZ5241hFTJrtGZIihEGqDYNyYaYfAkasw/edit?usp=sharing)
 
-Berkeley Protocols for working with formalin are [(here)](https://ehs.berkeley.edu/sites/default/files/lines-of-services/workplace-safety/49formaldehyde.pdf)
+EH&S fact sheet for working with formalin (formaldehyde) is [(here)](https://ehs.berkeley.edu/sites/default/files/lines-of-services/workplace-safety/49formaldehyde.pdf)
 
 Safety, in brief: 
 Work in the hood or other sufficiently ventilated area (the special perfusion table in NAF necropsy is ok, too). 
