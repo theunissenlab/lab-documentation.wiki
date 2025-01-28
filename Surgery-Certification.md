@@ -1,9 +1,9 @@
-To do a surgery you must
+Members that have completed all the [[Onboarding | Onboarding]] steps are eligible to be trained by the lab and then certified by veterinarians to perform anesthesia, euthanasia and brain surgeries.
 
-* be on our protocol
-* have access to NAF and proper PPE
-* be trained by a lab member
+Only after certification is a lab member authorized to perform surgeries by themselves.
 
-After you are trained you must be certified by a veterinarian. The training period can take as long as you want, but you can't do a surgery by yourself until you've been checked out by a veterinarian and have it on record.
+The full certification procedure is described on the OLAC pre-surgery certification checklist document available on their [training webpage](https://olac.berkeley.edu/training)
 
-You also need a separate anesthesia certification I believe...
+When ready, request the needed certification from the veterinarians by filling in the form [OLAC Certifications, Training, & Breeding Info](https://forms.gle/xdyxAGFZ1rFjaKBE6) available on [OLAC training page](https://olac.berkeley.edu/training).
+
+Frederic is keeping a record of trainings.
