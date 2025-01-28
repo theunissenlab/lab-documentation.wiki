@@ -126,8 +126,7 @@
   <summary>Certifications, protocols, techniques, and recipes</summary>
 
   * [[Surgery Certification|]]
-  * [[ How to do a surgery ]]
-  * [[ How to do a perfusion ]]
+  * [Surgery protocols](https://drive.google.com/drive/folders/1RijPEZB_NWcjrkRln69LDmdGi6eUFtLl?usp=share_link)
   * [[Virus Stuff|Virus-Stuff]]
   * [[Lesions|]]
   * [[Histology|]]
