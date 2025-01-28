@@ -128,7 +128,6 @@
   * [[Surgery Certification|]]
   * [Surgery protocols](https://drive.google.com/drive/folders/1RijPEZB_NWcjrkRln69LDmdGi6eUFtLl?usp=share_link)
   * [[Virus Stuff|Virus-Stuff]]
-  * [[Lesions|]]
   * [[Histology|]]
   * [[Fixatives|]]
   * [[Waste Management|Waste-Management]]
