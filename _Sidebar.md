@@ -132,6 +132,8 @@
   * [[Antibody Staining| Antibody Staining]]
   * [[Waste Management|Waste-Management]]
   * [[Fixatives|]]
+  * [[Post-Mortem Imaging]]
+  * [[Whole Brain Clearing]]
   
   </details>
 
@@ -147,11 +149,6 @@
   </details>
 
   <details>
-  <summary>Imaging</summary>
-
-  * [[Post-Mortem Imaging]]
-  * [[Whole Brain Clearing]]
-  </details>
 
 #### Electrophysiology
 
