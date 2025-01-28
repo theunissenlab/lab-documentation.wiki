@@ -123,8 +123,9 @@
 #### Surgeries, Histology, Imaging
 
   <details>
-  <summary>Protocols, "how to"s, techniques, and recipes</summary>
+  <summary>Certifications, protocols, techniques, and recipes</summary>
 
+  * [[Surgery Certification|]]
   * [[ How to do a surgery ]]
   * [[ How to do a perfusion ]]
   * [[Virus Stuff|Virus-Stuff]]
@@ -132,7 +133,6 @@
   * [[Histology|]]
   * [[Fixatives|]]
   * [[Waste Management|Waste-Management]]
-  * [[Surgery Certification|]]
   * [[Antibody Staining| Antibody Staining]]
   </details>
 
