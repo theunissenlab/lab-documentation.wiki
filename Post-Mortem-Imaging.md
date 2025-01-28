@@ -1,7 +1,14 @@
 # Imaging and Associated Data Analaysis and Techniques
 
-### After NISSL staining and mounting our sections (which is currently the terminal step for pretty much all of our lab's experiments) we must visualize the brain to either verify our coordinates or verify our lesions or whatever. Thus the pipeline is 1) do experiment (ephys, Ca2+ imaging, lesion) 2) Euthenize and perfuse animal 3) Process tissue / do histology 4) Scan slides and Analyze Histology (post-mortem imaging). 
+### After NISSL staining and mounting our sections (which is currently the terminal step for pretty much all of our lab's experiments) we must visualize the brain to either verify our coordinates or verify our lesions or whatever. Thus the pipeline is 1) do experiment (ephys, Ca2+ imaging, lesion) 2) Euthanize and perfuse animal 3) Process tissue / do histology 4) Scan slides and Analyze Histology (post-mortem imaging). 
 See the Wet Lab pages for information about doing histology.
+
+### To visualize mounted slices on slides, we can use fluorescent microscopes in the biology imaging facility in Barker (http://microscopy.berkeley.edu/)
+Our lab login for the computers (ie, M1 and M2 axioimager) is user: theunissenlab pass: f1nch
+I uploaded instructions here: https://github.com/theunissenlab/lab-documentation/blob/master/Microscope_axoimager_instructions.jpg
+
+We also can use a host of microscopes available in the molecular imaging center [MIC](http://crl.berkeley.edu/molecular-imaging-center/)
+
 
 ### Scanning
 We use the Baymax slide scanner at the MIC.  Access to the MIC is arranged by following these steps:
