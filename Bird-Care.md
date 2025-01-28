@@ -16,7 +16,7 @@ We are trying to keep our big cages limited to between 10 and 20 birds. To maint
 
 ## Cage Cards
 
-We keep cage cards in the colony room with lists of bird by their bands and dates of birth. This is easiest when the [colony database](https://drive.google.com/open?id=1jGdxTUtdelxgMQPR9ov9HyjRb3RQXE0ld3iJ_3gpPhc) is up to date, the tab "Cage Cards" should provide an up to date list of birds in each cage sorted by male/female with their dates of birth. This can be copy pasted, printed, and attached to a card to post on each cage. This should be done whenever the cards are no longer up to date, probably approximately monthly.
+We keep cage cards in the colony room with lists of bird by their bands and dates of birth. This is easiest when the [colony database](https://docs.google.com/spreadsheets/d/1e_IrHA1LonuoCfxdSHxx_M5vEzycm310GY5oFwCKwYc/edit?usp=sharing) is up to date, the tab "Cage Cards" should provide an up to date list of birds in each cage sorted by male/female with their dates of birth. This can be copy pasted, printed, and attached to a card to post on each cage. This should be done whenever the cards are no longer up to date, probably approximately monthly.
 
 ## Other Rooms
 
