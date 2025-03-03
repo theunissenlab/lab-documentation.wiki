@@ -33,6 +33,16 @@ Run this on your local computer (when plump has been added to `~/.ssh/config`) t
 ssh -fN -L 8888:localhost:8888 plump
 ```
 
+To close the tunnel:
+1- find the PID of the tunnel
+```shell
+ps -o pid,cmd|grep "ssh -L"
+```
+2- Send the quit signal
+```shell
+kill -QUIT <pid>
+```
+
 # Important programs
 
 These are the programs you are most likely to work with directly under normal circumstances. Scroll down to "Under the hood programs" to see what other software is running on the computer.
