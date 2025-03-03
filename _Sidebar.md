@@ -48,6 +48,7 @@
   <summary>Computing</summary>
 
   * [[Set up Python | Python ]]
+  * [[Run Python Notebook over ssh | Run-Python-notebook-over-ssh ]]
   * [[Set up MATLAB | ]]
   * [[Using savio (computing cluster) | Using-Savio ]]
   * [[Connecting to our network from savio|Using-Savio#accessing-the-lab-network-from-savio]]
