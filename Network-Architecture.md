@@ -30,6 +30,8 @@ To update this diagram (lucid chart) please go under [lucid](https://lucid.app/l
 | *goats*, *strfinator*  | x  | LKS  | | 10.0.2.x | 32GB RAM  |
 | *sirius*  | x  | LKS  | | 10.0.2.x | 8GB RAM |
 | della17ec9  |   | LKS  | | | Is a printer, settings [here](http://della17ec9/).<br>Connect by USB<br>We once had wireless printing configured but it hasn't worked in a while.  |
+| plump  | x  | 125 NAF | | | Connected to the rest of the network via ssh <br> Runs pecking test |
+| kiwi  | x  | 131 NAF | | | Connected to the rest of the network via vpn <br> Runs OperantEphys |
 | chubbyninja  | x  | 125 NAF | | | Not connected to the rest of the network <br> Runs pecking test |
 | pumpkin  | x  | 125 NAF | | | Not connected to the rest of the network <br> Runs pecking test  |
 
