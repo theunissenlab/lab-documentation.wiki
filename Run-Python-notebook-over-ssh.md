@@ -14,14 +14,14 @@ Open browser on your local machine, input localhost:1234, and copy the token fro
 
 After things are done, CTRL + C to terminate the remote SSH Jupyter server. To stop local machine's port listening on 1234, use netstat to find the PID of process on the port 1234:
 
-# If local is Linux
+## If local is Linux
 sudo netstat -lpn | grep :1234
 kill <PID number>
 For Windows, things are similar:
 
-# If local is Windows, close the terminal directly and reopen one with Administrator:
-## If using CMD
+## If local is Windows, close the terminal directly and reopen one with Administrator:
+### If using CMD
 netstat -ano | findstr :1234
-## If using Powershell
+### If using Powershell
 Get-Process -Id (Get-NetTCPConnection -LocalPort 1234).OwningProcess
 then kill it with taskkill /PID <PID number> /F.
