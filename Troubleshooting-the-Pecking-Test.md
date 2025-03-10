@@ -122,7 +122,7 @@ video_box2 -> video4
 video_box3 -> video6
 
 If one of these hyperlinks is missing then create it using the ln command. for instance:
-`ln -s video_box6 video0`
+`sudo ln -s video0 video_box6`
 Then you can launch again `pecking-test webcam`.
 
 If one or more webcams are still not showing up (usually it is webcam 3 causing problems), try unplugging and replugging the webcam usb from the computer. Be very careful if the pecking tests are already underway - you do not want to accidentally unplug an Arudino usb.
