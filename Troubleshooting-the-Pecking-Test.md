@@ -111,6 +111,12 @@ If supervisor fails to bring the pecking test back up (can check with `peckd sta
 
 Sometimes the webcams lose connection. Sometimes, stopping and starting vlc a few times fixes this issues. To do this, find the window running webcam processes and hit CTRL-C. Then in the Terminal, type `pecking-test webcam`.
 
+Current Mapping of device to boxes (2025/03/10)
+/dev/video0 -> box6
+/dev/video2 -> box5
+/dev/video4 -> box2
+/dev/video6 -> box3
+
 If one or more webcams are still not showing up (usually it is webcam 3 causing problems), try unplugging and replugging the webcam usb from the computer. Be very careful if the pecking tests are already underway - you do not want to accidentally unplug an Arudino usb.
 
 Running `kill $(ps -e | grep vlc | awk '{print $1}')` kills all vlc processes running. adding `-9` will force them to die. Sometimes a hanging vlc process prevents new instances from being created. If the above fail, run `kill -9 $(ps -e | grep vlc | awk '{print $1}')`
