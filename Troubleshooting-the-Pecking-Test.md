@@ -16,13 +16,13 @@ Issues can be grouped into software and audio issues (1-5), issues with the oper
 
 **Component related**
 
-5. Trials starting without bird pecking
+6. Trials starting without bird pecking
 
-6. Double pecks (one peck triggering two trials in quick succession)
+7. Double pecks (one peck triggering two trials in quick succession)
 
 **Computer freezing/crashing**
 
-7. Computer crashing / freezing
+8. Computer crashing / freezing
 
 At the bottom of this page, there is a list of commands and procedures for restarting things
 
@@ -113,15 +113,18 @@ Sometimes the webcams lose connection. Sometimes, stopping and starting vlc a fe
 
 Current Mapping of device to boxes (2025/03/10)
 /dev/video0 -> box6
+
 /dev/video2 -> box5
+
 /dev/video4 -> box2
+
 /dev/video6 -> box3
 
 If one or more webcams are still not showing up (usually it is webcam 3 causing problems), try unplugging and replugging the webcam usb from the computer. Be very careful if the pecking tests are already underway - you do not want to accidentally unplug an Arudino usb.
 
 Running `kill $(ps -e | grep vlc | awk '{print $1}')` kills all vlc processes running. adding `-9` will force them to die. Sometimes a hanging vlc process prevents new instances from being created. If the above fail, run `kill -9 $(ps -e | grep vlc | awk '{print $1}')`
 
-## 4 No sound coming from speakers
+## 5 No sound coming from speakers
 
 This can be caused by many things. Here are things to try that might lead you to a solution.
 
@@ -137,7 +140,7 @@ This can be caused by many things. Here are things to try that might lead you to
 
 7. Check all devices that can work as sound cards with `cat /proc/asound/cards`. To check the usb devices type `lsusb`
 
-## 5 Microphones not recording or other microphone issues
+## 6 Microphones not recording or other microphone issues
 
 The microphones as of Jan 2021 are phantom powered Shure microphones. Check that the +48V light is red on the audio interface to verify that phantom power is being supplied (switch is on the back).
 
@@ -145,17 +148,17 @@ The most likely issue with microphones is that you are running the cables into t
 
 # Known component issues
 
-## 5 Trials starting without bird pecking
+## 7 Trials starting without bird pecking
 
 If trials are triggering themselves over and over without the bird pecking for them, the key is probably stuck. It is possible seeds may have gotten into the button's mechanism. You may need to unscrew the casing around the button to clean it out.
 
-## 6 Double pecks (one peck triggering two trials in quick succession)
+## 8 Double pecks (one peck triggering two trials in quick succession)
 
 You may observe that sometimes one peck may trigger multiple trials in quick succession. Sometimes birds naturally will peck twice in quick succession but if you look closely you might see that the bird is only pecking once. This might mean the button is overly sensitive.
 
 While physically tightening the button (screwing it in more) might help, it is hard to tune without making the button too hard to press. Right now we currently just let it be and during preprocessing of the data we remove double pecks (with a threshold of about 200ms) - if a second peck comes in faster than this interval, we reject the preceding trial (code in [pecking_analysis repo](https://github.com/theunissenlab/pecking_analysis/tree/master/pecking_analysis)).
 
-## 7 Computer freezing and crashing
+## 9 Computer freezing and crashing
 
 The new computer has a reputation for crashing and freezing. There have been a variety of reasons for the crashing we think we have observed
 
