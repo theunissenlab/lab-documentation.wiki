@@ -111,14 +111,19 @@ If supervisor fails to bring the pecking test back up (can check with `peckd sta
 
 Sometimes the webcams lose connection. Sometimes, stopping and starting vlc a few times fixes this issues. To do this, find the window running webcam processes and hit CTRL-C. Then in the Terminal, type `pecking-test webcam`.
 
-Current Mapping of device to boxes (2025/03/10)
-/dev/video0 -> box6
+Webcams are mounted and mapped using hyperlinks under `/dev` (ex: `\dev\video0`). Check that webcams are connected using VLC then check that each box has its hyperlink. Current Mapping of device to boxes (2025/03/10):
 
-/dev/video2 -> box5
+video_box6 -> video0
 
-/dev/video4 -> box2
+video_box5 -> video2
 
-/dev/video6 -> box3
+video_box2 -> video4
+
+video_box3 -> video6
+
+If one of these hyperlinks is missing then create it using the ln command. for instance:
+`ln -s video_box6 video0`
+Then you can launch again `pecking-test webcam`.
 
 If one or more webcams are still not showing up (usually it is webcam 3 causing problems), try unplugging and replugging the webcam usb from the computer. Be very careful if the pecking tests are already underway - you do not want to accidentally unplug an Arudino usb.
 
