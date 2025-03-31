@@ -16,11 +16,13 @@ Refer to this page for instructions, make sure you select the appropriate instru
 
 
 
+
 ## 1.2 - Setup github ssh token on your lab accounts under both the TLab network and Condor network:
 
 https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
 Note: you will have to restart the ssh agent each time you login (`eval "$(ssh-agent -s)"`) unless you do the following: (Ask LT!!)
+
 
 
 
@@ -47,11 +49,13 @@ and then install the source code
 `pip install -e .`
 
 
+
 Copy probes to kilosort probe dir: Kilosort stores prb files for probes in ~/.kilosort/probes.
 
 from songephys directory, copy the probes to the kilosort directory
 
 `cp probes/* ~/.kilosort/probes`
+
 
 
 
@@ -68,6 +72,7 @@ Open your bashrc file (~/.bashrc) with your preferred editor (vi, vim) and add t
 `export PATH="/nfs/zdrive/<username>/<codeFolder>/songephys/bin":$PATH` This is the path to the code you cloned from github at step 3 on this network
 
 
+
 ### Under TLab subnetwork (login to your main desktop machine before setting these):
 
 Open your bashrc file (~/.bashrc) with your preferred editor (vi, vim) and add the following lines:
@@ -77,6 +82,7 @@ Open your bashrc file (~/.bashrc) with your preferred editor (vi, vim) and add t
 `export SONGEPHYS_DIR="/path/to/local/ssd/"` (ex: on corvus `/mnt/Data/<username>/songephys-data/`) This is a path to a local SSD storage on which you want to refer to when running local code on your desktop machine and avoid data transfer over to condor
 
 `export PATH="/auto/fhome/<username>/<codefolder>/songephys/bin":$PATH` This is the path to the code you cloned from github at step 3 on this network
+
 
 
 
