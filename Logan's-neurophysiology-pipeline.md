@@ -37,8 +37,9 @@ Note: you will have to restart the ssh agent each time you login (`eval "$(ssh-a
 
 Copy probes to kilosort probe dir: Kilosort stores prb files for probes in ~/.kilosort/probes.
 
-from songephys directory in your code folder, copy the probes to the kilosort directory
+from songephys directory in your code folder, copy the probes to a kilosort directory you make at the root
 
+- `mkdir -p ~/.kilosort/probes`
 - `cp probes/* ~/.kilosort/probes`
 
 Pull strfpy from github in your code directory:
