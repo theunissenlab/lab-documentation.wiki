@@ -76,6 +76,8 @@ Open your bashrc file (~/.bashrc) with your preferred editor (vi, vim) and add t
 NOTE: for these changes to take effect you must close and reopen your terminal connection (logout and ssh again)
 
 
+## 1.5 - Install Phy (manual curator for spike sorting) on your TLab account
+Follow the installation instruction in the readme of the official GitHub page for Phy: https://github.com/cortex-lab/phy
 
 # 2 - Process the data of your experiment
 
@@ -183,14 +185,33 @@ _`conda activate song` Activate your environment_
 
 
 
-## 2.4 Spike sorting
+## 2.4 - Spike sorting
 
-from the Experiment working directory (on Condor or on your local machine if you did step 2.3):
+### 2.4.1 - Running kilo sort on your data
+From the Experiment working directory (on Condor or on your local machine if you did step 2.3):
 
 _If not already done during that terminal session:_
 
 _`conda activate song` Activate your environment_
 
-`song sort-singlesite <site> -d ks4_<intials>_<date>` This will copy the binary files if you are on a local desktop machine from Condor to a new `raw` folder in your site folder, and run spike sorting, saving the output of kilosort in the folder ks4_<intials>_<date>.
-Known issue with `sort-singlesite`: it imports the module suss-sorter which is not set up in your song environment. If the command fail with the error calls 
+`song sort-singlesite /sites/<SITENAME> -d ks4_<intials>_<date>` SITENAME is for instance: ColCol000000S__yymmdd_hhmmss_site1_op_pb. This command will copy the binary files if you are on a local desktop machine from Condor to a new `raw` folder in your site folder, and run spike sorting, saving the output of kilosort in the folder ks4_<intials>_<date>. You will find in this folder one folder per shank. They each have been spike sorted independently.
+
+Known issue with `sort-singlesite`: it imports the module suss-sorter which is not set up in your song environment. If the command fails with the following error: `ModuleNotFoundError: No module named 'suss'`
+
+pip install suss from your code directory:
+- `cd $PATH`
+- `cd ..`
+- `cd ..`
+- `pip install git+ssh://git@github.com/theunissenlab/suss-sorter.git`
+
+### 2.4.2 - Manual curation of spike sorting with Phy
+From the Experiment working directory where you ran kilosort (on Condor or on your local machine if you did step 2.3):
+- `cd /sites/<SITENAME>/ks4_<intials>_<date>/shank_0` Go to the first shank directory
+- `phy template-gui params.py` launch manual curation with phy on first shank data
+
+- `cd /sites/<SITENAME>/ks4_<intials>_<date>/shank_1` Go to the second shank directory
+- `phy template-gui params.py` launch manual curation with phy on second shank data
+
+
+### 2.4.3 - Transfer data back to Condor working directory and update nwb file
 Once this finishes, you can then make a local nwb file that has the sorting info as well
