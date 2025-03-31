@@ -175,22 +175,20 @@ _`conda activate song` Activate your environment_
 
 `cd OperantEphys/<BIRDNAME>` 
 
-`song create-remote-config <path/to/condor/project>`
+`song create-remote-config <path/to/condor/working/directory>/OperantEphys/<BIRDNAME>` Remember that your working directory under condor was set at step 1.4.1 as `/mnt/condor/<username>/songephys_data/`. Here you CANNOT use the $SONGEPHYS_DIR variable because under the TLab network it points to the working directory you are currently in and not to your working directory under Condor.
 
-the path to remote project should be a path to the project hosted on a  different machine
+`ls $SONGEPHYS_DIR/OperantEphys/<BIRDNAME>` Confirm that `remote_config.yaml` now exists in your local working directory for that experiment
 
-e.g. `/nfs/condor/lthomas/songephys_data/OperantEpyhs/RedYel9608M` 
+`song list-sites` will list all the sites you processed on Condor at step 2.2 although you are on a different machine and nothing is in your working directory for now but your remote_config.yaml file -> The set up is working!
 
-Confirm that `remote_config.yaml` now exists
 
-You can confirm that this setup worked by running
 
-`song list-sites`
+## 2.4 Spike sorting
 
-### Spike sorting
+from the Experiment working directory (on Condor or on your local machine if you did step 2.3):
 
-from the project directory (remote or local) run
+_If not already done during that terminal session:_
 
-`song sort-singlesite <site> -d ks4_<intials>_<date>`
+_`conda activate song` Activate your environment_
 
-This will copy the binary if you are remote, and run spike sorting. Once this finishes, you can then make a local nwb file that has the sorting info as well
+`song sort-singlesite <site> -d ks4_<intials>_<date>` This will copy the binary files if you are on a local desktop machine to , and run spike sorting. Once this finishes, you can then make a local nwb file that has the sorting info as well
