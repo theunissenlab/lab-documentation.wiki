@@ -11,13 +11,13 @@
 
 Note: The network is organized as 2 separate (but connected) subnetworks: The TLab network that you access from any desktop machine (ex aquilla, corvus..) and the data servers (ex condor). Any environment, software that you install under your account in one subnetwork will NOT "propagate" to the other and you will have to set them independently. 
 
-## 1.1 - Install mini conda on your lab accounts under both the TLab network and Condor network:
+> ## 1.1 - Install mini conda on your lab accounts under both the TLab network and Condor network:
 Refer to this page for instructions, make sure you select the appropriate instructions (linux): https://www.anaconda.com/docs/getting-started/miniconda/install#macos-linux-installation
 
 
 
 
-## 1.2 - Setup github ssh token on your lab accounts under both the TLab network and Condor network:
+> ## 1.2 - Setup github ssh token on your lab accounts under both the TLab network and Condor network:
 
 https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
@@ -26,7 +26,7 @@ Note: you will have to restart the ssh agent each time you login (`eval "$(ssh-a
 
 
 
-## 1.3 - Creating songephys environment on your lab accounts under both the TLab network and Condor network:
+> ## 1.3 - Creating songephys environment on your lab accounts under both the TLab network and Condor network:
 
 Clone the songephys github where you store your code (ex: `auto/fhome/username/code` or `/nfs/zdrive/username/code`):
 
@@ -86,29 +86,31 @@ Open your bashrc file (~/.bashrc) with your preferred editor (vi, vim) and add t
 
 # 2 - Process the data of your experiment
 
-## 2.1 - Initial setup for an experiment
+## 2.1 - Initial setup for an experiment (on Condor subnetwork)
 
 Once your data is copied into `/mnt/condor/Data`
 
-You can make your experiment folder under the condor subnetwork (ssh to condor to do these steps):
+> ### 2.1.1 - Make your experiment folder under the condor subnetwork
 
-`cd $SONGEPHYS_DIR`
+`ssh condor`
 
-`mkdir -p OperantEphys/<BIRDNAME>`
+`conda activate song` Activate your environment
 
-`song create-config OperantEphys/<BIRDNAME>`
+`cd $SONGEPHYS_DIR` Go to root of the path to your own data folder under Condor
 
-This makes a project config file at `OperantEphys/<BIRDNAME>/project_config.yaml`
+`mkdir -p OperantEphys/<BIRDNAME>` Make the folder for that experiment (=bird)
 
-Edit that to reflect accurate ML position of electrodes, and probe name. H10 is the standard cambridge probe
+`song create-config OperantEphys/<BIRDNAME>` Create a project config file at `OperantEphys/<BIRDNAME>/project_config.yaml`
 
-You can then generate filelists for this bird. Go to your data directory e.g `/mnt/condor/Data/<BIRDNAME>`
+Edit that file to reflect accurate ML position of electrodes, and probe name. H10 is the standard Cambridge probe
 
-and run command `song gen-filelists`
+_You can then generate filelists for this bird. Go to your data directory e.g `/mnt/condor/Data/<BIRDNAME>`_
+
+_and run command `song gen-filelists`_
 
 
 
-### Setting up a site
+## 2.2 - Setting up a site 
 
 Now that we have a project, we can make our first site
 
