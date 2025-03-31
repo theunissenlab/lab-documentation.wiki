@@ -117,7 +117,7 @@ _If not already done during that terminal session:_
 - _`ssh condor`_
 - _`conda activate song` Activate your environment_
 
--`cd $SONGEPHYS_DIR/OperantEphys/<BIRDNAME>` or `cd /mnt/condor/<USERNAME>/songephys_data/OperantEphys/<BIRDNAME>` Go to your 
+- `cd $SONGEPHYS_DIR/OperantEphys/<BIRDNAME>` or `cd /mnt/condor/<USERNAME>/songephys_data/OperantEphys/<BIRDNAME>` Go to your 
 working directory on Condor subnetwork
 - `mkdir sites` Create a directory to store your data for each site
 
@@ -145,6 +145,8 @@ You can check the sites that you have set-up so far by running the following com
 
 - `song gen-singlesite-files sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generate all binary files necessary to spike sort with Kilosort
 
+- `song gen-nwb sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generate an nwb file that combine all the binary files of that site and create a unique structured dataset in the nwb format
+
 
 
 
@@ -166,7 +168,7 @@ _If not already done during that terminal session:_
 
 ## 2.4 - Spike sorting
 
-### 2.4.1 - Running kilo sort on your data
+### 2.4.1 - Running kilosort on your data
 From the Experiment working directory (on Condor or on your local machine if you did step 2.3):
 
 _If not already done during that terminal session:_
@@ -191,5 +193,6 @@ From the Experiment working directory where you ran kilosort (on Condor or on yo
 - `phy template-gui params.py` launch manual curation with phy on second shank data
 
 
-### 2.4.3 - Transfer data back to Condor working directory and update nwb file
+### 2.4.3 - Transfer data back to Condor working directory and create an updated nwb file with spike sorting results
+
 Once this finishes, you can then make a local nwb file that has the sorting info as well
