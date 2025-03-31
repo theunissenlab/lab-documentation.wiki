@@ -191,4 +191,6 @@ _If not already done during that terminal session:_
 
 _`conda activate song` Activate your environment_
 
-`song sort-singlesite <site> -d ks4_<intials>_<date>` This will copy the binary files if you are on a local desktop machine to , and run spike sorting. Once this finishes, you can then make a local nwb file that has the sorting info as well
+`song sort-singlesite <site> -d ks4_<intials>_<date>` This will copy the binary files if you are on a local desktop machine from Condor to a new `raw` folder in your site folder, and run spike sorting, saving the output of kilosort in the folder ks4_<intials>_<date>.
+Known issue with `sort-singlesite`: it imports the module suss-sorter which is not set up in your song environment. If the command fail with the error calls 
+Once this finishes, you can then make a local nwb file that has the sorting info as well
