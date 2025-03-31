@@ -17,7 +17,7 @@ Refer to this page for instructions, make sure you select the appropriate instru
 
 
 
-> ## 1.2 - Setup github ssh token on your lab accounts under both the TLab network and Condor network:
+## 1.2 - Setup github ssh token on your lab accounts under both the TLab network and Condor network:
 
 https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
@@ -26,7 +26,7 @@ Note: you will have to restart the ssh agent each time you login (`eval "$(ssh-a
 
 
 
-> ## 1.3 - Creating songephys environment on your lab accounts under both the TLab network and Condor network:
+## 1.3 - Creating songephys environment on your lab accounts under both the TLab network and Condor network:
 
 Clone the songephys github where you store your code (ex: `auto/fhome/username/code` or `/nfs/zdrive/username/code`):
 
@@ -90,7 +90,8 @@ Open your bashrc file (~/.bashrc) with your preferred editor (vi, vim) and add t
 
 Once your data is copied into `/mnt/condor/Data`
 
-> ### 2.1.1 - Make your experiment folder under the condor subnetwork
+
+### 2.1.1 - Make your experiment folder under the condor subnetwork
 
 `ssh condor`
 
@@ -104,9 +105,20 @@ Once your data is copied into `/mnt/condor/Data`
 
 Edit that file to reflect accurate ML position of electrodes, and probe name. H10 is the standard Cambridge probe
 
-_You can then generate filelists for this bird. Go to your data directory e.g `/mnt/condor/Data/<BIRDNAME>`_
 
-_and run command `song gen-filelists`_
+### 2.1.2 - Generate filelists for this experiment (=bird).
+
+ssh to condor and activate your song environment if not already done
+
+`ssh condor`
+
+`conda activate song` Activate your environment
+
+`cd $DATA_DIR/OperantEphys/<BIRDNAME>` Go to your data directory e.g `/mnt/condor/Data/OperantEphys/<BIRDNAME>`
+
+`song gen-filelists` generate txt files in `$DATA_DIR/OperantEphys/<BIRDNAME>/filelists`, 1 file per rhd folder in your raw directory (= 1 file per continuous recording with the Intan software = recording session). Each of these files contains the path to all files related to that recording session with respect to the experiment path `$DATA_DIR/OperantEphys/<BIRDNAME>/`:
+the name of the settings file\n
+
 
 
 
