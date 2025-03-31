@@ -143,15 +143,15 @@ You can check the sites that you have set-up so far by running the following com
 - `song list-sites`
 
 
-- `song gen-singlesite-files sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generate all binary files necessary to spike sort with Kilosort
+- `song gen-singlesite-files sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generate all binary files necessary to spike sort with Kilosort in a new `raw` folder. 
 
-- `song gen-nwb sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generate an nwb file that combine all the binary files of that site and create a unique structured dataset in the nwb format
+- `song gen-nwb sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generate an nwb file that combine all the binary files of that site and create a unique structured dataset in the nwb format.
 
 
 
 
 ## 2.3 - Processing data directly on a desktop machine instead of on Condor
-This is useful whenever you want to work on your data locally but want to avoid the slow data transfer between your local desktop machine and Condor, for instance to run Kilosort locally instead of over Condor).
+This is useful whenever you want to work on your data locally but want to avoid the slow data transfer between your local desktop machine and Condor, for instance to run Kilosort locally instead of over Condor and to run phy). Better do this step now because in the end you will want your data to be local for phy manual curation (see 2.4.2).
 
 On the machine you want to do processing (e.g. spike sorting on a local machine) and in the folder you set as being your local working folder at step 1.4.2 ($SONGEPHYS_DIR):
 
@@ -160,7 +160,7 @@ _If not already done during that terminal session:_
 
 - `mkdir -p OperantEphys/<BIRDNAME>` make a director for Ephys data and then a directory for the bird. BIRDNAME should be the same as the one you set in your raw data directory on Condor 
 - `cd OperantEphys/<BIRDNAME>` 
-- `song create-remote-config <path/to/condor/working/directory>/OperantEphys/<BIRDNAME>` Remember that your working directory under condor was set at step 1.4.1 as `/mnt/condor/<username>/songephys_data/`. Here you CANNOT use the $SONGEPHYS_DIR variable because under the TLab network it points to the working directory you are currently in and not to your working directory under Condor.
+- `song create-remote-config <path/to/condor/working/directory>/OperantEphys/<BIRDNAME>` Remember that your working directory under condor was set at step 1.4.1 as `/mnt/condor/<USERNAME>/songephys_data/`. Here you CANNOT use the $SONGEPHYS_DIR variable because under the TLab network it points to the working directory you are currently in and not to your working directory under Condor.
 - `ls $SONGEPHYS_DIR/OperantEphys/<BIRDNAME>` Confirm that `remote_config.yaml` now exists in your local working directory for that experiment
 - `song list-sites` will list all the sites you processed on Condor at step 2.2 although you are on a different machine and nothing is in your working directory for now but your remote_config.yaml file -> The set up is working!
 
@@ -185,7 +185,8 @@ pip install suss from your code directory:
 - `pip install git+ssh://git@github.com/theunissenlab/suss-sorter.git`
 
 ### 2.4.2 - Manual curation of spike sorting with Phy
-From the Experiment working directory where you ran kilosort (on Condor or on your local machine if you did step 2.3):
+At this point you want to work in a local machine working directory and not on Condor, so go to step 2.3 if you did not do that already. You also will have to copy your `raw` folder that contains all the binary files from your Condor working directory to your local machine working directory. 
+From the Experiment working directory on your local machine:
 - `cd /sites/<SITENAME>/ks4_<intials>_<date>/shank_0` Go to the first shank directory
 - `phy template-gui params.py` launch manual curation with phy on first shank data
 
@@ -194,5 +195,6 @@ From the Experiment working directory where you ran kilosort (on Condor or on yo
 
 
 ### 2.4.3 - Transfer data back to Condor working directory and create an updated nwb file with spike sorting results
-
+From your Experiment working directory on TLab ($SONGEPHYS_DIR/OperantEphys/<BIRDNAME>)
+- `rsync --progress -rv --exclude=".*/" sites/<SITENAME>/ks4_final/ /mnt/condor/<USERNAME>/songephys_data/OperantEphys/<BIRDNAME>/sites/<SITENAME>/<SORT_RESULT_NAME>`
 Once this finishes, you can then make a local nwb file that has the sorting info as well
