@@ -11,7 +11,7 @@
 
 Note: The network is organized as 2 separate (but connected) subnetworks: The TLab network that you access from any desktop machine (ex aquilla, corvus..) and the data servers (ex condor). Any environment, software that you install under your account in one subnetwork will NOT "propagate" to the other and you will have to set them independently. 
 
-## 1.1. Install mini conda on your lab accounts under both the TLab network and Condor network:
+## 1.1 - Install mini conda on your lab accounts under both the TLab network and Condor network:
 Refer to this page for instructions, make sure you select the appropriate instructions (linux): https://www.anaconda.com/docs/getting-started/miniconda/install#macos-linux-installation
 
 
@@ -28,31 +28,21 @@ Note: you will have to restart the ssh agent each time you login (`eval "$(ssh-a
 
 ## 1.3 - Creating songephys environment on your lab accounts under both the TLab network and Condor network:
 
-Clone the songephys github where you store your code (ex: `auto/fhome/username/code` or `/nfs/zdrive/username/code`):
+`git clone -b songephys-module [git@github.com](mailto:git@github.com):theunissenlab/songephys` Clone the songephys github where you store your code (ex: `auto/fhome/username/code` or `/nfs/zdrive/username/code`):
 
-`git clone -b songephys-module [git@github.com](mailto:git@github.com):theunissenlab/songephys`
+`cd songephys` Go into the directory
 
-then go into the directory:
+`conda env create -f environment.yml` Build the environment
 
-`cd songephys` 
+`conda activate song` Activate the environment
 
-and build the environment
-
-`conda env create -f environment.yml`
-
-then activate the environment
-
-`conda activate song`
-
-and then install the source code
-
-`pip install -e .`
+`pip install -e .` Install the source code
 
 
 
 Copy probes to kilosort probe dir: Kilosort stores prb files for probes in ~/.kilosort/probes.
 
-from songephys directory, copy the probes to the kilosort directory
+from songephys directory in your code folder, copy the probes to the kilosort directory
 
 `cp probes/* ~/.kilosort/probes`
 
@@ -66,10 +56,11 @@ Open your bashrc file (~/.bashrc) with your preferred editor (vi, vim) and add t
 
 `export DATA_DIR="/mnt/condor/Data/"` This is the root path to the raw data folder where data are transferred to from the acquisition computer in 131. These data are never touched after transfer. The exact path to raw data for a given experiment (=bird) is `/mnt/condor/Data/OperantEphys/<Birdname>`
 
-`export SONGEPHYS_DIR="/mnt/condor/<username>/songephys_data/"` This is the path to the folder where you will append your analysis results in your own directory (ex spike sorting etc...)
+`export SONGEPHYS_DIR="/mnt/condor/<username>/songephys_data/"` This is the path to your working directory under condor where you will append your analysis results in your own directory (ex spike sorting etc...)
 
-`export PATH="/nfs/zdrive/<username>/<codeFolder>/songephys/bin":$PATH` This is the path to the code you cloned from github at step 3 on this network
+`export PATH="/nfs/zdrive/<username>/<codeFolder>/songephys/bin":$PATH` This is the path to the code you cloned from github at step 1.3 on Condor network
 
+NOTE: for these changes to take effect you must close and reopen your terminal connection (logout and ssh again)
 
 
 ### 1.4.2 - Under TLab subnetwork (login to your main desktop machine before setting these):
@@ -78,9 +69,11 @@ Open your bashrc file (~/.bashrc) with your preferred editor (vi, vim) and add t
 
 `export DATA_DIR="/mnt/condor/Data/"` This is the root path to the raw data folder where data are transferred to from the acquisition computer in 131. These data are never touched after transfer. The exact path to raw data for a given experiment (=bird) is `/mnt/condor/Data/OperantEphys/<Birdname>`
 
-`export SONGEPHYS_DIR="/path/to/local/ssd/"` (ex: on corvus `/mnt/Data/<username>/songephys-data/`) This is a path to a local SSD storage on which you want to refer to when running local code on your desktop machine and avoid data transfer over to condor
+`export SONGEPHYS_DIR="/path/to/local/ssd/"` (ex: on corvus `/mnt/Data/<username>/songephys-data/`) This is a path to your local working directory, a local SSD storage on which you want to refer to when running local code on your desktop machine and avoid data transfer over to Condor
 
-`export PATH="/auto/fhome/<username>/<codefolder>/songephys/bin":$PATH` This is the path to the code you cloned from github at step 3 on this network
+`export PATH="/auto/fhome/<username>/<codefolder>/songephys/bin":$PATH` This is the path to the code you cloned from github at step 1.3 on TLab network
+
+NOTE: for these changes to take effect you must close and reopen your terminal connection (logout and ssh again)
 
 
 
@@ -106,91 +99,85 @@ Once your data is copied into `/mnt/condor/Data`
 Edit that file to reflect accurate ML position of electrodes, and probe name. H10 is the standard Cambridge probe
 
 
-### 2.1.2 - Generate filelists for this experiment (=bird).
+### 2.1.2 - Generate file lists for this experiment (=bird).
 
-ssh to condor and activate your song environment if not already done
+_If not already done during that terminal session:_
 
-`ssh condor`
+_`ssh condor`_
 
-`conda activate song` Activate your environment
+_`conda activate song` Activate your environment_
 
 `cd $DATA_DIR/OperantEphys/<BIRDNAME>` Go to your data directory e.g `/mnt/condor/Data/OperantEphys/<BIRDNAME>`
 
-`song gen-filelists` generate txt files in `$DATA_DIR/OperantEphys/<BIRDNAME>/filelists`, 1 file per rhd folder in your raw directory (= 1 file per continuous recording with the Intan software = recording session). Each of these files contains the path to all files related to that recording session with respect to the experiment path `$DATA_DIR/OperantEphys/<BIRDNAME>/`:
-the name of the settings file\n
+`song gen-filelists` generate txt files in `$DATA_DIR/OperantEphys/<BIRDNAME>/filelists`, 1 file per rhd folder in your raw directory (= 1 file per continuous recording with the Intan software = recording session = site). Each of these files lists the path to all files related to that recording session with respect to the experiment path `$DATA_DIR/OperantEphys/<BIRDNAME>/`: name of the settings file, names of the rhd files recorded during that session, names of the pyoperant files recorded during that session.
+
+The analysis code relies on these lists of files to map neural recordings with behavior and playback data. Because you copy these when you analyze each of the recording session, you can at this point modify them if you want for instance ignore certain pyoperant data.
 
 
 
 
-## 2.2 - Setting up a site 
+## 2.2 - Setting up and obtaining binary versions of neural recordings for a site = recording session = continuous recording session under Intan
 
-Now that we have a project, we can make our first site
+All the automatically detected sites are listed as txt files (generated above, see 2.1.2) in your raw directory: `$DATA_DIR/OperantEphys/<BIRDNAME>/filelists`
 
-We can see all the automatically detected sites by looking in `/mnt/condor/Data/OperantEphys/<BIRDNAME>/filelists`
+From now on you will not be writing to your raw directory but to your working directory under condor (`$SONGEPHYS_DIR/OperantEphys/<BIRDNAME>`). You will obtain and save your neural recordings for each site as binary files which are the input format to the spike sorting algorithm Kilosort.
 
-first, make your site directory, 
+_If not already done during that terminal session:_
 
-`cd $SONGEPHYS_DIR/OperantEphys/<BIRDNAME>`
+_`ssh condor`_
 
-or
+_`conda activate song` Activate your environment_
 
-`cd /mnt/condor/user/songephys_data/OperantEphys/<BIRDNAME>`
+`cd $SONGEPHYS_DIR/OperantEphys/<BIRDNAME>` or `cd /mnt/condor/<USERNAME>/songephys_data/OperantEphys/<BIRDNAME>` Go to your 
+working directory on Condor subnetwork
 
-`mkdir sites` 
+`mkdir sites` Create a directory to store your data for each site
 
-now pick one of the filelists, and make a site directory for that filelist
+For each site listed under `$DATA_DIR/OperantEphys/<BIRDNAME>/filelists`, you want to create a directory for that site, copy the txt file listing all the files related to that sites in this directory (here is the option to modify that txt file if you want the analysis code to ignore some problematic rhd files, pyoperant files etc...) and create a site config. For example let's create a site for `filelists/ColCol000000S__yymmdd_hhmmss.txt` where ColCol000000S is <BIRDNAME>:
 
-lets say, you want to make a site for `filelists/RedXXX19XXM__241122_135651.txt`
+`mkdir sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Create a site directory (the name can be whatever you want, but make it descriptive)
 
-first, you make a site directory (the name can be whatever you want, but make it descriptive
+`cp $DATA_DIR/OperantEphys/ColCol000000S/filelists/ColCol000000S__yymmdd_hhmmss.txt sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb/filelist.txt` Copy the file list into the site directory
 
-`mkdir sites/RedXXX19XXM_241122_135651_site1_op_pb`
+`song create-site sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb --auto --depth 2.00` Create a site config file (site_config.yaml) inside this site directory and specify the recording depth at 2.00 mm (change that to be your own recording depth!)
 
-Then copy the filelist into the site directory
+At this point, you can add `bad_channels` to the site config site_config.yaml (use your favorite Terminal editor, vi or vim or else)
+Example:
+``bad_channels:`
+`- 8`
+`- 10`
+`- 14`
+`- 16`
+`- 20`
+`- 22`
+`- 25`
+`- 63``
 
-`cp /mnt/condor/Data/OperantEphys/RedXXX19XXM/filelists/RedXXX19XXM__241122_135651.txt sites/RedXXX19XXM_241122_135651_site1_op_pb/filelist.txt`
-
-To create a site config run this command
-
-`song create-site sites/RedXXX19XXM_241122_135651_site1_op_pb --auto --depth 2.00`
-
-At this point, you can add `bad_channels` to the site config
-
-`bad_channels:
-- 8
-- 10
-- 14
-- 16
-- 20
-- 22
-- 25
-- 63`
-
-Then generate binaries for the whole site using this command:
-
-`song gen-singlesite-files sites/RedXXX19XXM_241122_135651_site1_op_pb`
-
-## Helpful song functions
-
+You can check the sites that you have set-up so far by running the following command from the experiment directory (`$SONGEPHYS_DIR/OperantEphys/<BIRDNAME>`): 
 `song list-sites`
 
-If run from the project directory, will list the sites in the project (even if you are remote and have not copied the sites
 
-## Starting a remote processing directory
+`song gen-singlesite-files sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generate all binary files necessary to spike sort with Kilosort
 
-On the machine you want to do remote processing (e.g. spike sorting on a local machine)
 
-make a project dir (should be the same as the project dir on condor or wherever your data is)
 
-for me, this is `/aquilla_ssd/lthomas/songephys_data/OperantEphys/`
 
-`mkdir RedYel9608M`
+## 2.3 - Processing data directly on a desktop machine instead of on Condor
+This is useful whenever you want to work on your data locally but want to avoid the slow data transfer between your local desktop machine and Condor, for instance to run Kilosort locally instead of over Condor).
 
-from the project dir (should be empty) run 
+On the machine you want to do processing (e.g. spike sorting on a local machine) and in the folder you set as being your local working folder at step 1.4.2 ($SONGEPHYS_DIR):
+
+_If not already done during that terminal session:_
+
+_`conda activate song` Activate your environment_
+
+`mkdir -p OperantEphys/<BIRDNAME>` make a director for Ephys data and then a directory for the bird. BIRDNAME should be the same as the one you set in your raw data directory on Condor 
+
+`cd OperantEphys/<BIRDNAME>` 
 
 `song create-remote-config <path/to/condor/project>`
 
-the path to remote project should be a path to the project hosted ona  different machine
+the path to remote project should be a path to the project hosted on a  different machine
 
 e.g. `/nfs/condor/lthomas/songephys_data/OperantEpyhs/RedYel9608M` 
 
