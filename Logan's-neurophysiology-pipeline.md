@@ -45,6 +45,9 @@ from songephys directory in your code folder, copy the probes to a kilosort dire
 Pull strfpy from github in your code directory:
 - `git clone git@github.com:theunissenlab/strfPy.git` 
 
+NOTE from JEE: I had to do a total hack so python can find that code when generating the nwb files: in my .bashrc: export PYTHONPATH="/nfs/zdrive/julie/Code/strfPy/module"
+then I had to change in the file strfPy/module/strfpy/preprocSound.py the command  from module.strfpy.timeFreq import timefreq, timefreq_raw to from strfpy.timeFreq import timefreq, timefreq_raw
+
 
 
 ## 1.4 - Setting up environment variables for the paths under your two accounts:
