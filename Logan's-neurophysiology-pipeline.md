@@ -181,7 +181,7 @@ From the Experiment working directory (on Condor or on your local machine if you
 _If not already done during that terminal session:_
 - _`conda activate song` Activate your environment_
 
-- `song sort-singlesite /sites/<SITENAME> -d ks4_<intials>_<date>` SITENAME is for instance: ColCol000000S__yymmdd_hhmmss_site1_op_pb. This command will copy the binary files if you are on a local desktop machine from Condor to a new `raw` folder in your site folder, and run spike sorting, saving the output of kilosort in the folder ks4_<intials>_<date>. You will find in this folder one folder per shank. They each have been spike sorted independently.
+- `song sort-singlesite /sites/<SITENAME> -d ks4_<intials>_<date>` SITENAME is for instance: ColCol000000S__yymmdd_hhmmss_site1_op_pb. This command will copy the binary files if you are on a local desktop machine from Condor to a new `raw` folder in your site folder, and run spike sorting, saving the output of kilosort in the folder `ks4_<intials>_<date>`. In this folder, You will find one folder per shank. They each have been spike sorted independently.
 
 Known issue with `sort-singlesite`: it imports the module suss-sorter which is not set up in your song environment. If the command fails with the following error: `ModuleNotFoundError: No module named 'suss'`
 
