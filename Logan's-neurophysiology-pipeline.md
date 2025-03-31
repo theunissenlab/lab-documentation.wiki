@@ -58,10 +58,9 @@ from songephys directory, copy the probes to the kilosort directory
 
 
 
-
 ## 1.4 - Setting up environment variables for the paths under your two accounts:
 
-### Under Condor subnetwork (login to condor before setting these)
+### 1.4.1 - Under Condor subnetwork (login to condor before setting these)
 
 Open your bashrc file (~/.bashrc) with your preferred editor (vi, vim) and add the following lines:
 
@@ -73,7 +72,7 @@ Open your bashrc file (~/.bashrc) with your preferred editor (vi, vim) and add t
 
 
 
-### Under TLab subnetwork (login to your main desktop machine before setting these):
+### 1.4.2 - Under TLab subnetwork (login to your main desktop machine before setting these):
 
 Open your bashrc file (~/.bashrc) with your preferred editor (vi, vim) and add the following lines:
 
@@ -82,9 +81,6 @@ Open your bashrc file (~/.bashrc) with your preferred editor (vi, vim) and add t
 `export SONGEPHYS_DIR="/path/to/local/ssd/"` (ex: on corvus `/mnt/Data/<username>/songephys-data/`) This is a path to a local SSD storage on which you want to refer to when running local code on your desktop machine and avoid data transfer over to condor
 
 `export PATH="/auto/fhome/<username>/<codefolder>/songephys/bin":$PATH` This is the path to the code you cloned from github at step 3 on this network
-
-
-
 
 
 
