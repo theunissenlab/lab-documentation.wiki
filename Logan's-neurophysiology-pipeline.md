@@ -35,12 +35,14 @@ Note: you will have to restart the ssh agent each time you login (`eval "$(ssh-a
 - `pip install -e .` Install the source code
 
 
-
 Copy probes to kilosort probe dir: Kilosort stores prb files for probes in ~/.kilosort/probes.
 
 from songephys directory in your code folder, copy the probes to the kilosort directory
 
 - `cp probes/* ~/.kilosort/probes`
+
+Pull strfpy from github in your code directory:
+- `git clone git@github.com:theunissenlab/strfPy.git` 
 
 
 
@@ -146,6 +148,7 @@ You can check the sites that you have set-up so far by running the following com
 - `song gen-singlesite-files sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generate all binary files necessary to spike sort with Kilosort in a new `raw` folder. 
 
 - `song gen-nwb sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generate an nwb file that combine all the binary files of that site and create a unique structured dataset in the nwb format.
+
 
 
 
