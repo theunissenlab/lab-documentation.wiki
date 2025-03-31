@@ -165,6 +165,7 @@
 
   * [[Pyoperant and Intan | Ephys-Experiment-Sofware]]
   * [[Neurophys Data Analysis| Neurophysiology-Pipeline]]
+  * [[Neurophys pipeline by TL | Logan's-neurophysiology-pipeline]]
   * [[Ephys Hardware|Ephys-Hardware]]
   * [[Spike sorting | Spike-sorting]]
   </details>
