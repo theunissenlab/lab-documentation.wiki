@@ -11,7 +11,7 @@
 
 Note: The network is organized as 2 separate (but connected) subnetworks: The TLab network that you access from any desktop machine (ex aquilla, corvus..) and the data servers (ex condor). Any environment, software that you install under your account in one subnetwork will NOT "propagate" to the other and you will have to set them independently. 
 
-      ## 1.1 - Install mini conda on your lab accounts under both the TLab network and Condor network:
+## 1.1 - Install mini conda on your lab accounts under both the TLab network and Condor network:
 Refer to this page for instructions, make sure you select the appropriate instructions (linux): https://www.anaconda.com/docs/getting-started/miniconda/install#macos-linux-installation
 
 
