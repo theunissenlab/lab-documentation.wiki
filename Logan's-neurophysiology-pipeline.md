@@ -42,7 +42,7 @@ from songephys directory in your code folder, copy the probes to a kilosort dire
 - `mkdir -p ~/.kilosort/probes`
 - `cp probes/* ~/.kilosort/probes`
 
-Pull strfpy from github in your code directory:
+Pull strfpy from github in your code directory (This step is probably only necessary on your Condor network account, strfpy is used when creating nwb files at the end of step 2.2):
 - `git clone git@github.com:theunissenlab/strfPy.git` 
 
 NOTE from JEE: I had to do a total hack so python can find that code when generating the nwb files: in my .bashrc: export PYTHONPATH="/nfs/zdrive/julie/Code/strfPy/module"
