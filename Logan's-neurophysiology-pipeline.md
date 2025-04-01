@@ -1,11 +1,7 @@
 ## TODO: Instructions
 
-- Instructions for creating conda and accounts for condor and local machines
-- make create_conda_env script that does the following
-    - download and installs miniconda
-    - clones songephys
-    - installs songephys environment ‘song’
-    - isolate suss code so its not imported
+- Instructions for creating accounts for condor
+- isolate suss code so its not imported in songephys
 
 # 1 - Songephys Setup
 
