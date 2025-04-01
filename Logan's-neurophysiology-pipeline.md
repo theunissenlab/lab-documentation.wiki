@@ -196,14 +196,17 @@ pip install suss from your code directory:
 ### 2.4.2 - Manual curation of spike sorting with Phy
 At this point you want to work in a local machine working directory and not on Condor, so go to step 2.3 if you did not do that already. You also will have to copy your `raw` folder that contains all the binary files from your Condor working directory to your local machine working directory. 
 From the Experiment working directory on your local machine:
-- `cd /sites/<SITENAME>/ks4_<intials>_<date>/shank_0` Go to the first shank directory
+- `cd /sites/<SITENAME>/ks4_<INITIALS>_<DATE>/shank_0` Go to the first shank directory
 - `phy template-gui params.py` launch manual curation with phy on first shank data
 
-- `cd /sites/<SITENAME>/ks4_<intials>_<date>/shank_1` Go to the second shank directory
+- `cd /sites/<SITENAME>/ks4_<INITIALS>_<DATE>/shank_1` Go to the second shank directory
 - `phy template-gui params.py` launch manual curation with phy on second shank data
 
 
 ### 2.4.3 - Transfer data back to Condor working directory and create an updated nwb file with spike sorting results
 From your Experiment working directory on TLab ($SONGEPHYS_DIR/OperantEphys/<BIRDNAME>)
-- `rsync --progress -rv --exclude=".*/" sites/<SITENAME>/ks4_final/ /mnt/condor/<USERNAME>/songephys_data/OperantEphys/<BIRDNAME>/sites/<SITENAME>/<SORT_RESULT_NAME>`
-Once this finishes, you can then make a local nwb file that has the sorting info as well
+- `rsync --progress -rv --exclude=".*/" sites/<SITENAME>/ks4_<INITIALS>_<DATE>/ /mnt/condor/<USERNAME>/songephys_data/OperantEphys/<BIRDNAME>/sites/<SITENAME>/ks4__phy_<INITIALS>_<DATE>` Transfers the data.
+- `ssh condor`
+- `conda activate song`
+- `cd /mnt/condor/<USERNAME>/songephys_data/OperantEphys/<BIRDNAME>`
+- `song add-sorted-units sites/<SITENAME> --dir ks4__phy_<INITIALS>_<DATE>` Updated the nwb of that site with results of spike sorting
