@@ -85,27 +85,27 @@ Follow the installation instruction in the readme of the official GitHub page fo
 
 ## 2.1 - Initial setup for an experiment (on Condor subnetwork)
 
-Once your data is copied into `/mnt/condor/Data`
+Once your data is copied into the raw data folder `/mnt/condor/Data` (`DATA_DIR`)
 
 
-### 2.1.1 - Make your experiment folder under the condor subnetwork
+### 2.1.1 - Make the working folder for that experiment under the condor subnetwork
 
 - `ssh condor`
 - `conda activate song` Activate your environment
-- `cd $SONGEPHYS_DIR` Go to root of the path to your own data folder under Condor
+- `cd $SONGEPHYS_DIR` Go to root of the path to your working folder under Condor
 - `mkdir -p OperantEphys/<BIRDNAME>` Make the folder for that experiment (=bird)
 - `song create-config OperantEphys/<BIRDNAME>` Create a project config file at `OperantEphys/<BIRDNAME>/project_config.yaml`
 
 Edit that file to reflect accurate ML position of electrodes, and probe name. H10 is the standard Cambridge probe
 
 
-### 2.1.2 - Generate file lists for this experiment (=bird).
+### 2.1.2 - Generate file lists for this experiment (=bird) in the raw data folder.
 
 _If not already done during that terminal session:_
 - _`ssh condor`_
 - _`conda activate song` Activate your environment_
 
-- `cd $DATA_DIR/OperantEphys/<BIRDNAME>` Go to your data directory e.g `/mnt/condor/Data/OperantEphys/<BIRDNAME>`
+- `cd $DATA_DIR/OperantEphys/<BIRDNAME>` Go to the **raw data** folder for that experiment e.g `/mnt/condor/Data/OperantEphys/<BIRDNAME>`
 - `song gen-filelists` generate txt files in `$DATA_DIR/OperantEphys/<BIRDNAME>/filelists`, 1 file per rhd folder in your raw directory (= 1 file per continuous recording with the Intan software = recording session = site). Each of these files lists the path to all files related to that recording session with respect to the experiment path `$DATA_DIR/OperantEphys/<BIRDNAME>/`: name of the settings file, names of the rhd files recorded during that session, names of the pyoperant files recorded during that session.
 
 The analysis code relies on these lists of files to map neural recordings with behavior and playback data. Because you copy these when you analyze each of the recording session, you can at this point modify them if you want for instance ignore certain pyoperant data.
@@ -115,9 +115,11 @@ The analysis code relies on these lists of files to map neural recordings with b
 
 ## 2.2 - Setting up and obtaining binary versions of neural recordings for a site = recording session = continuous recording session under Intan
 
-All the automatically detected sites are listed as txt files (generated above, see 2.1.2) in your raw directory: `$DATA_DIR/OperantEphys/<BIRDNAME>/filelists`
+All the automatically detected sites are listed as txt files (generated above, see 2.1.2) in the raw data folder for that experiment: `$DATA_DIR/OperantEphys/<BIRDNAME>/filelists`
 
-From now on you will not be writing to your raw directory but to your working directory under condor (`$SONGEPHYS_DIR/OperantEphys/<BIRDNAME>`). You will obtain and save your neural recordings for each site as binary files which are the input format to the spike sorting algorithm Kilosort.
+From now on you will not be writing to the raw data folder but to your working directory under Condor (`$SONGEPHYS_DIR/OperantEphys/<BIRDNAME>`). You will obtain and save neural recordings for each site as binary files which are the input format to the spike sorting algorithm Kilosort.
+
+**NOTE**: **All `song` commands have to be run from the experiment working directory `$SONGEPHYS_DIR/OperantEphys/<BIRDNAME>`**
 
 _If not already done during that terminal session:_
 - _`ssh condor`_
@@ -149,9 +151,9 @@ You can check the sites that you have set-up so far by running the following com
 - `song list-sites`
 
 
-- `song gen-singlesite-files sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generate all binary files necessary to spike sort with Kilosort in a new `raw` folder. 
+- `song gen-singlesite-files sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generates all binary files necessary to spike sort with Kilosort in a new `raw` folder in this site folder for that experiment (`sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb`), in Condor working directory.
 
-- `song gen-nwb sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generate an nwb file that combine all the binary files of that site and create a unique structured dataset in the nwb format.
+- `song gen-nwb sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generate an nwb file that combine all the binary files of that site and create a unique structured dataset in the nwb format in this site folder for that experiment (`sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb`),  in Condor working directory.
 
 
 
