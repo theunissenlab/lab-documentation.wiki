@@ -21,7 +21,11 @@ Refer to this page for instructions, make sure you select the appropriate instru
 
 https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 
-Note: you will have to restart the ssh agent each time you login (`eval "$(ssh-agent -s)"`) unless you do the following: (Ask LT!!)
+Note: you will have to restart the ssh agent each time you login (`eval "$(ssh-agent -s)"`) unless you do the following:
+- `vi ~/.bashrc` open your bashrc file in edit mode
+- add the following lines at the end:
+  - `eval $(ssh-agent -s)` Starts ssh agent at each boot
+  - `ssh-add ~/.ssh/id_<KEYNAME>` Add the key to the ssh agent at each boot. KEYNAME is how you decided to name it when you created it. if you don't remember, just check the name of the last ssh key you added by running `ls -lt ~/.ssh/id_*`
 
 
 
