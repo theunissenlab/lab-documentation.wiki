@@ -151,7 +151,7 @@ You can check the sites that you have set-up so far by running the following com
 
 - `song gen-singlesite-files sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generates all binary files necessary to spike sort with Kilosort in a new `raw` folder in this site folder for that experiment (`sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb`), in Condor working directory.
 
-- `song gen-nwb sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generate an nwb file that combine all the binary files of that site and create a unique structured dataset in the nwb format in this site folder for that experiment (`sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb`),  in Condor working directory.
+- `song gen-nwb sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Generates an nwb file that combine all the binary files of that site and create a unique structured dataset in the nwb format in this site folder for that experiment (`sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb`),  in Condor working directory.
 
 
 
