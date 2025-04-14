@@ -1,7 +1,7 @@
 ## Protocols
 
 ### After chronic experiment
-- Soak probe in heated tergazyme (1% in DI-water) for a few hours to overnight (Tergazyme is powder by the sink in 123E)
+- Soak probe in heated (60 celcius degrees) tergazyme (1% in DI-water) for a few hours to overnight (Tergazyme is powder by the sink in 123E)
 - then Soak probe in Trypsin (.25%) for a few hours to overnight (red liquid kept in the fridge, 0.25%)
 - Inspect probe under microscope, if there are debris, then use 1% agar utilizing the Agar Cleaning protocol
 
