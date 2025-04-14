@@ -127,7 +127,7 @@ _If not already done during that terminal session:_
 working directory on Condor subnetwork
 - `mkdir sites` Create a directory to store your data for each site
 
-For each site listed under `$DATA_DIR/OperantEphys/<BIRDNAME>/filelists`, you want to create a directory for that site, copy the txt file listing all the files related to that sites in this directory (here is the option to modify that txt file if you want the analysis code to ignore some problematic rhd files, pyoperant files etc...) and create a site config. For example let's create a site for `filelists/ColCol000000S__yymmdd_hhmmss.txt` where ColCol000000S is <BIRDNAME>:
+For each site listed under `$DATA_DIR/OperantEphys/<BIRDNAME>/filelists`, you want to create a directory for that site, copy the txt file listing all the files related to that sites in this directory (here is the option to modify that txt file if you want the analysis code to ignore some problematic rhd files, pyoperant files etc...) and create a site config. For example let's create a site for `filelists/ColCol000000S__yymmdd_hhmmss.txt` where ColCol000000S is `<BIRDNAME>`:
 
 - `mkdir sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb` Create a site directory (the name can be whatever you want, but make it descriptive)
 - `cp $DATA_DIR/OperantEphys/ColCol000000S/filelists/ColCol000000S__yymmdd_hhmmss.txt sites/ColCol000000S__yymmdd_hhmmss_site1_op_pb/filelist.txt` Copy the file list into the site directory
