@@ -201,12 +201,14 @@ From the Experiment working directory on your local machine:
 - `phy template-gui params.py` launch manual curation with phy on second shank data
 
 
-If you want to sort with Phy on a machine that is not on the Theunissen network then transfer data on your machine after installing Phy (step 1.15 above):
+If you want to sort with Phy on a machine that is not on the Theunissen network then transfer data on your machine after installing Phy (step 1.5 above):
 - `cd <PHY_WORKING_DIR>` go to the directory from which you will run Phy on your local machine
 - `scp -r corvus:/mnt/nfs_share/<USERNAME>/songephys_data/OperantEphys/<BIRDNAME>/sites/<SITENAME>/ks4_<INITIALS>_<DATE> .` Copy the result of Kilosort
 - `cd ks4_<INITIALS>_<DATE>` `mkdir raw` `cd raw` create the directory that will contain the raw data
 - `scp corvus:/mnt/nfs_share/<USERNAME>/songephys_data/OperantEphys/<BIRDNAME>/sites/<SITENAME>/raw/<SITENAME>.bin` transfer raw data locally
 - `cd ..` `cd ks4_<INITIALS>_<DATE>` `vi params.py` Update the path to raw data in Phy params file to point to your *new* raw directory (`ks4_<INITIALS>_<DATE>/raw`)
+
+Then follow the steps above from each shank directory to perform the manual curation. Once done, delete the raw directory that you created locally (`rm -r <PHY_WORKING_DIR>/ks4_<INITIALS>_<DATE>/raw`) and transfer the data back on the Theunissen Lab network (`scp -r <PHY_WORKING_DIR>/ks4_<INITIALS>_<DATE> corvus:/mnt/nfs_share/<USERNAME>/songephys_data/OperantEphys/<BIRDNAME>/sites/<SITENAME>/`).
 
 
 ### 2.4.3 - Transfer data back to Condor working directory and create an updated nwb file with spike sorting results
