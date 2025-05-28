@@ -192,7 +192,8 @@ pip install suss from your code directory:
 - `pip install git+ssh://git@github.com/theunissenlab/suss-sorter.git`
 
 ### 2.4.2 - Manual curation of spike sorting with Phy
-At this point you want to work in a local machine working directory and not on Condor, so go to step 2.3 if you did not do that already. You also will have to copy your `raw` folder that contains all the binary files from your Condor working directory to your local machine working directory. 
+At this point you want to work in a local machine working directory and not on Condor, so go to step 2.3 if you did not do that already. Copy the kilosort output folder ks4_<INITIALS>_<DATE> on your local machine. If you did the spike sorting on your Experiment folder on Condor then the params.py will point to that folder directly. Alternatively you can also copy your `raw` folder that contains all the binary files from your Condor working directory to your local machine working directory and then modify the path to the data indicated in params.py.
+
 From the Experiment working directory on your local machine:
 - `cd /sites/<SITENAME>/ks4_<INITIALS>_<DATE>/shank_0` Go to the first shank directory
 - `phy template-gui params.py` launch manual curation with phy on first shank data
