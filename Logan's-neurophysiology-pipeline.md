@@ -78,6 +78,13 @@ NOTE: for these changes to take effect you must close and reopen your terminal c
 
 ## 1.5 - Install Phy (manual curator for spike sorting) on your TLab account
 Follow the installation instruction in the readme of the official GitHub page for Phy: https://github.com/cortex-lab/phy
+What worked on Julie's TLab account:
+- `conda create -n phy2 -y python=3.9 cython dask h5py joblib matplotlib numpy pillow pip pyopengl pyqt pyqtwebengine pytest python qtconsole requests responses scikit-learn scipy traitlets` Install phy with conda but using Python 3.9
+- `pip install git+https://github.com/cortex-lab/phy.git` pip install the phy library
+- `conda remove krb5` removibg the krb5 library which was causing issues
+- `pip install matplotlib` reinstalling matplotlib that was removed when removing krb5 with conda
+- `pip install qtconsole` reinstalling qtconsole that was removed when removing krb5 with conda
+
 
 # 2 - Process the data of your experiment
 
