@@ -4,7 +4,7 @@
 
 1. Bookmark this wiki: [https://github.com/theunissenlab/lab-documentation/wiki](https://github.com/theunissenlab/lab-documentation/wiki)
 
-1. Get added to [Slack](https://theunissenlab.slack.com). Ask Logan. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
+1. Get added to [Slack](https://theunissenlab.slack.com). Ask Logan or Julie. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
 
 1. Request 24/7 [key card access to LKS]
 ([Li Ka Shing Center Access Request Form](https://bds.berkeley.edu/lks))- navigate to "Li Ka Shing Center Access Request Form". Ask for access to **Room 285** and **floors 2 and 3** (for lab meetings). Fill out the form, have Frederic sign it, and bring it to the first floor to the building manager (Tim).
