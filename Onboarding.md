@@ -1,17 +1,17 @@
-# Things to do to get set up in the lab
+# 1. Things to do to get set up in the lab
 
-1. Create a GitHub account if you don't have one and get added to the [lab github](https://github.com/theunissenlab) by a current member (may not be necessary any more for everyone). 
+1.1 Create a GitHub account if you don't have one and get added to the [lab github](https://github.com/theunissenlab) by a current member (may not be necessary any more for everyone). 
 
-1. Bookmark this wiki: [https://github.com/theunissenlab/lab-documentation/wiki](https://github.com/theunissenlab/lab-documentation/wiki)
+1.2 Bookmark this wiki: [https://github.com/theunissenlab/lab-documentation/wiki](https://github.com/theunissenlab/lab-documentation/wiki)
 
-1. Get added to [Slack](https://theunissenlab.slack.com). Ask Logan or Julie. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
+1.3 Get added to [Slack](https://theunissenlab.slack.com). Ask Logan or Julie. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
 
-1. Request 24/7 [key card access to LKS]
+1.4 Request 24/7 [key card access to LKS]
 ([Li Ka Shing Center Access Request Form](https://bds.berkeley.edu/lks))- navigate to "Li Ka Shing Center Access Request Form". Ask for access to **Room 285** and **floors 2 and 3** (for lab meetings). Fill out the form, have Frederic sign it, and bring it to the first floor to the building manager (Tim).
 
-1. Get a user account and password on the lab network. Get someone with finch access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] or [[set up your ssh access | Enabling-ssh-access-to-machines-on-the-local-network]] set up for your own convenience if you want to connect from home.
+1.5 Get a user account and password on the lab network. Get someone with finch access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] or [[set up your ssh access | Enabling-ssh-access-to-machines-on-the-local-network]] set up for your own convenience if you want to connect from home.
 
-1. You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Most of these are available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4).  The requirements change over time and you've probably already taken many of them, so you'll have to see what seems necessary. Ask the other URAPS first to see if anyone has figured out what is currently required. It might include:
+1.6 You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Most of these are available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4).  The requirements change over time and you've probably already taken many of them, so you'll have to see what seems necessary. Ask the other URAPS first to see if anyone has figured out what is currently required. It might include:
 
     -Lab Safety Fundamentals
 
@@ -25,9 +25,9 @@
 
     -Something about hackers
 
-### Wetlab only- do these only if you will be working with animals or chemicals:
+## 2. Wetlab only- do these only if you will be working with animals or chemicals:
 
-1. [Get access to animal facility in NAF](https://olac.berkeley.edu/sites/private/forms/general_access_form.pdf). This scavenger hunt may take a few weeks so start early. 
+2.1 [Get access to animal facility in NAF](https://olac.berkeley.edu/sites/private/forms/general_access_form.pdf). This scavenger hunt may take a few weeks so start early. 
 This step includes: 
     - An [online safety course](https://jwas.ehs.berkeley.edu/lmsi/?searchText=ehs%20205) (EHS 205) 
     - Another online [course thing (working with the IACUC)](https://acuc.berkeley.edu/citi_guide.pdf). (CITI training) 
@@ -35,12 +35,12 @@ This step includes:
     - You will need to take a NAF orientation as well, and you will also need to give an emergency phone number for the lab's Animal Use Protocol. https://docs.google.com/forms/d/e/1FAIpQLSfuFovYjm4chAVnB2b_5dy0yPi6AQYrY_Xq767-wfkB8SZQqQ/viewform
     - Once you have taken the NAF orientation you can request key card access to NAF. You will want to request access to both the main door and the door between LKS and NAF, including the elevator.     
 
-1. Get a lab coat (PPE). This involves logging in to LHAT and taking a short online course, instructions here: (https://ehs.berkeley.edu/ppe/how-do-i-get-my-lab-coat-safety-glasses-or-splash-goggles). Not everyone gets a lab coat and it's not totally transparent why, but you need to at least start the process.
+2.2 Get a lab coat (PPE). This involves logging in to LHAT and taking a short online course, instructions here: (https://ehs.berkeley.edu/ppe/how-do-i-get-my-lab-coat-safety-glasses-or-splash-goggles). Not everyone gets a lab coat and it's not totally transparent why, but you need to at least start the process.
 
-1. Read and sign the Chemical Hygiene Safety Plan (located in 285 aisle 5 in a file sorter, under the eyes of our lab fake corvid...
+2.3 Read and sign the Chemical Hygiene Safety Plan (located in 285 aisle 5 in a file sorter, under the eyes of our lab fake corvid...
 
-1. We may also need to take compressed gas safety courses but it's not yet clear (as of 04/21)- [EHS 111 Compressed Gas Safety](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20111) and [EHS 112 Pressure Safety Awareness](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20112).
+2.4 We may also need to take compressed gas safety courses but it's not yet clear (as of 04/21)- [EHS 111 Compressed Gas Safety](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20111) and [EHS 112 Pressure Safety Awareness](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20112).
 
-1. You will receive an email notification from Frederic via the RiskAndSafety platform for you to review your risk assessment form and complete an online health questionnaire (which happens at ehs.ucop.edu/ohss)
+2.5 You will receive an email notification from Frederic via the RiskAndSafety platform for you to review your risk assessment form and complete an online health questionnaire (which happens at ehs.ucop.edu/ohss)
 
-1. Finally we have to formally resubmit our AUP (animal use protocol) and have it approved before you are officially cleared to work with animals.
+2.6 Finally we have to formally resubmit our AUP (animal use protocol) and have it approved before you are officially cleared to work with animals.
