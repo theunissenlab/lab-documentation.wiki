@@ -14,7 +14,7 @@ If you learn something new while getting set up, or while following unclear inst
 
 ## Weekly events
 
-* **Lab meeting**: Wednesdays at 10:30 am in 345 LKS
+* **Lab meeting**: Wednesdays at 11 am in 215 LKS
 
 * **Lab lunch**: Fridays at 12:30, usually at picnic table near Barker lawn depending on the weather
 
