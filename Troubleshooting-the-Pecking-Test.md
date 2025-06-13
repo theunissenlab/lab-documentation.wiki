@@ -30,7 +30,7 @@ Just below is a list of commands and procedures for restarting things
 
 You will have to enter the computer password ~10 times at reloading, that's normal.
 
-#### Reload alsa
+### Reload alsa
 ```
 sudo /etc/init.d/alsa-utils stop
 sudo alsa force-reload
@@ -38,19 +38,19 @@ sudo /etc/init.d/alsa-utils start
 ```
 The second line here does throw errors but it does not seem to be a problem
 
-#### Restart pulseaudio
+### Restart pulseaudio
 ```
 systemctl --user restart pulseaudio.service
 ```
 
-#### Reload udev
+### Reload udev
 ```
 sudo udevadm control --reload-rules
 sudo udevadm trigger
 ```
 Leave the terminal window open.
 
-#### check mapping of webcams and start webcams
+### check mapping of webcams and start webcams
 Webcams are mounted and mapped using hyperlinks under `/dev` (ex: `\dev\video0`). Check that each box has its hyperlink. When restarting box6 usually lost its hyperlink. You can also check that webcams are connected using VLC if fixing the hyper link is not enough. Current Mapping of device to boxes (2025/03/10):
 
 video_box6 -> video0
@@ -63,7 +63,13 @@ video_box3 -> video6
 
 If one of these hyperlinks is missing then create it using the ln command. for instance:
 `sudo ln -s video0 video_box6`
-Then you can launch `pecking-test webcam`.
+Then you can launch `pecking-test webcam` in a new terminal window.
+
+### Start the supervisor process (daemon)
+ ```
+peckd start_daemon
+```
+
 
 
 #### Unplug and replug soundcard
