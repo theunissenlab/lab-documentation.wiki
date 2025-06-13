@@ -24,7 +24,39 @@ Issues can be grouped into software and audio issues (1-5), issues with the oper
 
 8. Computer crashing / freezing
 
-At the bottom of this page, there is a list of commands and procedures for restarting things
+Just below is a list of commands and procedures for restarting things
+
+# Commands for restarting after a computer freeze/crash
+
+#### Reload alsa
+```
+sudo /etc/init.d/alsa-utils stop
+sudo alsa force-reload
+sudo /etc/init.d/alsa-utils start
+```
+
+#### Restart pulseaudio
+```
+systemctl --user restart pulseaudio.service
+```
+
+#### Reload udev
+```
+udevadm control --reload-rules
+udevadm trigger
+```
+
+#### Unplug and replug soundcard
+
+Just physically unplug and replug the external soundcard from the usb port.
+
+#### Kill ghost processes.
+
+If you force quit the program you need to check if the process is still running in the background. To do this search for processes with the keyword 'pecking' by using the command `ps -ef | grep pecking`. Ignore processes that are jupyter notebooks, but if you find ghost processes you kill them with the command `kill`.
+
+#### Webcams not working
+
+If the webcams aren't working from the command `pecking-test webcam`, you probably just need to unplug and replug the webcams. This typically happens after closing the vlc program and then starting the webcam again right away.
 
 ---
 
@@ -187,34 +219,3 @@ I have been saving crash logs with some notes about context in the desktop folde
 To end i8kutil kill the process, do not set the fan to low afterwards because that will keep it from ramping up if the temperature spikes again. (ps -ef | grep i8kutil, then kill)
 
 
-# Commands for restarting things
-
-#### Reload alsa
-```
-sudo /etc/init.d/alsa-utils stop
-sudo alsa force-reload
-sudo /etc/init.d/alsa-utils start
-```
-
-#### Restart pulseaudio
-```
-systemctl --user restart pulseaudio.service
-```
-
-#### Reload udev
-```
-udevadm control --reload-rules
-udevadm trigger
-```
-
-#### Unplug and replug soundcard
-
-Just physically unplug and replug the external soundcard from the usb port.
-
-#### Kill ghost processes.
-
-If you force quit the program you need to check if the process is still running in the background. To do this search for processes with the keyword 'pecking' by using the command `ps -ef | grep pecking`. Ignore processes that are jupyter notebooks, but if you find ghost processes you kill them with the command `kill`.
-
-#### Webcams not working
-
-If the webcams aren't working from the command `pecking-test webcam`, you probably just need to unplug and replug the webcams. This typically happens after closing the vlc program and then starting the webcam again right away.
