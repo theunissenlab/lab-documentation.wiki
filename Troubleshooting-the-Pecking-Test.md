@@ -28,12 +28,15 @@ Just below is a list of commands and procedures for restarting things
 
 # Commands for restarting after a computer freeze/crash
 
+You will have to enter the computer password ~10 times at reloading, that's normal.
+
 #### Reload alsa
 ```
 sudo /etc/init.d/alsa-utils stop
 sudo alsa force-reload
 sudo /etc/init.d/alsa-utils start
 ```
+The second line here does throw errors but it does not seem to be a problem
 
 #### Restart pulseaudio
 ```
@@ -42,9 +45,12 @@ systemctl --user restart pulseaudio.service
 
 #### Reload udev
 ```
-udevadm control --reload-rules
-udevadm trigger
+sudo udevadm control --reload-rules
+sudo udevadm trigger
 ```
+Leave the terminal window open.
+
+These days (2025), 
 
 #### Unplug and replug soundcard
 
