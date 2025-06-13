@@ -1,6 +1,6 @@
 # Troubleshooting the Pecking Test
 
-Issues can be grouped into issues with the computer (1) software and audio issues (2-5) and issues with the operant chamber components (6-7).
+Issues can be grouped into issues with the computer (1) software and audio issues (2-5) and issues with the operant chamber components (6-8).
 
 **Computer freezing/crashing**
 
@@ -18,9 +18,9 @@ Just below is a list of commands and procedures for restarting things.
 
 5. No sound coming from speakers
 
-6. Microphones not recording or other microphone issues
-
 **Component related**
+
+6. Microphones not recording or other microphone issues
 
 7. Trials starting without bird pecking
 
