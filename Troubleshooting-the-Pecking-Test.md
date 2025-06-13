@@ -50,7 +50,21 @@ sudo udevadm trigger
 ```
 Leave the terminal window open.
 
-These days (2025), 
+#### check mapping of webcams and start webcams
+Webcams are mounted and mapped using hyperlinks under `/dev` (ex: `\dev\video0`). Check that each box has its hyperlink. When restarting box6 usually lost its hyperlink. You can also check that webcams are connected using VLC if fixing the hyper link is not enough. Current Mapping of device to boxes (2025/03/10):
+
+video_box6 -> video0
+
+video_box5 -> video2
+
+video_box2 -> video4
+
+video_box3 -> video6
+
+If one of these hyperlinks is missing then create it using the ln command. for instance:
+`sudo ln -s video0 video_box6`
+Then you can launch `pecking-test webcam`.
+
 
 #### Unplug and replug soundcard
 
