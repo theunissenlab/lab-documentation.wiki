@@ -6,7 +6,7 @@ You can mount zdrive locally on OSX via any of the workstations if you can conne
 
 * Make sure you have brew installed [https://brew.sh/](https://brew.sh/). This is not needed but brew is useful
 
-* Install osxfuse from the [Mac Fuse Web Site](https://macfuse.github.io). Find the right version and follow the instructions. It might require a reboot.
+* Install osxfuse and sshfs from the [Mac Fuse Web Site](https://macfuse.github.io). Find the right version and follow the instructions. It might require a reboot.
 
 * If not using VPN, make sure you have ssh-key access to finch
 
