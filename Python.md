@@ -63,7 +63,7 @@ Install them like this:
 ```
 
 
-### UPDATE 2025 September:
+# UPDATE 2025 September:
 Most of our work is done on savio now, which runs rocky linux 8.10. Python is NOT installed by default, you must set up your own environment. The most popular way to do this per their [website](https://docs-research-it.berkeley.edu/services/high-performance-computing/user-guide/software/accessing-software/) is to install via conda3.
 
 Standard conda env comes with a variety of packages, although you will still need to install many of them such as torch. Keep in mind different versions will not run on different underlying machine systems, eg GPUs vs CPUs.
