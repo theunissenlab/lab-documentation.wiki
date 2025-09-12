@@ -132,3 +132,7 @@ Monitor GPU usage to ensure you are using the GPU (and not accidentally running 
 ## Savio Jupyter Notebook
 
 There's a savio jupyter notebook which is also a great way to debug. I haven't checked it out myself personally but it would definitely be very helpful.
+
+## Data storage
+
+I'd refer to the documentation for proper data storage. Typical workflow for us involves staging data on global scratch, and using local user scratch for saving code/sbatch jobs.
