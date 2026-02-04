@@ -5,7 +5,8 @@
 1.2 Get added to [Slack](https://theunissenlab.slack.com) and to the lab calendar by Julie. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
 
 1.3 Request DAY USE [key card access to LKS] (24/7 if you are a graduate student)
-([Li Ka Shing Center Access Request Form](https://bds.berkeley.edu/lks))- navigate to "Li Ka Shing Center Access Request Form". Ask for access to **Room 285** and **floors 2 and 4** (for lab meetings). Fill out the form and complete requested trainings.
+([Li Ka Shing Center Access Request Form](https://bds.berkeley.edu/lks))- navigate to "Li Ka Shing Center Access Request Form".
+Ask for access to **Room 285** and **floors 2 and 4** (for lab meetings). Fill out the form and complete requested trainings. Then email the complete form to Julie who will check, certify and email it to [lks_help@berkeley.edu](mailto:lks_help@berkeley.edu)
 
 1.4 You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Most of these are available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4). The trainings necessary for you to obtain your card key access to our building are listed in the form (see 1.3). The requirements change over time and you've probably already taken many of them, so you'll have to see what seems necessary. Ask the other URAPS or Julie to see what is currently required. It might include:
 
