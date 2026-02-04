@@ -1,17 +1,13 @@
 # 1. Things to do to get set up in the lab
 
-1.1 Create a GitHub account if you don't have one and get added to the [lab github](https://github.com/theunissenlab) by a current member (may not be necessary any more for everyone). 
+1.1 Bookmark this wiki: [https://github.com/theunissenlab/lab-documentation/wiki](https://github.com/theunissenlab/lab-documentation/wiki)
 
-1.2 Bookmark this wiki: [https://github.com/theunissenlab/lab-documentation/wiki](https://github.com/theunissenlab/lab-documentation/wiki)
+1.2 Get added to [Slack](https://theunissenlab.slack.com) and to the lab calendar by Julie. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
 
-1.3 Get added to [Slack](https://theunissenlab.slack.com). Ask Logan or Julie. Optionally, [get yourself a matching avatar](https://powerpuffyourself.com/#!/en).
+1.3 Request 24/7 [key card access to LKS]
+([Li Ka Shing Center Access Request Form](https://bds.berkeley.edu/lks))- navigate to "Li Ka Shing Center Access Request Form". Ask for access to **Room 285** and **floors 2 and 4** (for lab meetings). Fill out the form and complete requested trainings.
 
-1.4 Request 24/7 [key card access to LKS]
-([Li Ka Shing Center Access Request Form](https://bds.berkeley.edu/lks))- navigate to "Li Ka Shing Center Access Request Form". Ask for access to **Room 285** and **floors 2 and 3** (for lab meetings). Fill out the form and complete requested trainings.
-
-1.5 Get a user account and password on the lab network. Get someone with finch access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] or [[set up your ssh access | Enabling-ssh-access-to-machines-on-the-local-network]] set up for your own convenience if you want to connect from home.
-
-1.6 You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Most of these are available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4). The trainings necessary for you to obtain your card key access to our building are listed in the form (see 1.4). The requirements change over time and you've probably already taken many of them, so you'll have to see what seems necessary. Ask the other URAPS first to see if anyone has figured out what is currently required. It might include:
+1.4 You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Most of these are available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4). The trainings necessary for you to obtain your card key access to our building are listed in the form (see 1.3). The requirements change over time and you've probably already taken many of them, so you'll have to see what seems necessary. Ask the other URAPS or Julie to see what is currently required. It might include:
 
     -Lab Safety Fundamentals
 
@@ -23,7 +19,11 @@
 
     -Biosafety 201 (if working with viruses)
 
-    -Something about hackers
+    -precautions against hackers...
+
+1.5 If you will be writing code (likely if you are to work on a computational project), create a GitHub account if you don't have one and get added to the [lab github](https://github.com/theunissenlab) by a current member. 
+
+1.6 If you'll be working on the lab computers, get a user account and password on the lab network. Get someone with finch access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] or [[set up your ssh access | Enabling-ssh-access-to-machines-on-the-local-network]] set up for your own convenience if you want to connect from home.
 
 ## 2. Wetlab only- do these only if you will be working with animals or chemicals:
 
@@ -39,8 +39,6 @@ This step includes:
 
 2.3 Read and sign the Chemical Hygiene Safety Plan (located in 285 aisle 5 in a file sorter, under the eyes of our lab fake corvid...
 
-2.4 We may also need to take compressed gas safety courses but it's not yet clear (as of 04/21)- [EHS 111 Compressed Gas Safety](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20111) and [EHS 112 Pressure Safety Awareness](https://app.ehs.berkeley.edu/lmsi/?searchText=EHS%20112).
+2.4 You will receive an email notification from Frederic via the RiskAndSafety platform for you to review your risk assessment form and complete an online health questionnaire (which happens at ehs.ucop.edu/ohss)
 
-2.5 You will receive an email notification from Frederic via the RiskAndSafety platform for you to review your risk assessment form and complete an online health questionnaire (which happens at ehs.ucop.edu/ohss)
-
-2.6 Finally we have to formally resubmit our AUP (animal use protocol) and have it approved before you are officially cleared to work with animals.
+2.5 Finally we have to formally resubmit our AUP (animal use protocol) and have it approved before you are officially cleared to work with animals.
