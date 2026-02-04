@@ -28,12 +28,18 @@ Ask for access to **Room 285** and **floors 2 and 4** (for lab meetings). Fill o
 
 ## 2. Wetlab only- do these only if you will be working with animals or chemicals:
 
-2.1 [Get access to animal facility in NAF](https://olac.berkeley.edu/sites/private/forms/general_access_form.pdf). This scavenger hunt may take a few weeks so start early. 
+2.1 [Get access to animal facility in NAF](https://olac.berkeley.edu/sites/private/forms/general_access_form.pdf). This scavenger hunt may take a few weeks so start early.
+ 
 This step includes: 
-    - An [online safety course](https://jwas.ehs.berkeley.edu/lmsi/?searchText=ehs%20205) (EHS 205) 
-    - Another online [course thing (working with the IACUC)](https://acuc.berkeley.edu/citi_guide.pdf). (CITI training) 
+
+    - An [online safety course](https://jwas.ehs.berkeley.edu/lmsi/?searchText=ehs%20205) (EHS 205)
+ 
+    - Another online [course thing (working with the IACUC)](https://acuc.berkeley.edu/citi_guide.pdf). (CITI training)
+ 
     - You are required to participate in the Animal Occupational Health and Safety Program via the on-line Occupational Health Surveillance System (OHSS, https://ehs.ucop.edu/ohss. Someone will need to make you a health assessment at that site).  See the Occupational Health website (http://www.acuc.berkeley.edu/occupationalhealth.html) for more information, including instructions on how to complete this requirement.
-    - You will need to take a NAF orientation as well, and you will also need to give an emergency phone number for the lab's Animal Use Protocol. https://docs.google.com/forms/d/e/1FAIpQLSfuFovYjm4chAVnB2b_5dy0yPi6AQYrY_Xq767-wfkB8SZQqQ/viewform
+
+    - You will need to take a NAF orientation as well, and you will also need to give an emergency phone number for the lab's Animal Use Protocol. [OLAC Facility Orientation Request form](https://docs.google.com/forms/d/e/1FAIpQLSfuFovYjm4chAVnB2b_5dy0yPi6AQYrY_Xq767-wfkB8SZQqQ/viewform)
+
     - Once you have taken the NAF orientation you can request key card access to NAF. You will want to request access to both the main door and the door between LKS and NAF, including the elevator.     
 
 2.2 Get a lab coat (PPE). This involves logging in to LHAT and taking a short online course, instructions here: (https://ehs.berkeley.edu/ppe/how-do-i-get-my-lab-coat-safety-glasses-or-splash-goggles). Not everyone gets a lab coat and it's not totally transparent why, but you need to at least start the process.
