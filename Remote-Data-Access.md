@@ -16,6 +16,9 @@ You can mount zdrive locally on OSX via any of the workstations if you can conne
 
 This will mount it and allow you to get any files accessible to <USERNAME>@finch user all files created locally then will get permissions as if <USERNAME>@zebra created them. If you have your vpn set up you can obviously do this with any accessible server and drive (can replace finch above with your preferred host name, such as corvus).
 
+You can also mount other shared drives.  For example, you can mount condor via Aquila on the vpn: 
+`sudo sshfs -o allow_other,IdentityFile=/Users/frederictheunissen/.ssh/id_rsa fet@aquila:/mnt/condor/ /Volumes/condor`
+
 ### Unmounting
 
 To unmount use `umount -f zdrive`
