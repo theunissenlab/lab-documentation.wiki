@@ -22,7 +22,6 @@ To update this diagram (lucid chart) please go under [lucid](https://lucid.app/l
 
 | **Host**  | **WS\***  | **Physical location**  | **External IP/address** | **Internal IP** | **Description** |
 |---|---|---|---|---|---|
-| *zebra*  |   | data center  | 169.229.219.171 | 10.0.1.11 | Connected directly to *tdrive* and *zdrive*<br>Virtually connected to *finch* with `IPsec`<br>`OpenVPN` server<br>`LDAP` Server |
 | *finch*  |   | LKS  | 169.229.146.178<br>fet.neuro.berkeley.edu | 10.0.2.1 | Runs `dhcp` (assigns ip addresses to device mac addresses)<br>Runs `dns` (maps host names to ip addresses)<br>Virtually connected to *zebra* with `IPsec`<br>Computers can look up other computers on the network by *hostname* using *finch*  |
 | *tdrive*<br>*zdrive*  |   | data center  | | 10.0.1.204<br>10.0.1.203| Data storage (tdrive 13TB, zdrive 48TB) |
 | *nashome* |   | LKS  |  |  10.0.2.3 | Raid0 SSD fileserver<br>user = ubuntu<br>Network attached storage (NAS)<br>Stores `/auto/fhome` home directories|
@@ -56,7 +55,7 @@ Run `ldapsearch -x` to view LDAP rules for users and automounts. (The -x option 
 To add a new ldap entry, learn how to create an ldif file or base it off of existing ones in `/home/ubuntu/ldap/`. Use   `ldapadd` to add this new entry (you may need to use the options -x or -W for authentication purposes).
 
 ##### DHCP Server (`isc-dhcp-server`)
-DHCP server (maps the mac addresses of computers connected to the network to their IP addresses)
+DHCP server (maps the mac addresses of computers connected to the network to their IP addresses). When updating to new version of Ubuntu the `/etc/systcl.conf` file might have to be edited to allow for forwarding of TCPIP packages with local IPs. The key line is `net.ipv4.ip_forward=1`. You should also look at other network default settings in the file to ensure secure routing.
 
 ##### DNS Server (`Bind9`)
 DNS server (maps IP addresses of computers to their hostnames, routes requests to those hostnames to the correct IP).
@@ -64,13 +63,12 @@ DNS server (maps IP addresses of computers to their hostnames, routes requests t
 ##### Connecting to finch
 
 Connect to *finch* by SSH with user:ubuntu. [Your ssh key should be added to *finch*'s authorized keys](Network-Admin#adding-a-ssh-key-to-a-hosts-authorized-keys).
- As of Nov 2020 I don't know whose keys are authorized, so its possible we don't know how to connect.
 
 ### nashome (10.0.2.3)
 
 NAS server storing all our home directories. Runs Thecus NAS software.
 
-##### Browser interface
+##### Browser interface for nashome
 
 There is a management interface in the browser (just go to 10.0.2.3 or nashome.fet.berkeley.edu in your browser when on the lab network). But I don't know the password! Its possible the password can be reset on the physical machine in LKS.
 
