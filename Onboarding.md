@@ -8,7 +8,9 @@
 ([Li Ka Shing Center Access Request Form](https://bds.berkeley.edu/lks))- navigate to "Li Ka Shing Center Access Request Form".
 Ask for access to **Room 285** and **floors 2 and 4** (for lab meetings). Fill out the form and complete requested trainings. Then email the complete form to Julie who will check, certify and email it to [lks_help@berkeley.edu](mailto:lks_help@berkeley.edu)
 
-1.4 You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Most of these are available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4). The trainings necessary for you to obtain your card key access to our building are listed in the form (see 1.3). The requirements change over time and you've probably already taken many of them, so you'll have to see what seems necessary. Ask the other URAPS or Julie to see what is currently required. It might include:
+1.4 get added to the [Lab building roster sheet](https://docs.google.com/spreadsheets/d/1hXvXF0XM_1QTmgzJBiMZKlaYBLhgJClCaiW9JEf5PZM/edit?gid=0#gid=0) 
+
+1.5 You'll need to take a slew of online safety trainings, even if you're not working with any chemicals. Most of these are available at the [UC Learning Center Website](https://uc.sumtotal.host/Core/dash/home?domain=4). The trainings necessary for you to obtain your card key access to our building are listed in the form (see 1.3). The requirements change over time and you've probably already taken many of them, so you'll have to see what seems necessary. Ask the other URAPS or Julie to see what is currently required. It might include:
 
     -Lab Safety Fundamentals
 
@@ -22,9 +24,9 @@ Ask for access to **Room 285** and **floors 2 and 4** (for lab meetings). Fill o
 
     -precautions against hackers...
 
-1.5 If you will be writing code (likely if you are to work on a computational project), create a GitHub account if you don't have one and get added to the [lab github](https://github.com/theunissenlab) by a current member. 
+1.6 If you will be writing code (likely if you are to work on a computational project), create a GitHub account if you don't have one and get added to the [lab github](https://github.com/theunissenlab) by a current member. 
 
-1.6 If you'll be working on the lab computers, get a user account and password on the lab network. Get someone with finch access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] or [[set up your ssh access | Enabling-ssh-access-to-machines-on-the-local-network]] set up for your own convenience if you want to connect from home.
+1.7 If you'll be working on the lab computers, get a user account and password on the lab network. Get someone with finch access to [[set up your account | Network-Admin#1-adding-a-new-user-account]], and [[set up your VPN access|Connecting-to-the-lab-VPN]] or [[set up your ssh access | Enabling-ssh-access-to-machines-on-the-local-network]] set up for your own convenience if you want to connect from home.
 
 ## 2. Wetlab only- do these only if you will be working with animals or chemicals:
 
