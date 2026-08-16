@@ -37,10 +37,12 @@ This step includes:
 2.1.1 An [online safety course](https://jwas.ehs.berkeley.edu/lmsi/?searchText=ehs%20205) (EHS 205)
  
 2.1.2 Another online [course thing (working with the IACUC)](https://acuc.berkeley.edu/citi_guide.pdf). (CITI training)
- 
+
+2.1.3 Once your CITI training is completed, send your certificate to Julie or Frederic along with your phone number. We have to formally resubmit our AUP (animal use protocol) with these info and have it approved before you can take the NAF orientation (point 2.1.4).
+
 2.1.3 You are required to participate in the Animal Occupational Health and Safety Program via the on-line Occupational Health Surveillance System (OHSS, https://ehs.ucop.edu/ohss. Someone will need to make you a health assessment at that site).  See the Occupational Health website (http://www.acuc.berkeley.edu/occupationalhealth.html) for more information, including instructions on how to complete this requirement.
 
-2.1.4 You will need to take a NAF orientation as well, and you will also need to give an emergency phone number for the lab's Animal Use Protocol. [OLAC Facility Orientation Request form](https://docs.google.com/forms/d/e/1FAIpQLSfuFovYjm4chAVnB2b_5dy0yPi6AQYrY_Xq767-wfkB8SZQqQ/viewform)
+2.1.4 You will need to take the NAF orientation. [OLAC Facility Orientation Request form](https://docs.google.com/forms/d/e/1FAIpQLSfuFovYjm4chAVnB2b_5dy0yPi6AQYrY_Xq767-wfkB8SZQqQ/viewform)
 
 2.1.5 Once you have taken the NAF orientation you can request key card access to NAF. You will want to request access to both the main door and the door between LKS and NAF, including the elevator.     
 
@@ -50,4 +52,3 @@ This step includes:
 
 2.4 You will receive an email notification from Frederic via the RiskAndSafety platform for you to review your risk assessment form and complete an online health questionnaire (which happens at ehs.ucop.edu/ohss)
 
-2.5 Finally we have to formally resubmit our AUP (animal use protocol) and have it approved before you are officially cleared to work with animals.
