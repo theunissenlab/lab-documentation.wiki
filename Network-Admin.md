@@ -161,16 +161,22 @@ When setting up your next Ubuntu machine, follow these sequential steps to ensur
 SSSD will refuse to start if its configuration file is accessible by anyone other than root. Type the following commands on your terminal:
 
 `sudo chown root:root /etc/sssd/sssd.conf`
+
 `sudo chmod 600 /etc/sssd/sssd.conf`
 
 4. Update the Name Service Switch:
 Open /etc/nsswitch.conf on the new client and ensure the passwd, group, shadow, automount, and sudoers lines include sss.  They should if you copied the files.
 
 `passwd:         files sss`
+
 `group:          files sss`
+
 `shadow:         files sss`
+
 `automount:      files sss`
+
 `automounts:     files sss`
+
 `sudoers:        files sss`
 
 
@@ -181,9 +187,13 @@ Open /etc/nsswitch.conf on the new client and ensure the passwd, group, shadow, 
 6. Wipe the cache and launch the daemon
 
 `sudo systemctl stop sssd autofs`
+
 `sudo rm -rf /var/lib/sss/db/*`
+
 `sudo systemctl enable sssd autofs`
+
 `sudo systemctl start sssd`
+
 `sudo systemctl start autofs`
 
 7. Check to see if everything works. 
