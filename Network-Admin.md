@@ -142,6 +142,59 @@ To revoke a key
 
    Do this when you build/buy a new computer and want to connect it to the lab network. This will give you access to the [features](Network-Architecture#lab-network-architecture) of our lab network, such as login with your lab account and auto-mount of shared data drives. These instructions apply to Ubuntu only - for Mac and/or Windows, you will need to solve (and document) the setup yourself, or simply use the VPN.
 
+For new versions of Ubuntu.  New versions of Ubuntu run sssd for authentification, mounting, sudo, etc.  The sssd configuration files need to be adjusted. 
+
+The following three system files will need to be copy from this repository or modified.
+   * /etc/sssd/sssd.conf — Contains your core LDAP schema connections, domain attributes, and sudo-provider policies. The copy for this file is [here](https://github.com/theunissenlab/lab-documentation/blob/master/system_files/sssd.conf)
+   * /etc/auto.master — Instructs the client where to map the parent /auto folder.The copy for this file is [here](https://github.com/theunissenlab/lab-documentation/blob/master/system_files/auto.master)
+   * /etc/auto.ldap — Contains your hardcoded, reliable NFS mount definitions for fhome, tdrive, and zdrive.The copy for this file is [here](https://github.com/theunissenlab/lab-documentation/blob/master/system_files/auto.ldap)
+
+Perform the following steps:
+When setting up your next Ubuntu machine, follow these sequential steps to ensure everything initializes correctly:
+1. Install the mandatory client packages.
+`sudo apt update`
+`sudo apt install sssd autofs libsss-sudo`
+
+2. Copy over the three files (sssd.conf, auto.master, and auto.ldap) into their respective positions under /etc/ on the new machine.
+
+3. Apply strict security permissions to SSSD:
+SSSD will refuse to start if its configuration file is accessible by anyone other than root. Type the following commands on your terminal:
+
+`sudo chown root:root /etc/sssd/sssd.conf`
+`sudo chmod 600 /etc/sssd/sssd.conf`
+
+4. Update the Name Service Switch:
+Open /etc/nsswitch.conf on the new client and ensure the passwd, group, shadow, automount, and sudoers lines include sss.  They should if you copied the files.
+
+`passwd:         files sss`
+`group:          files sss`
+`shadow:         files sss`
+`automount:      files sss`
+`automounts:     files sss`
+`sudoers:        files sss`
+
+
+5. Enable the home directory auto-creation flag. Type on your terminal.
+
+`sudo pam-auth-update --enable mkhomedir`
+
+6. Wipe the cache and launch the daemon
+
+`sudo systemctl stop sssd autofs`
+`sudo rm -rf /var/lib/sss/db/*`
+`sudo systemctl enable sssd autofs`
+`sudo systemctl start sssd`
+`sudo systemctl start autofs`
+
+7. Check to see if everything works. 
+   * The following command checks if the id for your user is working.
+`id <your username.`
+   * To check for auto-mount: `cd /auto/fhome`
+   * To see the ldap entries: ` ldapsearch -x -H ldap://finch -b "dc=fet,dc=local"`
+
+
+
+These are the instructions for older Ubuntu installation.
    1. **Install Ubuntu**; our workstations are all on 16.04 as of Nov 2020, but should be upgraded to 20.04 in the near future.
 
    2. **Assign a desired hostname**
